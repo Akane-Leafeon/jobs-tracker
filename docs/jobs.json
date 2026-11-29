@@ -7051,6 +7051,122 @@
   "last_seen": "2026-11-29"
  },
  {
+  "title": "招商银行 校招网申（27届秋招）",
+  "company": "招商银行",
+  "locations": [
+   "石家庄",
+   "唐山",
+   "廊坊",
+   "雄安新区",
+   "太原",
+   "晋城",
+   "朔州",
+   "吕梁",
+   "沈阳",
+   "锦州",
+   "营口",
+   "盘锦",
+   "吉林",
+   "南京",
+   "无锡",
+   "徐州",
+   "苏州",
+   "南通",
+   "连云港",
+   "盐城",
+   "扬州",
+   "镇江",
+   "泰州",
+   "宁波",
+   "温州",
+   "嘉兴",
+   "绍兴",
+   "金华",
+   "衢州",
+   "舟山",
+   "台州",
+   "芜湖",
+   "马鞍山",
+   "六安",
+   "厦门",
+   "莆田",
+   "三明",
+   "泉州",
+   "漳州",
+   "龙岩",
+   "宁德",
+   "南昌",
+   "景德镇",
+   "九江",
+   "上饶",
+   "济南",
+   "青岛",
+   "淄博",
+   "烟台",
+   "潍坊",
+   "济宁",
+   "威海",
+   "日照",
+   "临沂",
+   "聊城",
+   "武汉",
+   "十堰",
+   "宜昌",
+   "襄阳",
+   "孝感",
+   "荆州",
+   "株洲",
+   "湘潭",
+   "娄底",
+   "深圳",
+   "江门",
+   "湛江",
+   "清远",
+   "中山",
+   "三亚",
+   "成都",
+   "泸州",
+   "绵阳",
+   "乐山",
+   "六盘水",
+   "遵义",
+   "昆明",
+   "曲靖",
+   "丽江",
+   "兰州",
+   "西宁",
+   "乌鲁木齐",
+   "石河子",
+   "北京",
+   "上海",
+   "天津"
+  ],
+  "location_raw": "石家庄 唐山 廊坊 雄安新区 太原 晋城 朔州 吕梁 沈阳 锦州 营口 盘锦 吉林 南京 无锡 徐州 苏州 南通 连云港 盐城 扬州 镇江 泰州 宁波 温州 嘉兴 绍兴 金华 衢州 舟山 台州 芜湖 马鞍山 六安 厦门 莆田 三明 泉州 漳州 龙岩 宁德 南昌 景德镇 九江 上饶 济南 青岛 淄博 烟台 潍坊 济宁 威海 日照 临沂 聊城 武汉 十堰 宜昌 襄阳 孝感 荆州 株洲 湘潭 娄底 深圳 江门 湛江 清远 中山 三亚 成都 泸州 绵阳 乐山 六盘水 遵义 昆明 曲靖 丽江 兰州 西宁 乌鲁木齐 石河子 北京 上海 天津",
+  "publish_time_raw": "2026-11-01",
+  "publish_time": "2026-11-01 12:00",
+  "deadline": "2026-12-03",
+  "source": "nowcoder_schedule",
+  "url": "",
+  "extra": {
+   "batch": "27届秋招",
+   "job_count": 0,
+   "industry": "银行",
+   "careers": "后端开发 前端开发 客户端开发 测试 数据 运维",
+   "note": "头部股份制银行分行，薪酬绩效完善，对公零售与财富管理业务资源丰富。"
+  },
+  "direction": null,
+  "direction_label": "",
+  "priority": "",
+  "region_level": "primary",
+  "company_tag": "",
+  "hq_city": "",
+  "size_bucket": "",
+  "industry": "",
+  "id": "687b0ac26498550e",
+  "first_seen": "2026-11-29",
+  "last_seen": "2026-11-29"
+ },
+ {
   "title": "软件开发工程师",
   "company": "华为南京研究所",
   "locations": [
@@ -7938,6 +8054,79 @@
   "id": "20bbef13168c54ca",
   "first_seen": "2026-11-24",
   "last_seen": "2026-11-24"
+ },
+ {
+  "title": "益丰 校招网申（27届秋招）",
+  "company": "益丰",
+  "locations": [
+   "石家庄",
+   "南京",
+   "南昌",
+   "武汉",
+   "长沙",
+   "株洲",
+   "湘潭",
+   "岳阳",
+   "广州",
+   "天津"
+  ],
+  "location_raw": "石家庄 南京 南昌 武汉 长沙 株洲 湘潭 岳阳 广州 天津",
+  "publish_time_raw": "2026-10-29",
+  "publish_time": "2026-10-29 12:00",
+  "deadline": "2026-12-29",
+  "source": "nowcoder_schedule",
+  "url": "",
+  "extra": {
+   "batch": "27届秋招",
+   "job_count": 0,
+   "industry": "",
+   "careers": "运营 市场/营销 销售类 商务 管理",
+   "note": "连锁药房上市企业，薪资规范福利完善，医药零售与健康服务网络项目充足。"
+  },
+  "direction": null,
+  "direction_label": "",
+  "priority": "",
+  "region_level": "other",
+  "company_tag": "",
+  "hq_city": "",
+  "size_bucket": "",
+  "industry": "",
+  "id": "4a34cd2dc599f055",
+  "first_seen": "2026-11-29",
+  "last_seen": "2026-11-29"
+ },
+ {
+  "title": "深圳虾皮信息科技有限公司 校招网申（27届秋招）",
+  "company": "深圳虾皮信息科技有限公司",
+  "locations": [
+   "深圳",
+   "北京",
+   "上海"
+  ],
+  "location_raw": "深圳 北京 上海",
+  "publish_time_raw": "2026-10-29",
+  "publish_time": "2026-10-29 12:00",
+  "deadline": "2026-12-29",
+  "source": "nowcoder_schedule",
+  "url": "",
+  "extra": {
+   "batch": "27届秋招",
+   "job_count": 0,
+   "industry": "互联网",
+   "careers": "后端开发 前端开发 客户端开发 测试 数据 运维",
+   "note": "东南亚电商平台外企，薪酬绩效清晰，跨境电商运营与技术研发项目资源丰富。"
+  },
+  "direction": null,
+  "direction_label": "",
+  "priority": "",
+  "region_level": "primary",
+  "company_tag": "",
+  "hq_city": "",
+  "size_bucket": "",
+  "industry": "",
+  "id": "2ba592f8da8d7ed6",
+  "first_seen": "2026-11-29",
+  "last_seen": "2026-11-29"
  },
  {
   "title": "营运岗-乌鲁木齐城市公司-领将生-27届",
@@ -40520,6 +40709,35 @@
   "id": "ef4c81a7e1633491",
   "first_seen": "2026-09-28",
   "last_seen": "2026-09-28"
+ },
+ {
+  "title": "AI工程师/软件开发工程师",
+  "company": "华为HUAWEI",
+  "locations": [
+   "南京"
+  ],
+  "location_raw": "南京",
+  "publish_time_raw": "2026-09-28 01:52",
+  "publish_time": "2026-09-28 01:52",
+  "source": "nowcoder",
+  "url": "",
+  "extra": {
+   "update_time": "2026-11-29 19:51",
+   "salary": "20-35K·16薪",
+   "education": "",
+   "channel": "牛聘"
+  },
+  "direction": null,
+  "direction_label": "",
+  "priority": "",
+  "region_level": "other",
+  "company_tag": "硬件大厂",
+  "hq_city": "深圳",
+  "size_bucket": "10000+",
+  "industry": "硬件",
+  "id": "fe39288bf36f55c7",
+  "first_seen": "2026-11-29",
+  "last_seen": "2026-11-29"
  },
  {
   "title": "基带研发工程师",
@@ -95192,7 +95410,7 @@
   "industry": "互联网",
   "id": "9ec0425fc411bd92",
   "first_seen": "2026-08-27",
-  "last_seen": "2026-08-28"
+  "last_seen": "2026-11-29"
  },
  {
   "title": "AI应用平台开发工程师",
@@ -132759,7 +132977,7 @@
   "industry": "互联网",
   "id": "b95e9452f8b2e09c",
   "first_seen": "2026-09-29",
-  "last_seen": "2026-11-24"
+  "last_seen": "2026-11-29"
  },
  {
   "title": "算法工程师-机器学习",
@@ -133160,7 +133378,7 @@
   "industry": "",
   "id": "35d535dab57c5c54",
   "first_seen": "2026-10-16",
-  "last_seen": "2026-11-24"
+  "last_seen": "2026-11-29"
  },
  {
   "title": "2027届-服务端研发工程师",
@@ -208904,7 +209122,7 @@
   "industry": "互联网",
   "id": "359c081577b91e66",
   "first_seen": "2026-11-19",
-  "last_seen": "2026-11-26"
+  "last_seen": "2026-11-29"
  },
  {
   "title": "AI内容营销运营（音乐方向）实习生 - 番茄小说",
@@ -214613,6 +214831,565 @@
   "size_bucket": "10000+",
   "industry": "互联网",
   "id": "dab74f6437088616",
+  "first_seen": "2026-11-29",
+  "last_seen": "2026-11-29"
+ },
+ {
+  "title": "【北京上海成都山东】首创证券股份有限公司（北京）2027校园招聘",
+  "company": "首创证券股份有限公司（北京）2027校园招聘",
+  "locations": [
+   "北京上海成都山东"
+  ],
+  "location_raw": "北京上海成都山东",
+  "publish_time_raw": "",
+  "publish_time": "",
+  "deadline": "2026-11-30",
+  "source": "yingjiesheng",
+  "url": "https://www.yingjiesheng.com/job-008-157-801.html",
+  "extra": {
+   "section": "deadline"
+  },
+  "direction": null,
+  "direction_label": "",
+  "priority": "",
+  "region_level": "primary",
+  "company_tag": "",
+  "hq_city": "",
+  "size_bucket": "",
+  "industry": "",
+  "id": "50585c7b1d51de03",
+  "first_seen": "2026-11-29",
+  "last_seen": "2026-11-29"
+ },
+ {
+  "title": "【山东】山东省胶州市教育和体育局2027校园招聘",
+  "company": "山东省胶州市教育和体育局2027校园招聘",
+  "locations": [
+   "山东"
+  ],
+  "location_raw": "山东",
+  "publish_time_raw": "",
+  "publish_time": "",
+  "deadline": "2026-12-01",
+  "source": "yingjiesheng",
+  "url": "https://www.yingjiesheng.com/job-008-155-500.html",
+  "extra": {
+   "section": "deadline"
+  },
+  "direction": null,
+  "direction_label": "",
+  "priority": "",
+  "region_level": "other",
+  "company_tag": "",
+  "hq_city": "",
+  "size_bucket": "",
+  "industry": "",
+  "id": "14bdcab237166a01",
+  "first_seen": "2026-11-29",
+  "last_seen": "2026-11-29"
+ },
+ {
+  "title": "【福建】福建省宁德市市属学校2027校园招聘20名紧缺急需及高层次人才",
+  "company": "福建省宁德市市属学校2027校园招聘20名紧缺急需及高层次人才",
+  "locations": [
+   "福建"
+  ],
+  "location_raw": "福建",
+  "publish_time_raw": "",
+  "publish_time": "",
+  "deadline": "2026-12-04",
+  "source": "yingjiesheng",
+  "url": "https://www.yingjiesheng.com/job-008-157-117.html",
+  "extra": {
+   "section": "deadline"
+  },
+  "direction": null,
+  "direction_label": "",
+  "priority": "",
+  "region_level": "other",
+  "company_tag": "",
+  "hq_city": "",
+  "size_bucket": "",
+  "industry": "",
+  "id": "74a5aac275dac5a9",
+  "first_seen": "2026-11-29",
+  "last_seen": "2026-11-29"
+ },
+ {
+  "title": "【江西】江西省气象部门事业单位2027校园招聘",
+  "company": "江西省气象部门事业单位2027校园招聘",
+  "locations": [
+   "江西"
+  ],
+  "location_raw": "江西",
+  "publish_time_raw": "",
+  "publish_time": "",
+  "deadline": "2026-12-04",
+  "source": "yingjiesheng",
+  "url": "https://www.yingjiesheng.com/job-008-156-174.html",
+  "extra": {
+   "section": "deadline"
+  },
+  "direction": null,
+  "direction_label": "",
+  "priority": "",
+  "region_level": "other",
+  "company_tag": "",
+  "hq_city": "",
+  "size_bucket": "",
+  "industry": "",
+  "id": "0cebb6360ef82468",
+  "first_seen": "2026-11-29",
+  "last_seen": "2026-11-29"
+ },
+ {
+  "title": "【辽宁】鞍山市教育局2027校园招聘",
+  "company": "鞍山市教育局2027校园招聘",
+  "locations": [
+   "辽宁"
+  ],
+  "location_raw": "辽宁",
+  "publish_time_raw": "",
+  "publish_time": "",
+  "deadline": "2026-12-04",
+  "source": "yingjiesheng",
+  "url": "https://www.yingjiesheng.com/job-008-156-680.html",
+  "extra": {
+   "section": "deadline"
+  },
+  "direction": null,
+  "direction_label": "",
+  "priority": "",
+  "region_level": "other",
+  "company_tag": "",
+  "hq_city": "",
+  "size_bucket": "",
+  "industry": "",
+  "id": "7d1f75d26f37cd9d",
+  "first_seen": "2026-11-29",
+  "last_seen": "2026-11-29"
+ },
+ {
+  "title": "【山东】淄博市教育局所属事业单位2027校园招聘",
+  "company": "淄博市教育局所属事业单位2027校园招聘",
+  "locations": [
+   "山东"
+  ],
+  "location_raw": "山东",
+  "publish_time_raw": "",
+  "publish_time": "",
+  "deadline": "2026-12-04",
+  "source": "yingjiesheng",
+  "url": "https://www.yingjiesheng.com/job-008-154-346.html",
+  "extra": {
+   "section": "deadline"
+  },
+  "direction": null,
+  "direction_label": "",
+  "priority": "",
+  "region_level": "other",
+  "company_tag": "",
+  "hq_city": "",
+  "size_bucket": "",
+  "industry": "",
+  "id": "8bf8c3967baed5c8",
+  "first_seen": "2026-11-29",
+  "last_seen": "2026-11-29"
+ },
+ {
+  "title": "【山东】日照银行股份有限公司2027校园招聘",
+  "company": "日照银行股份有限公司2027校园招聘",
+  "locations": [
+   "山东"
+  ],
+  "location_raw": "山东",
+  "publish_time_raw": "",
+  "publish_time": "",
+  "deadline": "2026-12-08",
+  "source": "yingjiesheng",
+  "url": "https://www.yingjiesheng.com/job-008-156-631.html",
+  "extra": {
+   "section": "deadline"
+  },
+  "direction": null,
+  "direction_label": "",
+  "priority": "",
+  "region_level": "other",
+  "company_tag": "",
+  "hq_city": "",
+  "size_bucket": "",
+  "industry": "",
+  "id": "52c48f311679f4be",
+  "first_seen": "2026-11-29",
+  "last_seen": "2026-11-29"
+ },
+ {
+  "title": "【河南】郑州航空港经济综合实验区教育卫生体育局2027校园招聘",
+  "company": "郑州航空港经济综合实验区教育卫生体育局2027校园招聘",
+  "locations": [
+   "河南"
+  ],
+  "location_raw": "河南",
+  "publish_time_raw": "",
+  "publish_time": "",
+  "deadline": "2026-12-25",
+  "source": "yingjiesheng",
+  "url": "https://www.yingjiesheng.com/job-008-156-232.html",
+  "extra": {
+   "section": "deadline"
+  },
+  "direction": null,
+  "direction_label": "",
+  "priority": "",
+  "region_level": "other",
+  "company_tag": "",
+  "hq_city": "",
+  "size_bucket": "",
+  "industry": "",
+  "id": "3a44beea3f7126ce",
+  "first_seen": "2026-11-29",
+  "last_seen": "2026-11-29"
+ },
+ {
+  "title": "【北京上海天津四川其它】天津银行股份有限公司2027校园招聘",
+  "company": "天津银行股份有限公司2027校园招聘",
+  "locations": [
+   "北京上海天津四川其它"
+  ],
+  "location_raw": "北京上海天津四川其它",
+  "publish_time_raw": "",
+  "publish_time": "",
+  "deadline": "2026-12-27",
+  "source": "yingjiesheng",
+  "url": "https://www.yingjiesheng.com/job-008-155-465.html",
+  "extra": {
+   "section": "deadline"
+  },
+  "direction": null,
+  "direction_label": "",
+  "priority": "",
+  "region_level": "primary",
+  "company_tag": "",
+  "hq_city": "",
+  "size_bucket": "",
+  "industry": "",
+  "id": "f76e6bf41eaf5ae3",
+  "first_seen": "2026-11-29",
+  "last_seen": "2026-11-29"
+ },
+ {
+  "title": "【青海其它】青海省交通控股集团有限公司2027校园招聘",
+  "company": "青海省交通控股集团有限公司2027校园招聘",
+  "locations": [
+   "青海其它"
+  ],
+  "location_raw": "青海其它",
+  "publish_time_raw": "",
+  "publish_time": "",
+  "deadline": "2026-12-31",
+  "source": "yingjiesheng",
+  "url": "https://www.yingjiesheng.com/job-008-157-811.html",
+  "extra": {
+   "section": "deadline"
+  },
+  "direction": null,
+  "direction_label": "",
+  "priority": "",
+  "region_level": "other",
+  "company_tag": "",
+  "hq_city": "",
+  "size_bucket": "",
+  "industry": "",
+  "id": "fdde2a6bc1c6d257",
+  "first_seen": "2026-11-29",
+  "last_seen": "2026-11-29"
+ },
+ {
+  "title": "【山西】中国铁路太原局集团有限公司2027校园招聘818名高校毕业生",
+  "company": "中国铁路太原局集团有限公司2027校园招聘818名高校毕业生",
+  "locations": [
+   "山西"
+  ],
+  "location_raw": "山西",
+  "publish_time_raw": "",
+  "publish_time": "",
+  "deadline": "2026-12-31",
+  "source": "yingjiesheng",
+  "url": "https://www.yingjiesheng.com/job-008-154-466.html",
+  "extra": {
+   "section": "deadline"
+  },
+  "direction": null,
+  "direction_label": "",
+  "priority": "",
+  "region_level": "other",
+  "company_tag": "",
+  "hq_city": "",
+  "size_bucket": "",
+  "industry": "",
+  "id": "2c2c6d6a3b9713e7",
+  "first_seen": "2026-11-29",
+  "last_seen": "2026-11-29"
+ },
+ {
+  "title": "渲染引擎算法工程师 - TikTok研发",
+  "company": "字节跳动",
+  "locations": [
+   "上海",
+   "北京"
+  ],
+  "location_raw": "上海、北京",
+  "publish_time_raw": "",
+  "publish_time": "",
+  "source": "bytedance",
+  "url": "https://jobs.bytedance.com/campus/position/7665624345295177989/detail",
+  "extra": {
+   "category": "研发 - 算法",
+   "recruit_type": "正式",
+   "subject": "2027届校园招聘",
+   "code": ""
+  },
+  "direction": null,
+  "direction_label": "",
+  "priority": "",
+  "region_level": "primary",
+  "company_tag": "互联网大厂",
+  "hq_city": "北京",
+  "size_bucket": "10000+",
+  "industry": "互联网",
+  "id": "b4a73c684e1fe007",
+  "first_seen": "2026-11-29",
+  "last_seen": "2026-11-29"
+ },
+ {
+  "title": "TikTok国际化商业产品实习生（图文广告方向） - Global Ads Core",
+  "company": "字节跳动",
+  "locations": [
+   "深圳"
+  ],
+  "location_raw": "深圳",
+  "publish_time_raw": "",
+  "publish_time": "",
+  "source": "bytedance",
+  "url": "https://jobs.bytedance.com/campus/position/7711214063925217589/detail",
+  "extra": {
+   "category": "产品",
+   "recruit_type": "日常实习",
+   "subject": "",
+   "code": ""
+  },
+  "direction": null,
+  "direction_label": "",
+  "priority": "",
+  "region_level": "other",
+  "company_tag": "互联网大厂",
+  "hq_city": "北京",
+  "size_bucket": "10000+",
+  "industry": "互联网",
+  "id": "2a16f4c3a98f707e",
+  "first_seen": "2026-11-29",
+  "last_seen": "2026-11-29"
+ },
+ {
+  "title": "豆包AI大模型产品解决方案实习生 - 火山方舟",
+  "company": "字节跳动",
+  "locations": [
+   "北京"
+  ],
+  "location_raw": "北京",
+  "publish_time_raw": "",
+  "publish_time": "",
+  "source": "bytedance",
+  "url": "https://jobs.bytedance.com/campus/position/7712473350987516213/detail",
+  "extra": {
+   "category": "产品 - 产品经理",
+   "recruit_type": "日常实习",
+   "subject": "",
+   "code": ""
+  },
+  "direction": null,
+  "direction_label": "",
+  "priority": "",
+  "region_level": "primary",
+  "company_tag": "互联网大厂",
+  "hq_city": "北京",
+  "size_bucket": "10000+",
+  "industry": "互联网",
+  "id": "5b87c7b8924deef7",
+  "first_seen": "2026-11-29",
+  "last_seen": "2026-11-29"
+ },
+ {
+  "title": "Agent评测产品实习生 - 火山方舟",
+  "company": "字节跳动",
+  "locations": [
+   "北京"
+  ],
+  "location_raw": "北京",
+  "publish_time_raw": "",
+  "publish_time": "",
+  "source": "bytedance",
+  "url": "https://jobs.bytedance.com/campus/position/7712469289318074629/detail",
+  "extra": {
+   "category": "产品 - 产品经理",
+   "recruit_type": "日常实习",
+   "subject": "",
+   "code": ""
+  },
+  "direction": null,
+  "direction_label": "",
+  "priority": "",
+  "region_level": "primary",
+  "company_tag": "互联网大厂",
+  "hq_city": "北京",
+  "size_bucket": "10000+",
+  "industry": "互联网",
+  "id": "780939c9d8e9e393",
+  "first_seen": "2026-11-29",
+  "last_seen": "2026-11-29"
+ },
+ {
+  "title": "测试开发实习生-国际化短视频",
+  "company": "字节跳动",
+  "locations": [
+   "深圳"
+  ],
+  "location_raw": "深圳",
+  "publish_time_raw": "",
+  "publish_time": "",
+  "source": "bytedance",
+  "url": "https://jobs.bytedance.com/campus/position/7387730183300450569/detail",
+  "extra": {
+   "category": "研发 - 测试",
+   "recruit_type": "日常实习",
+   "subject": "",
+   "code": ""
+  },
+  "direction": null,
+  "direction_label": "",
+  "priority": "",
+  "region_level": "other",
+  "company_tag": "互联网大厂",
+  "hq_city": "北京",
+  "size_bucket": "10000+",
+  "industry": "互联网",
+  "id": "415dfb24dcbed411",
+  "first_seen": "2026-11-29",
+  "last_seen": "2026-11-29"
+ },
+ {
+  "title": "印尼华商招商孵化运营实习生 - TikTok Shop",
+  "company": "字节跳动",
+  "locations": [
+   "深圳"
+  ],
+  "location_raw": "深圳",
+  "publish_time_raw": "",
+  "publish_time": "",
+  "source": "bytedance",
+  "url": "https://jobs.bytedance.com/campus/position/7712121553412344069/detail",
+  "extra": {
+   "category": "运营",
+   "recruit_type": "日常实习",
+   "subject": "",
+   "code": ""
+  },
+  "direction": null,
+  "direction_label": "",
+  "priority": "",
+  "region_level": "other",
+  "company_tag": "互联网大厂",
+  "hq_city": "北京",
+  "size_bucket": "10000+",
+  "industry": "互联网",
+  "id": "f9a201c075c44585",
+  "first_seen": "2026-11-29",
+  "last_seen": "2026-11-29"
+ },
+ {
+  "title": "TikTok效果广告产品策略运营实习生 - Global Business Solutions",
+  "company": "字节跳动",
+  "locations": [
+   "北京"
+  ],
+  "location_raw": "北京",
+  "publish_time_raw": "",
+  "publish_time": "",
+  "source": "bytedance",
+  "url": "https://jobs.bytedance.com/campus/position/7712682159816050997/detail",
+  "extra": {
+   "category": "运营",
+   "recruit_type": "日常实习",
+   "subject": "",
+   "code": ""
+  },
+  "direction": null,
+  "direction_label": "",
+  "priority": "",
+  "region_level": "primary",
+  "company_tag": "互联网大厂",
+  "hq_city": "北京",
+  "size_bucket": "10000+",
+  "industry": "互联网",
+  "id": "7184a808efb3b4b4",
+  "first_seen": "2026-11-29",
+  "last_seen": "2026-11-29"
+ },
+ {
+  "title": "前端开发实习生-番茄小说",
+  "company": "字节跳动",
+  "locations": [
+   "上海"
+  ],
+  "location_raw": "上海",
+  "publish_time_raw": "",
+  "publish_time": "",
+  "source": "bytedance",
+  "url": "https://jobs.bytedance.com/campus/position/7594090305978616069/detail",
+  "extra": {
+   "category": "研发 - 前端",
+   "recruit_type": "实习",
+   "subject": "",
+   "code": ""
+  },
+  "direction": null,
+  "direction_label": "",
+  "priority": "",
+  "region_level": "secondary",
+  "company_tag": "互联网大厂",
+  "hq_city": "北京",
+  "size_bucket": "10000+",
+  "industry": "互联网",
+  "id": "5bdfc7b2da9ba4ea",
+  "first_seen": "2026-11-29",
+  "last_seen": "2026-11-29"
+ },
+ {
+  "title": "国际化广告运营实习生（日本） - Global Business Solutions",
+  "company": "字节跳动",
+  "locations": [
+   "广州"
+  ],
+  "location_raw": "广州",
+  "publish_time_raw": "",
+  "publish_time": "",
+  "source": "bytedance",
+  "url": "https://jobs.bytedance.com/campus/position/7712678151541000453/detail",
+  "extra": {
+   "category": "运营",
+   "recruit_type": "日常实习",
+   "subject": "",
+   "code": ""
+  },
+  "direction": null,
+  "direction_label": "",
+  "priority": "",
+  "region_level": "other",
+  "company_tag": "互联网大厂",
+  "hq_city": "北京",
+  "size_bucket": "10000+",
+  "industry": "互联网",
+  "id": "198bb482b145e0d2",
   "first_seen": "2026-11-29",
   "last_seen": "2026-11-29"
  }
