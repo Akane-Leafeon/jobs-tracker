@@ -1,33 +1,33 @@
 {
- "updated_at": "2026-12-01 00:58",
- "updated_date": "2026-12-01",
+ "updated_at": "2026-12-02 10:05",
+ "updated_date": "2026-12-02",
  "totals": {
-  "total": 7584,
-  "added_today": 27,
+  "total": 7617,
+  "added_today": 33,
   "primary": 112,
   "secondary": 44,
-  "beijing": 2531,
-  "shanghai": 1256
+  "beijing": 2546,
+  "shanghai": 1268
  },
  "source_freshness": {
+  "inovance": {
+   "count": 355,
+   "latest": "2026-12-02 10:21"
+  },
   "xiaomi": {
    "count": 1213,
-   "latest": "2026-11-30 12:00"
+   "latest": "2026-12-01 12:00"
   },
   "nowcoder": {
-   "count": 815,
+   "count": 818,
    "latest": "2026-11-30 09:17"
   },
   "nowcoder_schedule": {
-   "count": 412,
+   "count": 419,
    "latest": "2026-11-24 12:00"
   },
-  "inovance": {
-   "count": 355,
-   "latest": "2026-11-20 18:15"
-  },
   "bytedance": {
-   "count": 2473,
+   "count": 2496,
    "latest": "2026-11-16 08:39"
   },
   "vivo": {
