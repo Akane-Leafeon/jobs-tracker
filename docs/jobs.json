@@ -113330,7 +113330,7 @@
   "industry": "互联网",
   "id": "bf1aee6842193d02",
   "first_seen": "2026-12-05",
-  "last_seen": "2026-12-05"
+  "last_seen": "2026-12-06"
  },
  {
   "title": "AI算法工程师（Agent开发方向）（27届校招）",
@@ -129897,6 +129897,39 @@
   "id": "624156b775c88269",
   "first_seen": "2026-08-25",
   "last_seen": "2026-11-30"
+ },
+ {
+  "title": "成方金融科技有限公司 校招网申（26春招）",
+  "company": "成方金融科技有限公司",
+  "locations": [
+   "成都",
+   "北京",
+   "上海"
+  ],
+  "location_raw": "成都 北京 上海",
+  "publish_time_raw": "2026-04-22",
+  "publish_time": "2026-04-22 12:00",
+  "deadline": "2026-06-22",
+  "source": "nowcoder_schedule",
+  "url": "https://cfit.zhiye.com/campus",
+  "extra": {
+   "batch": "26春招",
+   "job_count": 0,
+   "industry": "金融",
+   "careers": "后端开发 测试 人事 行政 交互/设计",
+   "note": "央行系金融科技央企，技术权威度高，深耕支付与金融基础设施，行业影响力大。"
+  },
+  "direction": null,
+  "direction_label": "",
+  "priority": "",
+  "region_level": "primary",
+  "company_tag": "",
+  "hq_city": "",
+  "size_bucket": "",
+  "industry": "",
+  "id": "76f12311a3cff1ae",
+  "first_seen": "2026-12-06",
+  "last_seen": "2026-12-06"
  },
  {
   "title": "媒介推广专员",
@@ -220457,6 +220490,276 @@
   "industry": "互联网",
   "id": "37364f29d90a8b48",
   "first_seen": "2026-12-05",
+  "last_seen": "2026-12-06"
+ },
+ {
+  "title": "【江西】江西省新余市市直重点中学2027校园招聘",
+  "company": "江西省新余市市直重点中学2027校园招聘",
+  "locations": [
+   "江西"
+  ],
+  "location_raw": "江西",
+  "publish_time_raw": "",
+  "publish_time": "",
+  "deadline": "2026-12-08",
+  "source": "yingjiesheng",
+  "url": "https://www.yingjiesheng.com/job-008-161-462.html",
+  "extra": {
+   "section": "deadline"
+  },
+  "direction": null,
+  "direction_label": "",
+  "priority": "",
+  "region_level": "other",
+  "company_tag": "",
+  "hq_city": "",
+  "size_bucket": "",
+  "industry": "",
+  "id": "b6cf27490b7c8e7f",
+  "first_seen": "2026-12-06",
+  "last_seen": "2026-12-06"
+ },
+ {
+  "title": "【辽宁】辽宁省就业援藏事业单位2026校园招聘",
+  "company": "辽宁省就业援藏事业单位2026校园招聘",
+  "locations": [
+   "辽宁"
+  ],
+  "location_raw": "辽宁",
+  "publish_time_raw": "",
+  "publish_time": "",
+  "deadline": "2026-12-08",
+  "source": "yingjiesheng",
+  "url": "https://www.yingjiesheng.com/job-008-160-014.html",
+  "extra": {
+   "section": "deadline"
+  },
+  "direction": null,
+  "direction_label": "",
+  "priority": "",
+  "region_level": "other",
+  "company_tag": "",
+  "hq_city": "",
+  "size_bucket": "",
+  "industry": "",
+  "id": "a7842d3312e2a2d6",
+  "first_seen": "2026-12-06",
+  "last_seen": "2026-12-06"
+ },
+ {
+  "title": "【辽宁】辽宁省地质矿产投资开发集团有限公司2027校园招聘",
+  "company": "辽宁省地质矿产投资开发集团有限公司2027校园招聘",
+  "locations": [
+   "辽宁"
+  ],
+  "location_raw": "辽宁",
+  "publish_time_raw": "",
+  "publish_time": "",
+  "deadline": "2026-12-08",
+  "source": "yingjiesheng",
+  "url": "https://www.yingjiesheng.com/job-008-158-415.html",
+  "extra": {
+   "section": "deadline"
+  },
+  "direction": null,
+  "direction_label": "",
+  "priority": "",
+  "region_level": "other",
+  "company_tag": "",
+  "hq_city": "",
+  "size_bucket": "",
+  "industry": "",
+  "id": "09e0bef2aa5d4c23",
+  "first_seen": "2026-12-06",
+  "last_seen": "2026-12-06"
+ },
+ {
+  "title": "【四川】泸州市教育和体育局2026校园招聘",
+  "company": "泸州市教育和体育局2026校园招聘",
+  "locations": [
+   "四川"
+  ],
+  "location_raw": "四川",
+  "publish_time_raw": "",
+  "publish_time": "",
+  "deadline": "2026-12-09",
+  "source": "yingjiesheng",
+  "url": "https://www.yingjiesheng.com/job-008-161-463.html",
+  "extra": {
+   "section": "deadline"
+  },
+  "direction": null,
+  "direction_label": "",
+  "priority": "",
+  "region_level": "other",
+  "company_tag": "",
+  "hq_city": "",
+  "size_bucket": "",
+  "industry": "",
+  "id": "2e25362d8ee7faa8",
+  "first_seen": "2026-12-06",
+  "last_seen": "2026-12-06"
+ },
+ {
+  "title": "【甘肃】甘肃省教育厅直属教学单位2027校园招聘",
+  "company": "甘肃省教育厅直属教学单位2027校园招聘",
+  "locations": [
+   "甘肃"
+  ],
+  "location_raw": "甘肃",
+  "publish_time_raw": "",
+  "publish_time": "",
+  "deadline": "2026-12-09",
+  "source": "yingjiesheng",
+  "url": "https://www.yingjiesheng.com/job-008-158-855.html",
+  "extra": {
+   "section": "deadline"
+  },
+  "direction": null,
+  "direction_label": "",
+  "priority": "",
+  "region_level": "other",
+  "company_tag": "",
+  "hq_city": "",
+  "size_bucket": "",
+  "industry": "",
+  "id": "f67313020d3422fe",
+  "first_seen": "2026-12-06",
+  "last_seen": "2026-12-06"
+ },
+ {
+  "title": "【贵州】六盘水市教育局2027校园招聘",
+  "company": "六盘水市教育局2027校园招聘",
+  "locations": [
+   "贵州"
+  ],
+  "location_raw": "贵州",
+  "publish_time_raw": "",
+  "publish_time": "",
+  "deadline": "2026-12-14",
+  "source": "yingjiesheng",
+  "url": "https://www.yingjiesheng.com/job-008-161-372.html",
+  "extra": {
+   "section": "deadline"
+  },
+  "direction": null,
+  "direction_label": "",
+  "priority": "",
+  "region_level": "other",
+  "company_tag": "",
+  "hq_city": "",
+  "size_bucket": "",
+  "industry": "",
+  "id": "7ea20f2c3cd2131a",
+  "first_seen": "2026-12-06",
+  "last_seen": "2026-12-06"
+ },
+ {
+  "title": "【全国】中国诚通控股集团有限公司2027校园招聘",
+  "company": "中国诚通控股集团有限公司2027校园招聘",
+  "locations": [
+   "全国"
+  ],
+  "location_raw": "全国",
+  "publish_time_raw": "",
+  "publish_time": "",
+  "deadline": "2026-12-18",
+  "source": "yingjiesheng",
+  "url": "https://www.yingjiesheng.com/job-008-161-497.html",
+  "extra": {
+   "section": "deadline"
+  },
+  "direction": null,
+  "direction_label": "",
+  "priority": "",
+  "region_level": "other",
+  "company_tag": "",
+  "hq_city": "",
+  "size_bucket": "",
+  "industry": "",
+  "id": "f184386abf44e02d",
+  "first_seen": "2026-12-06",
+  "last_seen": "2026-12-06"
+ },
+ {
+  "title": "【北京】北京电子科技学院2027校园招聘",
+  "company": "北京电子科技学院2027校园招聘",
+  "locations": [
+   "北京"
+  ],
+  "location_raw": "北京",
+  "publish_time_raw": "",
+  "publish_time": "",
+  "deadline": "2026-12-18",
+  "source": "yingjiesheng",
+  "url": "https://www.yingjiesheng.com/job-008-159-439.html",
+  "extra": {
+   "section": "deadline"
+  },
+  "direction": null,
+  "direction_label": "",
+  "priority": "",
+  "region_level": "primary",
+  "company_tag": "",
+  "hq_city": "",
+  "size_bucket": "",
+  "industry": "",
+  "id": "8a56723e24053b0d",
+  "first_seen": "2026-12-06",
+  "last_seen": "2026-12-06"
+ },
+ {
+  "title": "【上海深圳】上海市银联国际有限公司2027校园招聘",
+  "company": "上海市银联国际有限公司2027校园招聘",
+  "locations": [
+   "上海深圳"
+  ],
+  "location_raw": "上海深圳",
+  "publish_time_raw": "",
+  "publish_time": "",
+  "deadline": "2026-12-20",
+  "source": "yingjiesheng",
+  "url": "https://www.yingjiesheng.com/job-008-160-057.html",
+  "extra": {
+   "section": "deadline"
+  },
+  "direction": null,
+  "direction_label": "",
+  "priority": "",
+  "region_level": "secondary",
+  "company_tag": "",
+  "hq_city": "",
+  "size_bucket": "",
+  "industry": "",
+  "id": "1bc63aa254ed39ec",
+  "first_seen": "2026-12-06",
+  "last_seen": "2026-12-06"
+ },
+ {
+  "title": "【上海】沪联金融科技（上海）有限公司2027校园招聘",
+  "company": "沪联金融科技（上海）有限公司2027校园招聘",
+  "locations": [
+   "上海"
+  ],
+  "location_raw": "上海",
+  "publish_time_raw": "",
+  "publish_time": "",
+  "deadline": "2026-12-30",
+  "source": "yingjiesheng",
+  "url": "https://www.yingjiesheng.com/job-008-161-477.html",
+  "extra": {
+   "section": "deadline"
+  },
+  "direction": null,
+  "direction_label": "",
+  "priority": "",
+  "region_level": "secondary",
+  "company_tag": "",
+  "hq_city": "",
+  "size_bucket": "",
+  "industry": "",
+  "id": "8eedeb416ca41ee2",
+  "first_seen": "2026-12-06",
   "last_seen": "2026-12-06"
  }
 ]
