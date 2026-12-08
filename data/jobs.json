@@ -1,5 +1,87 @@
 [
  {
+  "title": "【27校招-通用研发】机器人算法工程师（博士-工业机器人）",
+  "company": "汇川技术",
+  "locations": [
+   "南京"
+  ],
+  "location_raw": "南京",
+  "publish_time_raw": "2026-07-09T19:15:15.78676",
+  "publish_time": "2026-12-08 17:51",
+  "source": "inovance",
+  "url": "https://recruit.inovance.com/#/campus/jobs/019f4696-ca32-7d1e-b531-9988c003aa8c",
+  "extra": {
+   "segment": "集团业务-通用研发"
+  },
+  "direction": null,
+  "direction_label": "",
+  "priority": "",
+  "region_level": "other",
+  "company_tag": "",
+  "hq_city": "苏州",
+  "size_bucket": "10000+",
+  "industry": "硬件",
+  "id": "0bef33b904d57c36",
+  "first_seen": "2026-08-26",
+  "last_seen": "2026-12-08"
+ },
+ {
+  "title": "软件项目经理",
+  "company": "小米",
+  "locations": [
+   "武汉",
+   "南京"
+  ],
+  "location_raw": "武汉 南京",
+  "publish_time_raw": "2026-08-11",
+  "publish_time": "2026-12-08 12:00",
+  "source": "xiaomi",
+  "url": "https://xiaomi.jobs.f.mioffice.cn/campus/position/7670890041496832266/detail",
+  "extra": {
+   "department": "生态链",
+   "lark_job_code": "A49837"
+  },
+  "direction": null,
+  "direction_label": "",
+  "priority": "",
+  "region_level": "other",
+  "company_tag": "硬件大厂",
+  "id": "b2c7ad31b0fd4e7c",
+  "first_seen": "2026-08-24",
+  "last_seen": "2026-12-08",
+  "hq_city": "北京",
+  "size_bucket": "10000+",
+  "industry": "硬件"
+ },
+ {
+  "title": "信息流&直播投放-在线教育",
+  "company": "网易",
+  "locations": [
+   "广州"
+  ],
+  "location_raw": "广州",
+  "publish_time_raw": "1796699140000",
+  "publish_time": "2026-12-08 03:05",
+  "source": "netease",
+  "url": "https://hr.163.com/position/detail.do?id=80332",
+  "extra": {
+   "dept": "有道事业群",
+   "post_type": "市场",
+   "education": "本科"
+  },
+  "direction": null,
+  "direction_label": "",
+  "priority": "",
+  "region_level": "other",
+  "company_tag": "互联网大厂",
+  "hq_city": "杭州",
+  "size_bucket": "10000+",
+  "industry": "互联网",
+  "id": "8dc71253f1d55cd7",
+  "first_seen": "2026-12-08",
+  "last_seen": "2026-12-08"
+ },
+ {
   "title": "【27校招 - 联合动力】AIDC电源硬件工程师",
   "company": "汇川技术",
   "locations": [
@@ -24,6 +106,35 @@
   "industry": "硬件",
   "id": "783213b94bf50a02",
   "first_seen": "2026-11-20",
+  "last_seen": "2026-12-08"
+ },
+ {
+  "title": "培训",
+  "company": "长沙星耀汇传媒有限公司",
+  "locations": [
+   "长沙"
+  ],
+  "location_raw": "长沙",
+  "publish_time_raw": "2026-12-07 10:30",
+  "publish_time": "2026-12-07 10:30",
+  "source": "nowcoder",
+  "url": "",
+  "extra": {
+   "update_time": "2026-12-08 22:13",
+   "salary": "5-8K·12薪",
+   "education": "",
+   "channel": "牛聘"
+  },
+  "direction": null,
+  "direction_label": "",
+  "priority": "",
+  "region_level": "other",
+  "company_tag": "",
+  "hq_city": "",
+  "size_bucket": "",
+  "industry": "",
+  "id": "2cdc0ffeb8cddb14",
+  "first_seen": "2026-12-08",
   "last_seen": "2026-12-08"
  },
  {
@@ -53,6 +164,39 @@
   "industry": "",
   "id": "94ca036998e64fbb",
   "first_seen": "2026-12-08",
+  "last_seen": "2026-12-08"
+ },
+ {
+  "title": "成方金融科技有限公司 校招网申（26春招）",
+  "company": "成方金融科技有限公司",
+  "locations": [
+   "成都",
+   "北京",
+   "上海"
+  ],
+  "location_raw": "成都 北京 上海",
+  "publish_time_raw": "2026-04-22",
+  "publish_time": "2026-12-06 12:00",
+  "deadline": "2026-06-22",
+  "source": "nowcoder_schedule",
+  "url": "https://cfit.zhiye.com/campus",
+  "extra": {
+   "batch": "26春招",
+   "job_count": 0,
+   "industry": "金融",
+   "careers": "后端开发 测试 人事 行政 交互/设计",
+   "note": "央行系金融科技央企，技术权威度高，深耕支付与金融基础设施，行业影响力大。"
+  },
+  "direction": null,
+  "direction_label": "",
+  "priority": "",
+  "region_level": "primary",
+  "company_tag": "",
+  "hq_city": "",
+  "size_bucket": "",
+  "industry": "",
+  "id": "76f12311a3cff1ae",
+  "first_seen": "2026-12-06",
   "last_seen": "2026-12-08"
  },
  {
@@ -5458,7 +5602,7 @@
   "industry": "",
   "id": "f540870e46f41bc0",
   "first_seen": "2026-11-24",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  {
   "title": "27届-AI软件工程师-苏州",
@@ -6289,7 +6433,7 @@
   "industry": "",
   "id": "601fcbecf56309e4",
   "first_seen": "2026-12-02",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  {
   "title": "卫龙商贸 校招网申（27届秋招）",
@@ -6349,7 +6493,7 @@
   "industry": "",
   "id": "2eb7989599507d04",
   "first_seen": "2026-12-02",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  {
   "title": "四川天府银行 校招网申（27届秋招）",
@@ -6423,7 +6567,204 @@
   "industry": "",
   "id": "8239d26b5ea61574",
   "first_seen": "2026-12-02",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
+ },
+ {
+  "title": "深南电路 校招网申（27届秋招）",
+  "company": "深南电路",
+  "locations": [
+   "无锡",
+   "南通",
+   "武汉",
+   "广州",
+   "深圳",
+   "成都",
+   "北京"
+  ],
+  "location_raw": "无锡 南通 武汉 广州 深圳 成都 北京",
+  "publish_time_raw": "2026-10-26",
+  "publish_time": "2026-11-05 12:00",
+  "deadline": "2026-12-26",
+  "source": "nowcoder_schedule",
+  "url": "",
+  "extra": {
+   "batch": "27届秋招",
+   "job_count": 0,
+   "industry": "",
+   "careers": "后端开发 测试 运维 人工智能/算法 硬件工程师 电子/半导体",
+   "note": "高端印制电路板上市企业，薪酬竞争力强，电子制造赛道，封装基板研发平台完备。"
+  },
+  "direction": null,
+  "direction_label": "",
+  "priority": "",
+  "region_level": "primary",
+  "company_tag": "",
+  "hq_city": "",
+  "size_bucket": "",
+  "industry": "",
+  "id": "d093012ca8bf6553",
+  "first_seen": "2026-11-07",
+  "last_seen": "2026-12-08"
+ },
+ {
+  "title": "许昌智能 校招网申（27届秋招）",
+  "company": "许昌智能",
+  "locations": [
+   "南京",
+   "郑州",
+   "许昌",
+   "北京"
+  ],
+  "location_raw": "南京 郑州 许昌 北京",
+  "publish_time_raw": "2026-11-05",
+  "publish_time": "2026-11-05 12:00",
+  "deadline": "2027-01-05",
+  "source": "nowcoder_schedule",
+  "url": "",
+  "extra": {
+   "batch": "27届秋招",
+   "job_count": 0,
+   "industry": "",
+   "careers": "后端开发 测试 运维 研发工程师 硬件工程师 电子/半导体",
+   "note": "电力装备专精企业，薪酬规范，继电保护、智能配电设备研发项目储备充足。"
+  },
+  "direction": null,
+  "direction_label": "",
+  "priority": "",
+  "region_level": "primary",
+  "company_tag": "",
+  "hq_city": "",
+  "size_bucket": "",
+  "industry": "",
+  "id": "3ffb0cc722f5191e",
+  "first_seen": "2026-12-08",
+  "last_seen": "2026-12-08"
+ },
+ {
+  "title": "清能互联 校招网申（27届秋招）",
+  "company": "清能互联",
+  "locations": [
+   "北京"
+  ],
+  "location_raw": "北京",
+  "publish_time_raw": "2026-11-05",
+  "publish_time": "2026-11-05 12:00",
+  "deadline": "2027-01-05",
+  "source": "nowcoder_schedule",
+  "url": "",
+  "extra": {
+   "batch": "27届秋招",
+   "job_count": 0,
+   "industry": "数据服务",
+   "careers": "后端开发 数据 运维 人工智能/算法 能源 产品",
+   "note": "能源数字化科创企业，薪酬竞争力强，虚拟电厂、电力交易系统研发项目充足。"
+  },
+  "direction": null,
+  "direction_label": "",
+  "priority": "",
+  "region_level": "primary",
+  "company_tag": "",
+  "hq_city": "",
+  "size_bucket": "",
+  "industry": "",
+  "id": "2b0ef32316410a38",
+  "first_seen": "2026-12-08",
+  "last_seen": "2026-12-08"
+ },
+ {
+  "title": "奥士康科技股份有限公司 校招网申（27届秋招）",
+  "company": "奥士康科技股份有限公司",
+  "locations": [
+   "益阳",
+   "深圳",
+   "肇庆"
+  ],
+  "location_raw": "益阳 深圳 肇庆",
+  "publish_time_raw": "2026-11-05",
+  "publish_time": "2026-11-05 12:00",
+  "deadline": "2027-01-05",
+  "source": "nowcoder_schedule",
+  "url": "",
+  "extra": {
+   "batch": "27届秋招",
+   "job_count": 0,
+   "industry": "",
+   "careers": "测试 电子/半导体 机械 化工 电气/自动化 技术支持",
+   "note": "全球知名的PCB制造企业，产品应用于高端电子设备，制造工艺先进质量管理体系严谨。"
+  },
+  "direction": null,
+  "direction_label": "",
+  "priority": "",
+  "region_level": "other",
+  "company_tag": "",
+  "hq_city": "",
+  "size_bucket": "",
+  "industry": "",
+  "id": "fce40e500fb2e8cf",
+  "first_seen": "2026-12-08",
+  "last_seen": "2026-12-08"
+ },
+ {
+  "title": "山东鲁抗医药股份有限公司 校招网申（27届秋招）",
+  "company": "山东鲁抗医药股份有限公司",
+  "locations": [
+   "济宁"
+  ],
+  "location_raw": "济宁",
+  "publish_time_raw": "2026-11-05",
+  "publish_time": "2026-11-05 12:00",
+  "deadline": "2026-12-30",
+  "source": "nowcoder_schedule",
+  "url": "",
+  "extra": {
+   "batch": "27届秋招",
+   "job_count": 0,
+   "industry": "",
+   "careers": "研发工程师 机械 化工 电气/自动化 技术支持 市场/营销",
+   "note": "省属国有医药上市企业，薪酬稳定，生物合成与原料药研发生产项目储备充足。"
+  },
+  "direction": null,
+  "direction_label": "",
+  "priority": "",
+  "region_level": "other",
+  "company_tag": "",
+  "hq_city": "",
+  "size_bucket": "",
+  "industry": "",
+  "id": "2c6df8b1e8602519",
+  "first_seen": "2026-12-08",
+  "last_seen": "2026-12-08"
+ },
+ {
+  "title": "杭州格力 校招网申（27届秋招）",
+  "company": "杭州格力",
+  "locations": [
+   "杭州"
+  ],
+  "location_raw": "杭州",
+  "publish_time_raw": "2026-11-05",
+  "publish_time": "2026-11-05 12:00",
+  "deadline": "2027-01-05",
+  "source": "nowcoder_schedule",
+  "url": "",
+  "extra": {
+   "batch": "27届秋招",
+   "job_count": 0,
+   "industry": "",
+   "careers": "机械 化工 电气/自动化 能源 技术支持 管理",
+   "note": "格力全资制造基地，薪酬规范，空调整机研发智造与绿色工厂项目机会充足。"
+  },
+  "direction": null,
+  "direction_label": "",
+  "priority": "",
+  "region_level": "other",
+  "company_tag": "",
+  "hq_city": "",
+  "size_bucket": "",
+  "industry": "",
+  "id": "d14a7fea1192aeb4",
+  "first_seen": "2026-12-08",
+  "last_seen": "2026-12-08"
  },
  {
   "title": "实习生大专8K本科9K提供住宿",
@@ -6606,7 +6947,7 @@
   "industry": "",
   "id": "6ab64b7762663a42",
   "first_seen": "2026-11-28",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  {
   "title": "智元机器人 校招网申（27届秋招）",
@@ -6639,7 +6980,7 @@
   "industry": "具身智能",
   "id": "0347a28b2b1b7a3a",
   "first_seen": "2026-11-28",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  {
   "title": "中国信科-数据所（兴唐公司） 校招网申（27届秋招）",
@@ -6674,7 +7015,7 @@
   "industry": "",
   "id": "d28eece9cb163e0e",
   "first_seen": "2026-11-28",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  {
   "title": "光源资本 校招网申（27届秋招）",
@@ -6708,7 +7049,7 @@
   "industry": "",
   "id": "8cac983e6e09c0b0",
   "first_seen": "2026-11-28",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  {
   "title": "仲利国际 校招网申（27届秋招）",
@@ -6773,7 +7114,7 @@
   "industry": "",
   "id": "c427f5973904906d",
   "first_seen": "2026-11-28",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  {
   "title": "云南信托 校招网申（27届秋招）",
@@ -6809,7 +7150,7 @@
   "industry": "",
   "id": "b4aab8807325a206",
   "first_seen": "2026-11-09",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  {
   "title": "HelloTalk 校招网申（27届秋招）",
@@ -6840,7 +7181,7 @@
   "industry": "",
   "id": "a27da777ae5594fa",
   "first_seen": "2026-12-02",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  {
   "title": "山东海洋集团有限公司 校招网申（27届秋招）",
@@ -6908,7 +7249,7 @@
   "industry": "",
   "id": "8f23809415d37918",
   "first_seen": "2026-12-02",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  {
   "title": "Web Web前端开发工程师",
@@ -7053,7 +7394,7 @@
   "industry": "",
   "id": "99e8f7369b07b20c",
   "first_seen": "2026-11-24",
-  "last_seen": "2026-12-05"
+  "last_seen": "2026-12-08"
  },
  {
   "title": "信息安全产品经理",
@@ -9943,6 +10284,60 @@
   "last_seen": "2026-11-28"
  },
  {
+  "title": "大客户经理-国际部",
+  "company": "小米",
+  "locations": [
+   "北京"
+  ],
+  "location_raw": "北京",
+  "publish_time_raw": "2026-10-28",
+  "publish_time": "2026-10-28 12:00",
+  "source": "xiaomi",
+  "url": "https://xiaomi.jobs.f.mioffice.cn/campus/position/7701601049186945318/detail",
+  "extra": {
+   "department": "国际业务部",
+   "lark_job_code": "A224523"
+  },
+  "direction": null,
+  "direction_label": "",
+  "priority": "",
+  "region_level": "primary",
+  "company_tag": "硬件大厂",
+  "hq_city": "北京",
+  "size_bucket": "10000+",
+  "industry": "硬件",
+  "id": "03bbaca09299d11e",
+  "first_seen": "2026-12-08",
+  "last_seen": "2026-12-08"
+ },
+ {
+  "title": "销售管理-国际部",
+  "company": "小米",
+  "locations": [
+   "北京"
+  ],
+  "location_raw": "北京",
+  "publish_time_raw": "2026-10-28",
+  "publish_time": "2026-10-28 12:00",
+  "source": "xiaomi",
+  "url": "https://xiaomi.jobs.f.mioffice.cn/campus/position/7701601416657258802/detail",
+  "extra": {
+   "department": "国际业务部",
+   "lark_job_code": "A164158A"
+  },
+  "direction": null,
+  "direction_label": "",
+  "priority": "",
+  "region_level": "primary",
+  "company_tag": "硬件大厂",
+  "hq_city": "北京",
+  "size_bucket": "10000+",
+  "industry": "硬件",
+  "id": "33413a13027db9a2",
+  "first_seen": "2026-12-08",
+  "last_seen": "2026-12-08"
+ },
+ {
   "title": "推荐大模型&LLM应用研究算法实习生 - TikTok算法",
   "company": "字节跳动",
   "locations": [
@@ -11264,43 +11659,6 @@
   "id": "26f8db2d1cc634d7",
   "first_seen": "2026-10-26",
   "last_seen": "2026-10-27"
- },
- {
-  "title": "深南电路 校招网申（27届秋招）",
-  "company": "深南电路",
-  "locations": [
-   "无锡",
-   "南通",
-   "武汉",
-   "广州",
-   "深圳",
-   "成都",
-   "北京"
-  ],
-  "location_raw": "无锡 南通 武汉 广州 深圳 成都 北京",
-  "publish_time_raw": "2026-10-26",
-  "publish_time": "2026-10-26 12:00",
-  "deadline": "2026-12-26",
-  "source": "nowcoder_schedule",
-  "url": "",
-  "extra": {
-   "batch": "27届秋招",
-   "job_count": 0,
-   "industry": "",
-   "careers": "后端开发 测试 运维 人工智能/算法 硬件工程师 电子/半导体",
-   "note": "高端印制电路板上市企业，薪酬竞争力强，电子制造赛道，封装基板研发平台完备。"
-  },
-  "direction": null,
-  "direction_label": "",
-  "priority": "",
-  "region_level": "primary",
-  "company_tag": "",
-  "hq_city": "",
-  "size_bucket": "",
-  "industry": "",
-  "id": "d093012ca8bf6553",
-  "first_seen": "2026-11-07",
-  "last_seen": "2026-11-11"
  },
  {
   "title": "施耐德电气 校招网申（27届秋招）",
@@ -33343,6 +33701,33 @@
   "last_seen": "2026-11-28"
  },
  {
+  "title": "产品操盘专员-local",
+  "company": "小米",
+  "locations": [
+   "首尔"
+  ],
+  "location_raw": "首尔",
+  "publish_time_raw": "2026-10-09",
+  "publish_time": "2026-10-09 12:00",
+  "source": "xiaomi",
+  "url": "https://xiaomi.jobs.f.mioffice.cn/campus/position/7694594747994097962/detail",
+  "extra": {
+   "department": "国际业务部",
+   "lark_job_code": "A212901"
+  },
+  "direction": null,
+  "direction_label": "",
+  "priority": "",
+  "region_level": "other",
+  "company_tag": "硬件大厂",
+  "hq_city": "北京",
+  "size_bucket": "10000+",
+  "industry": "硬件",
+  "id": "df535d829e0d34be",
+  "first_seen": "2026-12-08",
+  "last_seen": "2026-12-08"
+ },
+ {
   "title": "存算研发工程师（工程方向/存算与AI） - 芯片研发",
   "company": "字节跳动",
   "locations": [
@@ -42752,7 +43137,7 @@
   "industry": "",
   "id": "99f24c550bea4f6f",
   "first_seen": "2026-11-01",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  {
   "title": "智能审计专员",
@@ -60218,7 +60603,7 @@
   "industry": "",
   "id": "572610d496d025b2",
   "first_seen": "2026-09-13",
-  "last_seen": "2026-12-02"
+  "last_seen": "2026-12-08"
  },
  {
   "title": "工艺工程师",
@@ -80717,32 +81102,6 @@
   "last_seen": "2026-12-08"
  },
  {
-  "title": "【27校招-通用研发】机器人算法工程师（博士-工业机器人）",
-  "company": "汇川技术",
-  "locations": [
-   "南京"
-  ],
-  "location_raw": "南京",
-  "publish_time_raw": "2026-07-09T19:15:15.78676",
-  "publish_time": "2026-08-28 13:44",
-  "source": "inovance",
-  "url": "https://recruit.inovance.com/#/campus/jobs/019f4696-ca32-7d1e-b531-9988c003aa8c",
-  "extra": {
-   "segment": "集团业务-通用研发"
-  },
-  "direction": null,
-  "direction_label": "",
-  "priority": "",
-  "region_level": "other",
-  "company_tag": "",
-  "hq_city": "苏州",
-  "size_bucket": "10000+",
-  "industry": "硬件",
-  "id": "0bef33b904d57c36",
-  "first_seen": "2026-08-26",
-  "last_seen": "2026-12-08"
- },
- {
   "title": "2027届校招-测试工程师（溧阳）",
   "company": "未岚大陆",
   "locations": [
@@ -98474,7 +98833,7 @@
   "industry": "互联网",
   "id": "50ff04694105647c",
   "first_seen": "2026-08-26",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  {
   "title": "恒生电子 校招网申（27届秋招）",
@@ -111359,34 +111718,6 @@
   "region_level": "secondary",
   "company_tag": "硬件大厂",
   "id": "80b3327e9874fe17",
-  "first_seen": "2026-08-24",
-  "last_seen": "2026-12-08",
-  "hq_city": "北京",
-  "size_bucket": "10000+",
-  "industry": "硬件"
- },
- {
-  "title": "软件项目经理",
-  "company": "小米",
-  "locations": [
-   "武汉",
-   "南京"
-  ],
-  "location_raw": "武汉 南京",
-  "publish_time_raw": "2026-08-11",
-  "publish_time": "2026-08-11 12:00",
-  "source": "xiaomi",
-  "url": "https://xiaomi.jobs.f.mioffice.cn/campus/position/7670890041496832266/detail",
-  "extra": {
-   "department": "生态链",
-   "lark_job_code": "A49837"
-  },
-  "direction": null,
-  "direction_label": "",
-  "priority": "",
-  "region_level": "other",
-  "company_tag": "硬件大厂",
-  "id": "b2c7ad31b0fd4e7c",
   "first_seen": "2026-08-24",
   "last_seen": "2026-12-08",
   "hq_city": "北京",
@@ -124419,7 +124750,7 @@
   "industry": "",
   "id": "1e61d55eabf91909",
   "first_seen": "2026-08-31",
-  "last_seen": "2026-12-03"
+  "last_seen": "2026-12-08"
  },
  {
   "title": "27校招|班课老师-双休+12w保底年薪 30+城市可选",
@@ -130044,39 +130375,6 @@
   "last_seen": "2026-11-30"
  },
  {
-  "title": "成方金融科技有限公司 校招网申（26春招）",
-  "company": "成方金融科技有限公司",
-  "locations": [
-   "成都",
-   "北京",
-   "上海"
-  ],
-  "location_raw": "成都 北京 上海",
-  "publish_time_raw": "2026-04-22",
-  "publish_time": "2026-04-22 12:00",
-  "deadline": "2026-06-22",
-  "source": "nowcoder_schedule",
-  "url": "https://cfit.zhiye.com/campus",
-  "extra": {
-   "batch": "26春招",
-   "job_count": 0,
-   "industry": "金融",
-   "careers": "后端开发 测试 人事 行政 交互/设计",
-   "note": "央行系金融科技央企，技术权威度高，深耕支付与金融基础设施，行业影响力大。"
-  },
-  "direction": null,
-  "direction_label": "",
-  "priority": "",
-  "region_level": "primary",
-  "company_tag": "",
-  "hq_city": "",
-  "size_bucket": "",
-  "industry": "",
-  "id": "76f12311a3cff1ae",
-  "first_seen": "2026-12-06",
-  "last_seen": "2026-12-07"
- },
- {
   "title": "媒介推广专员",
   "company": "青岛黛优佳生物科技有限公司",
   "locations": [
@@ -133379,7 +133677,7 @@
   "industry": "",
   "id": "32429f882785643a",
   "first_seen": "2026-10-12",
-  "last_seen": "2026-12-02"
+  "last_seen": "2026-12-08"
  },
  {
   "title": "模具工程师",
@@ -133408,7 +133706,7 @@
   "industry": "",
   "id": "b95285447b8c50f0",
   "first_seen": "2026-11-02",
-  "last_seen": "2026-11-02"
+  "last_seen": "2026-12-08"
  },
  {
   "title": "产品工艺工程师",
@@ -153451,7 +153749,7 @@
   "industry": "互联网",
   "id": "9d72d1cdbb8871d3",
   "first_seen": "2026-08-27",
-  "last_seen": "2026-08-27"
+  "last_seen": "2026-12-08"
  },
  {
   "title": "IDC流程管理 - AI算力基础设施",
@@ -159846,7 +160144,7 @@
   "industry": "",
   "id": "f38e979a8ec058fb",
   "first_seen": "2026-09-04",
-  "last_seen": "2026-11-23"
+  "last_seen": "2026-12-08"
  },
  {
   "title": "SLG游戏版本运营【2027届】",
@@ -207886,7 +208184,7 @@
   "industry": "",
   "id": "e94c89054bb651af",
   "first_seen": "2026-11-15",
-  "last_seen": "2026-11-17"
+  "last_seen": "2026-12-08"
  },
  {
   "title": "越南类自营项目渠道实习生 - TikTok Shop",
@@ -218841,7 +219139,7 @@
   "industry": "互联网",
   "id": "9aee6a794223c2c9",
   "first_seen": "2026-12-05",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  {
   "title": "策略产品实习生 - 抖音电商",
@@ -221776,6 +222074,801 @@
   "size_bucket": "10000+",
   "industry": "互联网",
   "id": "e950c32d3cadbc70",
+  "first_seen": "2026-12-08",
+  "last_seen": "2026-12-08"
+ },
+ {
+  "title": "OVBU-统一多模态视频生成和编辑模型研究",
+  "company": "腾讯",
+  "locations": [
+   "深圳",
+   "北京"
+  ],
+  "location_raw": "深圳总部 北京 ",
+  "publish_time_raw": "",
+  "publish_time": "",
+  "source": "tencent",
+  "url": "https://join.qq.com/post.html?postId=1289260972397445122",
+  "extra": {
+   "project": "青云计划-应届生",
+   "recruit_label": "应届毕业生 青云计划",
+   "bgs": "PCG "
+  },
+  "direction": null,
+  "direction_label": "",
+  "priority": "",
+  "region_level": "primary",
+  "company_tag": "互联网大厂",
+  "hq_city": "深圳",
+  "size_bucket": "10000+",
+  "industry": "互联网",
+  "id": "f903e006d054cac0",
+  "first_seen": "2026-12-08",
+  "last_seen": "2026-12-08"
+ },
+ {
+  "title": "东南亚跨境行业运营实习生 - TikTok Shop",
+  "company": "字节跳动",
+  "locations": [
+   "上海"
+  ],
+  "location_raw": "上海",
+  "publish_time_raw": "",
+  "publish_time": "",
+  "source": "bytedance",
+  "url": "https://jobs.bytedance.com/campus/position/7716846336024430901/detail",
+  "extra": {
+   "category": "运营",
+   "recruit_type": "日常实习",
+   "subject": "",
+   "code": ""
+  },
+  "direction": null,
+  "direction_label": "",
+  "priority": "",
+  "region_level": "secondary",
+  "company_tag": "互联网大厂",
+  "hq_city": "北京",
+  "size_bucket": "10000+",
+  "industry": "互联网",
+  "id": "632f8e573fadbb17",
+  "first_seen": "2026-12-08",
+  "last_seen": "2026-12-08"
+ },
+ {
+  "title": "BNPL解决方案实习生 - 国际支付",
+  "company": "字节跳动",
+  "locations": [
+   "上海",
+   "北京",
+   "深圳"
+  ],
+  "location_raw": "上海、北京、深圳",
+  "publish_time_raw": "",
+  "publish_time": "",
+  "source": "bytedance",
+  "url": "https://jobs.bytedance.com/campus/position/7716524865799112965/detail",
+  "extra": {
+   "category": "产品",
+   "recruit_type": "日常实习",
+   "subject": "",
+   "code": ""
+  },
+  "direction": null,
+  "direction_label": "",
+  "priority": "",
+  "region_level": "primary",
+  "company_tag": "互联网大厂",
+  "hq_city": "北京",
+  "size_bucket": "10000+",
+  "industry": "互联网",
+  "id": "b0b2ce2be4167682",
+  "first_seen": "2026-12-08",
+  "last_seen": "2026-12-08"
+ },
+ {
+  "title": "增长策略运营实习生 - 抖音运营",
+  "company": "字节跳动",
+  "locations": [
+   "北京"
+  ],
+  "location_raw": "北京",
+  "publish_time_raw": "",
+  "publish_time": "",
+  "source": "bytedance",
+  "url": "https://jobs.bytedance.com/campus/position/7713902133988772149/detail",
+  "extra": {
+   "category": "运营",
+   "recruit_type": "日常实习",
+   "subject": "",
+   "code": ""
+  },
+  "direction": null,
+  "direction_label": "",
+  "priority": "",
+  "region_level": "primary",
+  "company_tag": "互联网大厂",
+  "hq_city": "北京",
+  "size_bucket": "10000+",
+  "industry": "互联网",
+  "id": "91533a53cb2393d9",
+  "first_seen": "2026-12-08",
+  "last_seen": "2026-12-08"
+ },
+ {
+  "title": "图文推荐算法工程师（大模型驱动的意图理解与个性化分发推荐） - TikTok算法",
+  "company": "字节跳动",
+  "locations": [
+   "北京",
+   "上海"
+  ],
+  "location_raw": "北京、上海",
+  "publish_time_raw": "",
+  "publish_time": "",
+  "source": "bytedance",
+  "url": "https://jobs.bytedance.com/campus/position/7668648217572182325/detail",
+  "extra": {
+   "category": "研发 - 算法",
+   "recruit_type": "正式",
+   "subject": "2027届校园招聘",
+   "code": ""
+  },
+  "direction": null,
+  "direction_label": "",
+  "priority": "",
+  "region_level": "primary",
+  "company_tag": "互联网大厂",
+  "hq_city": "北京",
+  "size_bucket": "10000+",
+  "industry": "互联网",
+  "id": "5d839acc64e78d26",
+  "first_seen": "2026-12-08",
+  "last_seen": "2026-12-08"
+ },
+ {
+  "title": "音频多模态大模型数据实习生-Seed大模型人才实习",
+  "company": "字节跳动",
+  "locations": [
+   "北京"
+  ],
+  "location_raw": "北京",
+  "publish_time_raw": "",
+  "publish_time": "",
+  "source": "bytedance",
+  "url": "https://jobs.bytedance.com/campus/position/7623008772702652677/detail",
+  "extra": {
+   "category": "研发 - 基础架构",
+   "recruit_type": "实习",
+   "subject": "",
+   "code": ""
+  },
+  "direction": null,
+  "direction_label": "",
+  "priority": "",
+  "region_level": "primary",
+  "company_tag": "互联网大厂",
+  "hq_city": "北京",
+  "size_bucket": "10000+",
+  "industry": "互联网",
+  "id": "8d86104705c365c6",
+  "first_seen": "2026-12-08",
+  "last_seen": "2026-12-08"
+ },
+ {
+  "title": "支付增长策略产品实习生 - 国际支付",
+  "company": "字节跳动",
+  "locations": [
+   "上海",
+   "深圳"
+  ],
+  "location_raw": "上海、深圳",
+  "publish_time_raw": "",
+  "publish_time": "",
+  "source": "bytedance",
+  "url": "https://jobs.bytedance.com/campus/position/7716528714293905669/detail",
+  "extra": {
+   "category": "产品",
+   "recruit_type": "日常实习",
+   "subject": "",
+   "code": ""
+  },
+  "direction": null,
+  "direction_label": "",
+  "priority": "",
+  "region_level": "secondary",
+  "company_tag": "互联网大厂",
+  "hq_city": "北京",
+  "size_bucket": "10000+",
+  "industry": "互联网",
+  "id": "3812994d7a6e601a",
+  "first_seen": "2026-12-08",
+  "last_seen": "2026-12-08"
+ },
+ {
+  "title": "豆包经营分析实习生 - 抖音搜索",
+  "company": "字节跳动",
+  "locations": [
+   "北京",
+   "上海"
+  ],
+  "location_raw": "北京、上海",
+  "publish_time_raw": "",
+  "publish_time": "",
+  "source": "bytedance",
+  "url": "https://jobs.bytedance.com/campus/position/7716468225357449525/detail",
+  "extra": {
+   "category": "产品 - 数据分析",
+   "recruit_type": "日常实习",
+   "subject": "",
+   "code": ""
+  },
+  "direction": null,
+  "direction_label": "",
+  "priority": "",
+  "region_level": "primary",
+  "company_tag": "互联网大厂",
+  "hq_city": "北京",
+  "size_bucket": "10000+",
+  "industry": "互联网",
+  "id": "41a64ee89b196f29",
+  "first_seen": "2026-12-08",
+  "last_seen": "2026-12-08"
+ },
+ {
+  "title": "增长策略产品实习生 - 番茄小说",
+  "company": "字节跳动",
+  "locations": [
+   "北京"
+  ],
+  "location_raw": "北京",
+  "publish_time_raw": "",
+  "publish_time": "",
+  "source": "bytedance",
+  "url": "https://jobs.bytedance.com/campus/position/7714588045711591685/detail",
+  "extra": {
+   "category": "产品",
+   "recruit_type": "日常实习",
+   "subject": "",
+   "code": ""
+  },
+  "direction": null,
+  "direction_label": "",
+  "priority": "",
+  "region_level": "primary",
+  "company_tag": "互联网大厂",
+  "hq_city": "北京",
+  "size_bucket": "10000+",
+  "industry": "互联网",
+  "id": "4dad6780f4a1d551",
+  "first_seen": "2026-12-08",
+  "last_seen": "2026-12-08"
+ },
+ {
+  "title": "AI产品设计师（美学评测方向） - TikTok设计",
+  "company": "字节跳动",
+  "locations": [
+   "上海",
+   "北京"
+  ],
+  "location_raw": "上海、北京",
+  "publish_time_raw": "",
+  "publish_time": "",
+  "source": "bytedance",
+  "url": "https://jobs.bytedance.com/campus/position/7713882911276288309/detail",
+  "extra": {
+   "category": "设计",
+   "recruit_type": "正式",
+   "subject": "2027届校园招聘",
+   "code": ""
+  },
+  "direction": null,
+  "direction_label": "",
+  "priority": "",
+  "region_level": "primary",
+  "company_tag": "互联网大厂",
+  "hq_city": "北京",
+  "size_bucket": "10000+",
+  "industry": "互联网",
+  "id": "5e47dc71109670f0",
+  "first_seen": "2026-12-08",
+  "last_seen": "2026-12-08"
+ },
+ {
+  "title": "内容营销实习生（达人方向） - 抖音",
+  "company": "字节跳动",
+  "locations": [
+   "北京",
+   "深圳"
+  ],
+  "location_raw": "北京、深圳",
+  "publish_time_raw": "",
+  "publish_time": "",
+  "source": "bytedance",
+  "url": "https://jobs.bytedance.com/campus/position/7712784958528178485/detail",
+  "extra": {
+   "category": "运营",
+   "recruit_type": "日常实习",
+   "subject": "",
+   "code": ""
+  },
+  "direction": null,
+  "direction_label": "",
+  "priority": "",
+  "region_level": "primary",
+  "company_tag": "互联网大厂",
+  "hq_city": "北京",
+  "size_bucket": "10000+",
+  "industry": "互联网",
+  "id": "3d6735a3923b653a",
+  "first_seen": "2026-12-08",
+  "last_seen": "2026-12-08"
+ },
+ {
+  "title": "主播运营实习生 - 抖音直播",
+  "company": "字节跳动",
+  "locations": [
+   "北京"
+  ],
+  "location_raw": "北京",
+  "publish_time_raw": "",
+  "publish_time": "",
+  "source": "bytedance",
+  "url": "https://jobs.bytedance.com/campus/position/7711642971551156485/detail",
+  "extra": {
+   "category": "运营",
+   "recruit_type": "日常实习",
+   "subject": "",
+   "code": ""
+  },
+  "direction": null,
+  "direction_label": "",
+  "priority": "",
+  "region_level": "primary",
+  "company_tag": "互联网大厂",
+  "hq_city": "北京",
+  "size_bucket": "10000+",
+  "industry": "互联网",
+  "id": "703d41dcfb51788d",
+  "first_seen": "2026-12-08",
+  "last_seen": "2026-12-08"
+ },
+ {
+  "title": "AI Agent研发工程师（客服方向） - 火山引擎",
+  "company": "字节跳动",
+  "locations": [
+   "北京",
+   "上海",
+   "深圳"
+  ],
+  "location_raw": "北京、上海、深圳",
+  "publish_time_raw": "",
+  "publish_time": "",
+  "source": "bytedance",
+  "url": "https://jobs.bytedance.com/campus/position/7668200707203303733/detail",
+  "extra": {
+   "category": "研发 - 后端",
+   "recruit_type": "正式",
+   "subject": "2027届校园招聘",
+   "code": ""
+  },
+  "direction": null,
+  "direction_label": "",
+  "priority": "",
+  "region_level": "primary",
+  "company_tag": "互联网大厂",
+  "hq_city": "北京",
+  "size_bucket": "10000+",
+  "industry": "互联网",
+  "id": "9b5ee1a21857909e",
+  "first_seen": "2026-12-08",
+  "last_seen": "2026-12-08"
+ },
+ {
+  "title": "东南亚跨境行业运营实习生 - TikTok Shop",
+  "company": "字节跳动",
+  "locations": [
+   "上海"
+  ],
+  "location_raw": "上海",
+  "publish_time_raw": "",
+  "publish_time": "",
+  "source": "bytedance",
+  "url": "https://jobs.bytedance.com/campus/position/7716833905160947973/detail",
+  "extra": {
+   "category": "运营",
+   "recruit_type": "日常实习",
+   "subject": "",
+   "code": ""
+  },
+  "direction": null,
+  "direction_label": "",
+  "priority": "",
+  "region_level": "secondary",
+  "company_tag": "互联网大厂",
+  "hq_city": "北京",
+  "size_bucket": "10000+",
+  "industry": "互联网",
+  "id": "419595db1d3c5940",
+  "first_seen": "2026-12-08",
+  "last_seen": "2026-12-08"
+ },
+ {
+  "title": "多模态数据算法实习生 - 模型数据工程",
+  "company": "字节跳动",
+  "locations": [
+   "北京"
+  ],
+  "location_raw": "北京",
+  "publish_time_raw": "",
+  "publish_time": "",
+  "source": "bytedance",
+  "url": "https://jobs.bytedance.com/campus/position/7716469454121584949/detail",
+  "extra": {
+   "category": "研发 - 算法",
+   "recruit_type": "日常实习",
+   "subject": "",
+   "code": ""
+  },
+  "direction": null,
+  "direction_label": "",
+  "priority": "",
+  "region_level": "primary",
+  "company_tag": "互联网大厂",
+  "hq_city": "北京",
+  "size_bucket": "10000+",
+  "industry": "互联网",
+  "id": "bd6b61fc05f525b9",
+  "first_seen": "2026-12-08",
+  "last_seen": "2026-12-08"
+ },
+ {
+  "title": "AI产品实习生 - 抖音基础体验",
+  "company": "字节跳动",
+  "locations": [
+   "北京"
+  ],
+  "location_raw": "北京",
+  "publish_time_raw": "",
+  "publish_time": "",
+  "source": "bytedance",
+  "url": "https://jobs.bytedance.com/campus/position/7714160368138422581/detail",
+  "extra": {
+   "category": "产品",
+   "recruit_type": "日常实习",
+   "subject": "",
+   "code": ""
+  },
+  "direction": null,
+  "direction_label": "",
+  "priority": "",
+  "region_level": "primary",
+  "company_tag": "互联网大厂",
+  "hq_city": "北京",
+  "size_bucket": "10000+",
+  "industry": "互联网",
+  "id": "fba3bd52d1787d60",
+  "first_seen": "2026-12-08",
+  "last_seen": "2026-12-08"
+ },
+ {
+  "title": "活动创意设计实习生 - TikTok设计",
+  "company": "字节跳动",
+  "locations": [
+   "北京"
+  ],
+  "location_raw": "北京",
+  "publish_time_raw": "",
+  "publish_time": "",
+  "source": "bytedance",
+  "url": "https://jobs.bytedance.com/campus/position/7651552142654589189/detail",
+  "extra": {
+   "category": "设计",
+   "recruit_type": "日常实习",
+   "subject": "",
+   "code": ""
+  },
+  "direction": null,
+  "direction_label": "",
+  "priority": "",
+  "region_level": "primary",
+  "company_tag": "互联网大厂",
+  "hq_city": "北京",
+  "size_bucket": "10000+",
+  "industry": "互联网",
+  "id": "28800aaa71164dd5",
+  "first_seen": "2026-12-08",
+  "last_seen": "2026-12-08"
+ },
+ {
+  "title": "AIGC产品实习生 - Data-抖音/直播/电商/剪映",
+  "company": "字节跳动",
+  "locations": [
+   "北京",
+   "上海",
+   "深圳"
+  ],
+  "location_raw": "北京、上海、深圳",
+  "publish_time_raw": "",
+  "publish_time": "",
+  "source": "bytedance",
+  "url": "https://jobs.bytedance.com/campus/position/7716817537443399989/detail",
+  "extra": {
+   "category": "产品 - 产品经理",
+   "recruit_type": "日常实习",
+   "subject": "",
+   "code": ""
+  },
+  "direction": null,
+  "direction_label": "",
+  "priority": "",
+  "region_level": "primary",
+  "company_tag": "互联网大厂",
+  "hq_city": "北京",
+  "size_bucket": "10000+",
+  "industry": "互联网",
+  "id": "fbcef88483bc1366",
+  "first_seen": "2026-12-08",
+  "last_seen": "2026-12-08"
+ },
+ {
+  "title": "ByteSRC运营实习生 - 安全与风控",
+  "company": "字节跳动",
+  "locations": [
+   "北京"
+  ],
+  "location_raw": "北京",
+  "publish_time_raw": "",
+  "publish_time": "",
+  "source": "bytedance",
+  "url": "https://jobs.bytedance.com/campus/position/7715050581326170373/detail",
+  "extra": {
+   "category": "运营",
+   "recruit_type": "日常实习",
+   "subject": "",
+   "code": ""
+  },
+  "direction": null,
+  "direction_label": "",
+  "priority": "",
+  "region_level": "primary",
+  "company_tag": "互联网大厂",
+  "hq_city": "北京",
+  "size_bucket": "10000+",
+  "industry": "互联网",
+  "id": "f9151116b800c8a3",
+  "first_seen": "2026-12-08",
+  "last_seen": "2026-12-08"
+ },
+ {
+  "title": "电商运营实习生 - TikTok Shop",
+  "company": "字节跳动",
+  "locations": [
+   "上海"
+  ],
+  "location_raw": "上海",
+  "publish_time_raw": "",
+  "publish_time": "",
+  "source": "bytedance",
+  "url": "https://jobs.bytedance.com/campus/position/7712411894372190469/detail",
+  "extra": {
+   "category": "运营",
+   "recruit_type": "日常实习",
+   "subject": "",
+   "code": ""
+  },
+  "direction": null,
+  "direction_label": "",
+  "priority": "",
+  "region_level": "secondary",
+  "company_tag": "互联网大厂",
+  "hq_city": "北京",
+  "size_bucket": "10000+",
+  "industry": "互联网",
+  "id": "39320e0e7b52b821",
+  "first_seen": "2026-12-08",
+  "last_seen": "2026-12-08"
+ },
+ {
+  "title": "创作者运营实习生（新媒体方向） - 番茄小说",
+  "company": "字节跳动",
+  "locations": [
+   "北京"
+  ],
+  "location_raw": "北京",
+  "publish_time_raw": "",
+  "publish_time": "",
+  "source": "bytedance",
+  "url": "https://jobs.bytedance.com/campus/position/7716508900451502389/detail",
+  "extra": {
+   "category": "运营",
+   "recruit_type": "日常实习",
+   "subject": "",
+   "code": ""
+  },
+  "direction": null,
+  "direction_label": "",
+  "priority": "",
+  "region_level": "primary",
+  "company_tag": "互联网大厂",
+  "hq_city": "北京",
+  "size_bucket": "10000+",
+  "industry": "互联网",
+  "id": "49757d6236a11566",
+  "first_seen": "2026-12-08",
+  "last_seen": "2026-12-08"
+ },
+ {
+  "title": "抖音运营营销实习生 - 抖音运营",
+  "company": "字节跳动",
+  "locations": [
+   "北京"
+  ],
+  "location_raw": "北京",
+  "publish_time_raw": "",
+  "publish_time": "",
+  "source": "bytedance",
+  "url": "https://jobs.bytedance.com/campus/position/7715289012628310277/detail",
+  "extra": {
+   "category": "运营",
+   "recruit_type": "日常实习",
+   "subject": "",
+   "code": ""
+  },
+  "direction": null,
+  "direction_label": "",
+  "priority": "",
+  "region_level": "primary",
+  "company_tag": "互联网大厂",
+  "hq_city": "北京",
+  "size_bucket": "10000+",
+  "industry": "互联网",
+  "id": "a6bc47c416ea19e7",
+  "first_seen": "2026-12-08",
+  "last_seen": "2026-12-08"
+ },
+ {
+  "title": "菲律宾内容策略运营实习生 - TikTok Shop",
+  "company": "字节跳动",
+  "locations": [
+   "上海"
+  ],
+  "location_raw": "上海",
+  "publish_time_raw": "",
+  "publish_time": "",
+  "source": "bytedance",
+  "url": "https://jobs.bytedance.com/campus/position/7714973714205247749/detail",
+  "extra": {
+   "category": "运营",
+   "recruit_type": "日常实习",
+   "subject": "",
+   "code": ""
+  },
+  "direction": null,
+  "direction_label": "",
+  "priority": "",
+  "region_level": "secondary",
+  "company_tag": "互联网大厂",
+  "hq_city": "北京",
+  "size_bucket": "10000+",
+  "industry": "互联网",
+  "id": "d27801a96e46db35",
+  "first_seen": "2026-12-08",
+  "last_seen": "2026-12-08"
+ },
+ {
+  "title": "后端开发工程师（抖音搜索） - 抖音用户产品",
+  "company": "字节跳动",
+  "locations": [
+   "北京",
+   "上海"
+  ],
+  "location_raw": "北京、上海",
+  "publish_time_raw": "",
+  "publish_time": "",
+  "source": "bytedance",
+  "url": "https://jobs.bytedance.com/campus/position/7677445885550168373/detail",
+  "extra": {
+   "category": "研发 - 后端",
+   "recruit_type": "正式",
+   "subject": "2027届校园招聘",
+   "code": ""
+  },
+  "direction": null,
+  "direction_label": "",
+  "priority": "",
+  "region_level": "primary",
+  "company_tag": "互联网大厂",
+  "hq_city": "北京",
+  "size_bucket": "10000+",
+  "industry": "互联网",
+  "id": "45606f08d2cfa166",
+  "first_seen": "2026-12-08",
+  "last_seen": "2026-12-08"
+ },
+ {
+  "title": "AI策略运营实习生 - AI数据与安全",
+  "company": "字节跳动",
+  "locations": [
+   "北京"
+  ],
+  "location_raw": "北京",
+  "publish_time_raw": "",
+  "publish_time": "",
+  "source": "bytedance",
+  "url": "https://jobs.bytedance.com/campus/position/7716791179459528965/detail",
+  "extra": {
+   "category": "运营",
+   "recruit_type": "日常实习",
+   "subject": "",
+   "code": ""
+  },
+  "direction": null,
+  "direction_label": "",
+  "priority": "",
+  "region_level": "primary",
+  "company_tag": "互联网大厂",
+  "hq_city": "北京",
+  "size_bucket": "10000+",
+  "industry": "互联网",
+  "id": "054c1ba344042bcb",
+  "first_seen": "2026-12-08",
+  "last_seen": "2026-12-08"
+ },
+ {
+  "title": "数据分析实习生 - 财经业务",
+  "company": "字节跳动",
+  "locations": [
+   "北京"
+  ],
+  "location_raw": "北京",
+  "publish_time_raw": "",
+  "publish_time": "",
+  "source": "bytedance",
+  "url": "https://jobs.bytedance.com/campus/position/7714908489626159413/detail",
+  "extra": {
+   "category": "产品 - 数据分析",
+   "recruit_type": "日常实习",
+   "subject": "",
+   "code": ""
+  },
+  "direction": null,
+  "direction_label": "",
+  "priority": "",
+  "region_level": "primary",
+  "company_tag": "互联网大厂",
+  "hq_city": "北京",
+  "size_bucket": "10000+",
+  "industry": "互联网",
+  "id": "d33bdb7a5ed644ba",
+  "first_seen": "2026-12-08",
+  "last_seen": "2026-12-08"
+ },
+ {
+  "title": "IT项目经理 - IT",
+  "company": "字节跳动",
+  "locations": [
+   "北京"
+  ],
+  "location_raw": "北京",
+  "publish_time_raw": "",
+  "publish_time": "",
+  "source": "bytedance",
+  "url": "https://jobs.bytedance.com/campus/position/7713915477555448069/detail",
+  "extra": {
+   "category": "职能 / 支持 - IT支持",
+   "recruit_type": "正式",
+   "subject": "2027届校园招聘",
+   "code": ""
+  },
+  "direction": null,
+  "direction_label": "",
+  "priority": "",
+  "region_level": "primary",
+  "company_tag": "互联网大厂",
+  "hq_city": "北京",
+  "size_bucket": "10000+",
+  "industry": "互联网",
+  "id": "8aadc4056ab48691",
   "first_seen": "2026-12-08",
   "last_seen": "2026-12-08"
  }
