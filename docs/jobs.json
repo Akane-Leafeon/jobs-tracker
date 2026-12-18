@@ -1,5 +1,34 @@
 [
  {
+  "title": "集成电路IC设计",
+  "company": "苏州宽温电子科技有限公司",
+  "locations": [
+   "苏州"
+  ],
+  "location_raw": "苏州",
+  "publish_time_raw": "2026-12-18 10:22",
+  "publish_time": "2026-12-18 10:22",
+  "source": "nowcoder",
+  "url": "",
+  "extra": {
+   "update_time": "2026-12-18 17:02",
+   "salary": "6-8K·13薪",
+   "education": "",
+   "channel": "牛聘"
+  },
+  "direction": null,
+  "direction_label": "",
+  "priority": "",
+  "region_level": "other",
+  "company_tag": "",
+  "hq_city": "",
+  "size_bucket": "",
+  "industry": "",
+  "id": "484ed2a53eb98a60",
+  "first_seen": "2026-12-18",
+  "last_seen": "2026-12-18"
+ },
+ {
   "title": "实施工程师",
   "company": "卫宁健康科技集团股份有限公司",
   "locations": [
@@ -2187,7 +2216,7 @@
   "industry": "",
   "id": "76f12311a3cff1ae",
   "first_seen": "2026-12-06",
-  "last_seen": "2026-12-17"
+  "last_seen": "2026-12-18"
  },
  {
   "title": "Java",
@@ -3731,7 +3760,7 @@
   "company_tag": "硬件大厂",
   "id": "725f8416fd229685",
   "first_seen": "2026-08-24",
-  "last_seen": "2026-12-17",
+  "last_seen": "2026-12-18",
   "hq_city": "北京",
   "size_bucket": "10000+",
   "industry": "硬件"
@@ -4588,7 +4617,7 @@
   "company_tag": "硬件大厂",
   "id": "f94becc9b3bd6166",
   "first_seen": "2026-08-24",
-  "last_seen": "2026-12-17",
+  "last_seen": "2026-12-18",
   "hq_city": "北京",
   "size_bucket": "10000+",
   "industry": "硬件"
@@ -4615,7 +4644,7 @@
   "company_tag": "硬件大厂",
   "id": "42c4e89c6f542557",
   "first_seen": "2026-08-24",
-  "last_seen": "2026-12-17",
+  "last_seen": "2026-12-18",
   "hq_city": "北京",
   "size_bucket": "10000+",
   "industry": "硬件"
@@ -4642,7 +4671,7 @@
   "company_tag": "硬件大厂",
   "id": "8410b537ea7684ca",
   "first_seen": "2026-08-24",
-  "last_seen": "2026-12-17",
+  "last_seen": "2026-12-18",
   "hq_city": "北京",
   "size_bucket": "10000+",
   "industry": "硬件"
@@ -4669,7 +4698,7 @@
   "company_tag": "硬件大厂",
   "id": "8036a08b3bbf0076",
   "first_seen": "2026-08-24",
-  "last_seen": "2026-12-17",
+  "last_seen": "2026-12-18",
   "hq_city": "北京",
   "size_bucket": "10000+",
   "industry": "硬件"
@@ -4723,7 +4752,7 @@
   "company_tag": "硬件大厂",
   "id": "649adf70f47e2897",
   "first_seen": "2026-08-24",
-  "last_seen": "2026-12-17",
+  "last_seen": "2026-12-18",
   "hq_city": "北京",
   "size_bucket": "10000+",
   "industry": "硬件"
@@ -4750,7 +4779,7 @@
   "company_tag": "硬件大厂",
   "id": "0de527e895fb5f3e",
   "first_seen": "2026-08-24",
-  "last_seen": "2026-12-17",
+  "last_seen": "2026-12-18",
   "hq_city": "北京",
   "size_bucket": "10000+",
   "industry": "硬件"
@@ -4831,7 +4860,7 @@
   "company_tag": "硬件大厂",
   "id": "d55ab85bb92d423a",
   "first_seen": "2026-08-24",
-  "last_seen": "2026-12-17",
+  "last_seen": "2026-12-18",
   "hq_city": "北京",
   "size_bucket": "10000+",
   "industry": "硬件"
@@ -4858,7 +4887,7 @@
   "company_tag": "硬件大厂",
   "id": "8599104d7cd9dfa2",
   "first_seen": "2026-08-24",
-  "last_seen": "2026-12-17",
+  "last_seen": "2026-12-18",
   "hq_city": "北京",
   "size_bucket": "10000+",
   "industry": "硬件"
@@ -4912,7 +4941,7 @@
   "company_tag": "硬件大厂",
   "id": "a5a803924ab69c4b",
   "first_seen": "2026-08-24",
-  "last_seen": "2026-12-17",
+  "last_seen": "2026-12-18",
   "hq_city": "北京",
   "size_bucket": "10000+",
   "industry": "硬件"
@@ -4939,7 +4968,7 @@
   "company_tag": "硬件大厂",
   "id": "5748842839a8e5ae",
   "first_seen": "2026-08-24",
-  "last_seen": "2026-12-17",
+  "last_seen": "2026-12-18",
   "hq_city": "北京",
   "size_bucket": "10000+",
   "industry": "硬件"
@@ -6049,6 +6078,175 @@
   "last_seen": "2026-11-22"
  },
  {
+  "title": "杭州市实业投资集团有限公司 校招网申（27届秋招）",
+  "company": "杭州市实业投资集团有限公司",
+  "locations": [
+   "杭州"
+  ],
+  "location_raw": "杭州",
+  "publish_time_raw": "2026-11-15",
+  "publish_time": "2026-11-15 12:00",
+  "deadline": "2027-01-15",
+  "source": "nowcoder_schedule",
+  "url": "",
+  "extra": {
+   "batch": "27届秋招",
+   "job_count": 0,
+   "industry": "",
+   "careers": "后端开发 前端开发 客户端开发 测试 数据 运维",
+   "note": "市属国有投资集团，薪资稳定福利完善，产业投资与园区运营项目充足。"
+  },
+  "direction": null,
+  "direction_label": "",
+  "priority": "",
+  "region_level": "other",
+  "company_tag": "",
+  "hq_city": "",
+  "size_bucket": "",
+  "industry": "",
+  "id": "0129a8d8caf21e7f",
+  "first_seen": "2026-12-18",
+  "last_seen": "2026-12-18"
+ },
+ {
+  "title": "中国铁路成都局集团有限公司 校招网申（27届秋招）",
+  "company": "中国铁路成都局集团有限公司",
+  "locations": [
+   "成都",
+   "绵阳",
+   "遂宁",
+   "内江",
+   "宜宾",
+   "达州",
+   "贵阳",
+   "六盘水",
+   "遵义",
+   "重庆"
+  ],
+  "location_raw": "成都 绵阳 遂宁 内江 宜宾 达州 贵阳 六盘水 遵义 重庆",
+  "publish_time_raw": "2026-11-15",
+  "publish_time": "2026-11-15 12:00",
+  "deadline": "2026-12-15",
+  "source": "nowcoder_schedule",
+  "url": "",
+  "extra": {
+   "batch": "27届秋招",
+   "job_count": 0,
+   "industry": "物流运输",
+   "careers": "后端开发 前端开发 客户端开发 测试 数据 运维",
+   "note": "铁路央企局级单位，薪资稳定福利完善，西南枢纽运输与工程项目充足。"
+  },
+  "direction": null,
+  "direction_label": "",
+  "priority": "",
+  "region_level": "other",
+  "company_tag": "",
+  "hq_city": "",
+  "size_bucket": "",
+  "industry": "",
+  "id": "f06886ff657f4385",
+  "first_seen": "2026-12-18",
+  "last_seen": "2026-12-18"
+ },
+ {
+  "title": "深圳碳云智能科技有限公司 校招网申（27届秋招）",
+  "company": "深圳碳云智能科技有限公司",
+  "locations": [
+   "广州",
+   "深圳",
+   "珠海"
+  ],
+  "location_raw": "广州 深圳 珠海",
+  "publish_time_raw": "2026-11-15",
+  "publish_time": "2026-11-15 12:00",
+  "deadline": "2027-01-15",
+  "source": "nowcoder_schedule",
+  "url": "",
+  "extra": {
+   "batch": "27届秋招",
+   "job_count": 0,
+   "industry": "",
+   "careers": "后端开发 数据 人工智能/算法 研发工程师 化工 技术支持",
+   "note": "生命大数据科创企业，薪酬成长性强，数字健康研发项目资源充足。"
+  },
+  "direction": null,
+  "direction_label": "",
+  "priority": "",
+  "region_level": "other",
+  "company_tag": "",
+  "hq_city": "",
+  "size_bucket": "",
+  "industry": "",
+  "id": "7a8bd55dbf875971",
+  "first_seen": "2026-12-18",
+  "last_seen": "2026-12-18"
+ },
+ {
+  "title": "鄞州银行 校招网申（27届秋招）",
+  "company": "鄞州银行",
+  "locations": [
+   "宁波"
+  ],
+  "location_raw": "宁波",
+  "publish_time_raw": "2026-11-15",
+  "publish_time": "2026-11-15 12:00",
+  "deadline": "2026-12-15",
+  "source": "nowcoder_schedule",
+  "url": "",
+  "extra": {
+   "batch": "27届秋招",
+   "job_count": 0,
+   "industry": "",
+   "careers": "风控 银行 保险 市场/营销 销售类 客服",
+   "note": "区域农商银行，薪酬稳定福利完善，普惠小微与城乡金融项目充足。"
+  },
+  "direction": null,
+  "direction_label": "",
+  "priority": "",
+  "region_level": "other",
+  "company_tag": "",
+  "hq_city": "",
+  "size_bucket": "",
+  "industry": "",
+  "id": "fedf6f1360466d33",
+  "first_seen": "2026-12-18",
+  "last_seen": "2026-12-18"
+ },
+ {
+  "title": "北京泡泡玛特文化创意有限公司 校招网申（27届秋招）",
+  "company": "北京泡泡玛特文化创意有限公司",
+  "locations": [
+   "杭州",
+   "东莞",
+   "北京",
+   "上海"
+  ],
+  "location_raw": "杭州 东莞 北京 上海",
+  "publish_time_raw": "2026-11-15",
+  "publish_time": "2026-11-15 12:00",
+  "deadline": "2026-11-29",
+  "source": "nowcoder_schedule",
+  "url": "",
+  "extra": {
+   "batch": "27届秋招",
+   "job_count": 0,
+   "industry": "",
+   "careers": "运营 市场/营销 销售类 公关媒介 商务 影视媒体",
+   "note": "潮流玩具上市龙头，薪酬绩效清晰，IP 运营与全球化渠道项目充足。"
+  },
+  "direction": null,
+  "direction_label": "",
+  "priority": "",
+  "region_level": "primary",
+  "company_tag": "",
+  "hq_city": "",
+  "size_bucket": "",
+  "industry": "",
+  "id": "3a5262e7c91dfa91",
+  "first_seen": "2026-12-18",
+  "last_seen": "2026-12-18"
+ },
+ {
   "title": "客服",
   "company": "海马汽车股份有限公司",
   "locations": [
@@ -6578,6 +6776,185 @@
   "industry": "硬件"
  },
  {
+  "title": "西安新东方 校招网申（27届实习）",
+  "company": "西安新东方",
+  "locations": [
+   "西安"
+  ],
+  "location_raw": "西安",
+  "publish_time_raw": "2026-11-12",
+  "publish_time": "2026-11-12 12:00",
+  "deadline": "2026-12-12",
+  "source": "nowcoder_schedule",
+  "url": "",
+  "extra": {
+   "batch": "27届实习",
+   "job_count": 0,
+   "industry": "",
+   "careers": "运营 市场/营销 采编/写作/出版 影视媒体 管理 人事",
+   "note": "教育培训机构，薪酬绩效灵活，教研培训体系完善，成长支持充足。"
+  },
+  "direction": null,
+  "direction_label": "",
+  "priority": "",
+  "region_level": "other",
+  "company_tag": "",
+  "hq_city": "",
+  "size_bucket": "",
+  "industry": "",
+  "id": "c405b4e50c75f605",
+  "first_seen": "2026-12-18",
+  "last_seen": "2026-12-18"
+ },
+ {
+  "title": "厦门点触科技 校招网申（27届秋招）",
+  "company": "厦门点触科技",
+  "locations": [
+   "厦门",
+   "深圳"
+  ],
+  "location_raw": "厦门 深圳",
+  "publish_time_raw": "2026-11-12",
+  "publish_time": "2026-11-12 12:00",
+  "deadline": "2027-01-12",
+  "source": "nowcoder_schedule",
+  "url": "",
+  "extra": {
+   "batch": "27届秋招",
+   "job_count": 0,
+   "industry": "",
+   "careers": "后端开发 数据 人工智能/算法 游戏策划",
+   "note": "游戏行业核心研发企业，产品全球化布局，薪资待遇优厚，福利完善。"
+  },
+  "direction": null,
+  "direction_label": "",
+  "priority": "",
+  "region_level": "other",
+  "company_tag": "",
+  "hq_city": "",
+  "size_bucket": "",
+  "industry": "",
+  "id": "d7e636f92fcc912d",
+  "first_seen": "2026-12-18",
+  "last_seen": "2026-12-18"
+ },
+ {
+  "title": "金科服务 校招网申（27届秋招）",
+  "company": "金科服务",
+  "locations": [
+   "石家庄",
+   "保定",
+   "呼和浩特",
+   "济南",
+   "郑州",
+   "焦作",
+   "武汉",
+   "长沙",
+   "南宁",
+   "柳州",
+   "成都",
+   "贵阳",
+   "六盘水",
+   "遵义",
+   "北京",
+   "重庆"
+  ],
+  "location_raw": "石家庄 保定 呼和浩特 济南 郑州 焦作 武汉 长沙 南宁 柳州 成都 贵阳 六盘水 遵义 北京 重庆",
+  "publish_time_raw": "2026-11-12",
+  "publish_time": "2026-11-12 12:00",
+  "deadline": "2027-01-12",
+  "source": "nowcoder_schedule",
+  "url": "",
+  "extra": {
+   "batch": "27届秋招",
+   "job_count": 0,
+   "industry": "",
+   "careers": "机械 电气/自动化 技术支持 客服 管理",
+   "note": "物业上市龙头企业，薪酬体系规范，社区运营与城市服务项目充足。"
+  },
+  "direction": null,
+  "direction_label": "",
+  "priority": "",
+  "region_level": "primary",
+  "company_tag": "",
+  "hq_city": "",
+  "size_bucket": "",
+  "industry": "",
+  "id": "87731b5f961e11fb",
+  "first_seen": "2026-12-18",
+  "last_seen": "2026-12-18"
+ },
+ {
+  "title": "长安银行 校招网申（27届秋招）",
+  "company": "长安银行",
+  "locations": [
+   "西安",
+   "铜川",
+   "咸阳",
+   "渭南",
+   "延安",
+   "汉中",
+   "榆林",
+   "安康",
+   "商洛"
+  ],
+  "location_raw": "西安 铜川 咸阳 渭南 延安 汉中 榆林 安康 商洛",
+  "publish_time_raw": "2026-11-12",
+  "publish_time": "2026-11-12 12:00",
+  "deadline": "2026-11-17",
+  "source": "nowcoder_schedule",
+  "url": "",
+  "extra": {
+   "batch": "27届秋招",
+   "job_count": 0,
+   "industry": "银行 金融",
+   "careers": "后端开发 前端开发 客户端开发 测试 数据 运维",
+   "note": "城商行省级法人机构，薪酬规范福利完善，普惠小微业务项目储备足。"
+  },
+  "direction": null,
+  "direction_label": "",
+  "priority": "",
+  "region_level": "other",
+  "company_tag": "",
+  "hq_city": "",
+  "size_bucket": "",
+  "industry": "",
+  "id": "f3da773214cb7e29",
+  "first_seen": "2026-12-18",
+  "last_seen": "2026-12-18"
+ },
+ {
+  "title": "北京国际工程咨询有限公司 校招网申（27届秋招）",
+  "company": "北京国际工程咨询有限公司",
+  "locations": [
+   "北京"
+  ],
+  "location_raw": "北京",
+  "publish_time_raw": "2026-11-12",
+  "publish_time": "2026-11-12 12:00",
+  "deadline": "2027-01-12",
+  "source": "nowcoder_schedule",
+  "url": "",
+  "extra": {
+   "batch": "27届秋招",
+   "job_count": 0,
+   "industry": "",
+   "careers": "项目 市场/营销 咨询/调研",
+   "note": "国有工程咨询机构，薪资稳定福利完善，项目可研与投资评审项目优质。"
+  },
+  "direction": null,
+  "direction_label": "",
+  "priority": "",
+  "region_level": "primary",
+  "company_tag": "",
+  "hq_city": "",
+  "size_bucket": "",
+  "industry": "",
+  "id": "33ceacf591e8092a",
+  "first_seen": "2026-12-18",
+  "last_seen": "2026-12-18"
+ },
+ {
   "title": "豆包大模型AI产品实习生 - 火山方舟",
   "company": "字节跳动",
   "locations": [
@@ -6959,6 +7336,76 @@
   "id": "dee4771d7a38c8bf",
   "first_seen": "2026-12-12",
   "last_seen": "2026-12-17"
+ },
+ {
+  "title": "FESCO 校招网申（27届实习）",
+  "company": "FESCO",
+  "locations": [
+   "北京"
+  ],
+  "location_raw": "北京",
+  "publish_time_raw": "2026-11-11",
+  "publish_time": "2026-11-11 12:00",
+  "deadline": "2026-12-11",
+  "source": "nowcoder_schedule",
+  "url": "",
+  "extra": {
+   "batch": "27届实习",
+   "job_count": 0,
+   "industry": "",
+   "careers": "财务审计 人事",
+   "note": "人力资源服务国企平台，薪酬规范，招聘外包与人事服务项目充足。"
+  },
+  "direction": null,
+  "direction_label": "",
+  "priority": "",
+  "region_level": "primary",
+  "company_tag": "",
+  "hq_city": "",
+  "size_bucket": "",
+  "industry": "",
+  "id": "d35f8c412021f060",
+  "first_seen": "2026-12-18",
+  "last_seen": "2026-12-18"
+ },
+ {
+  "title": "中国铁路南宁局集团 校招网申（27届秋招）",
+  "company": "中国铁路南宁局集团",
+  "locations": [
+   "湛江",
+   "南宁",
+   "柳州",
+   "桂林",
+   "梧州",
+   "防城港",
+   "钦州",
+   "玉林",
+   "百色"
+  ],
+  "location_raw": "湛江 南宁 柳州 桂林 梧州 防城港 钦州 玉林 百色",
+  "publish_time_raw": "2026-11-11",
+  "publish_time": "2026-11-11 12:00",
+  "deadline": "2027-02-19",
+  "source": "nowcoder_schedule",
+  "url": "",
+  "extra": {
+   "batch": "27届秋招",
+   "job_count": 0,
+   "industry": "",
+   "careers": "后端开发 前端开发 客户端开发 测试 数据 运维",
+   "note": "铁路央企局级单位，薪资稳定福利齐全，运输组织与工程项目储备充足。"
+  },
+  "direction": null,
+  "direction_label": "",
+  "priority": "",
+  "region_level": "other",
+  "company_tag": "",
+  "hq_city": "",
+  "size_bucket": "",
+  "industry": "",
+  "id": "3f9e534d943c8267",
+  "first_seen": "2026-12-18",
+  "last_seen": "2026-12-18"
  },
  {
   "title": "东南亚跨境KA商家运营实习生 - TikTok Shop",
@@ -7650,7 +8097,7 @@
   "company_tag": "硬件大厂",
   "id": "91d4055648bb8053",
   "first_seen": "2026-08-24",
-  "last_seen": "2026-12-17",
+  "last_seen": "2026-12-18",
   "hq_city": "北京",
   "size_bucket": "10000+",
   "industry": "硬件"
@@ -8196,7 +8643,7 @@
   "industry": "",
   "id": "f540870e46f41bc0",
   "first_seen": "2026-11-24",
-  "last_seen": "2026-12-17"
+  "last_seen": "2026-12-18"
  },
  {
   "title": "舜宇集团 校招网申（27届秋招）",
@@ -11996,7 +12443,7 @@
   "industry": "硬件",
   "id": "2e277ff740381bfb",
   "first_seen": "2026-10-26",
-  "last_seen": "2026-12-17"
+  "last_seen": "2026-12-18"
  },
  {
   "title": "顶尖应届-可靠性工程师-手机",
@@ -13835,7 +14282,7 @@
   "industry": "硬件",
   "id": "bd003ffbf9db47b3",
   "first_seen": "2026-10-26",
-  "last_seen": "2026-12-17"
+  "last_seen": "2026-12-18"
  },
  {
   "title": "交付运营专员-汽车",
@@ -17026,7 +17473,7 @@
   "industry": "硬件",
   "id": "0bcd2c9e9dc00f41",
   "first_seen": "2026-09-20",
-  "last_seen": "2026-12-17"
+  "last_seen": "2026-12-18"
  },
  {
   "title": "浜ら�氳繍杈撻儴姘磋繍绉戝�︾爺绌堕櫌",
@@ -28450,7 +28897,7 @@
   "industry": "硬件",
   "id": "a3e17345af6ded5f",
   "first_seen": "2026-10-14",
-  "last_seen": "2026-12-17"
+  "last_seen": "2026-12-18"
  },
  {
   "title": "涓�姹囦細璁″笀浜嬪姟鎵�锛堢壒娈婃櫘閫氬悎浼欙級",
@@ -59467,7 +59914,7 @@
   "industry": "",
   "id": "ed6b1f2c859a7edb",
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-17"
+  "last_seen": "2026-12-18"
  },
  {
   "title": "【27校招 - 供应链】测试设备开发工程师",
@@ -62543,7 +62990,7 @@
   "industry": "硬件",
   "id": "05db49bdc8d546f8",
   "first_seen": "2026-09-20",
-  "last_seen": "2026-12-17"
+  "last_seen": "2026-12-18"
  },
  {
   "title": "顶尖应届-性能开发工程师-汽车架构",
@@ -62570,7 +63017,7 @@
   "industry": "硬件",
   "id": "a1a9d4579b836c05",
   "first_seen": "2026-09-20",
-  "last_seen": "2026-12-17"
+  "last_seen": "2026-12-18"
  },
  {
   "title": "顶尖应届-能量管理系统设计工程师-汽车架构",
@@ -62597,7 +63044,7 @@
   "industry": "硬件",
   "id": "fa218a46896ca467",
   "first_seen": "2026-09-20",
-  "last_seen": "2026-12-17"
+  "last_seen": "2026-12-18"
  },
  {
   "title": "顶尖应届-电驱系统工程师-汽车架构",
@@ -62678,7 +63125,7 @@
   "industry": "硬件",
   "id": "7676c713a8bde949",
   "first_seen": "2026-09-20",
-  "last_seen": "2026-12-17"
+  "last_seen": "2026-12-18"
  },
  {
   "title": "顶尖应届-硬件研发工程师（光学）-自动驾驶",
@@ -62705,7 +63152,7 @@
   "industry": "硬件",
   "id": "d9aae547b81651b7",
   "first_seen": "2026-09-20",
-  "last_seen": "2026-12-17"
+  "last_seen": "2026-12-18"
  },
  {
   "title": "顺丰集团 校招网申（27届校招）",
@@ -62739,6 +63186,39 @@
   "id": "b62493abfa078195",
   "first_seen": "2026-10-07",
   "last_seen": "2026-10-30"
+ },
+ {
+  "title": "顺丰集团 校招网申（27届校招）",
+  "company": "顺丰集团",
+  "locations": [
+   "武汉",
+   "深圳",
+   "成都"
+  ],
+  "location_raw": "武汉 深圳 成都",
+  "publish_time_raw": "2026-09-14",
+  "publish_time": "2026-09-14 12:00",
+  "deadline": "2026-12-30",
+  "source": "nowcoder_schedule",
+  "url": "",
+  "extra": {
+   "batch": "27届校招",
+   "job_count": 0,
+   "industry": "物流运输",
+   "careers": "后端开发 前端开发 客户端开发 测试 数据 运维",
+   "note": "国内物流科技龙头企业，技术研发扎实，智慧物流解决方案能力突出。"
+  },
+  "direction": null,
+  "direction_label": "",
+  "priority": "",
+  "region_level": "other",
+  "company_tag": "",
+  "hq_city": "",
+  "size_bucket": "",
+  "industry": "",
+  "id": "4c6cad4a3b6d71f4",
+  "first_seen": "2026-12-18",
+  "last_seen": "2026-12-18"
  },
  {
   "title": "【27届】后端开发工程师",
@@ -67194,7 +67674,7 @@
   "company_tag": "硬件大厂",
   "id": "9441ab9c7e2f7818",
   "first_seen": "2026-08-24",
-  "last_seen": "2026-12-17",
+  "last_seen": "2026-12-18",
   "hq_city": "北京",
   "size_bucket": "10000+",
   "industry": "硬件"
@@ -87450,7 +87930,7 @@
   "industry": "",
   "id": "d704262603d95ce0",
   "first_seen": "2026-09-13",
-  "last_seen": "2026-12-16"
+  "last_seen": "2026-12-18"
  },
  {
   "title": "销售管培生（销售运营）",
@@ -93578,7 +94058,7 @@
   "industry": "",
   "id": "477fc4fb5248b848",
   "first_seen": "2026-09-29",
-  "last_seen": "2026-11-27"
+  "last_seen": "2026-12-18"
  },
  {
   "title": "【2027 校招】通用软件开发大数据开发工程师",
@@ -95354,7 +95834,7 @@
   "company_tag": "硬件大厂",
   "id": "82fcda468e151835",
   "first_seen": "2026-08-24",
-  "last_seen": "2026-12-17",
+  "last_seen": "2026-12-18",
   "hq_city": "北京",
   "size_bucket": "10000+",
   "industry": "硬件"
@@ -116255,7 +116735,7 @@
   "industry": "互联网",
   "id": "bf1aee6842193d02",
   "first_seen": "2026-12-05",
-  "last_seen": "2026-12-17"
+  "last_seen": "2026-12-18"
  },
  {
   "title": "AI算法工程师（Agent开发方向）（27届校招）",
@@ -125174,7 +125654,7 @@
   "company_tag": "硬件大厂",
   "id": "34d1b6e70dcaf0a5",
   "first_seen": "2026-08-24",
-  "last_seen": "2026-12-17",
+  "last_seen": "2026-12-18",
   "hq_city": "北京",
   "size_bucket": "10000+",
   "industry": "硬件"
@@ -125201,7 +125681,7 @@
   "company_tag": "硬件大厂",
   "id": "a4ab06933ca2441b",
   "first_seen": "2026-08-24",
-  "last_seen": "2026-12-17",
+  "last_seen": "2026-12-18",
   "hq_city": "北京",
   "size_bucket": "10000+",
   "industry": "硬件"
@@ -125647,7 +126127,7 @@
   "industry": "互联网",
   "id": "4e9b8af8501db2ca",
   "first_seen": "2026-09-09",
-  "last_seen": "2026-11-26"
+  "last_seen": "2026-12-18"
  },
  {
   "title": "大模型算法-27届校招",
@@ -126111,7 +126591,7 @@
   "company_tag": "硬件大厂",
   "id": "231b7a0f3ce8e7b6",
   "first_seen": "2026-08-24",
-  "last_seen": "2026-12-17",
+  "last_seen": "2026-12-18",
   "hq_city": "北京",
   "size_bucket": "10000+",
   "industry": "硬件"
@@ -126538,7 +127018,7 @@
   "industry": "",
   "id": "fe8dde6a5fd3aa04",
   "first_seen": "2026-12-15",
-  "last_seen": "2026-12-17"
+  "last_seen": "2026-12-18"
  },
  {
   "title": "27届网申助手 校招网申（27届秋招）",
@@ -126596,7 +127076,7 @@
   "industry": "",
   "id": "b9dd620bfafb9c01",
   "first_seen": "2026-12-15",
-  "last_seen": "2026-12-17"
+  "last_seen": "2026-12-18"
  },
  {
   "title": "27届实习简历 校招网申（27届秋招）",
@@ -126625,7 +127105,7 @@
   "industry": "",
   "id": "bbd14e65807415ff",
   "first_seen": "2026-12-16",
-  "last_seen": "2026-12-17"
+  "last_seen": "2026-12-18"
  },
  {
   "title": "数据智能决策AI应用开发工程师",
@@ -127029,7 +127509,7 @@
   "company_tag": "硬件大厂",
   "id": "81c0fb11fb8c1bee",
   "first_seen": "2026-08-24",
-  "last_seen": "2026-12-17",
+  "last_seen": "2026-12-18",
   "hq_city": "北京",
   "size_bucket": "10000+",
   "industry": "硬件"
@@ -127652,7 +128132,7 @@
   "company_tag": "硬件大厂",
   "id": "9c83ccf22c19c967",
   "first_seen": "2026-08-24",
-  "last_seen": "2026-12-17",
+  "last_seen": "2026-12-18",
   "hq_city": "北京",
   "size_bucket": "10000+",
   "industry": "硬件"
@@ -127679,7 +128159,7 @@
   "company_tag": "硬件大厂",
   "id": "ec532cdbfc477dbd",
   "first_seen": "2026-08-24",
-  "last_seen": "2026-12-17",
+  "last_seen": "2026-12-18",
   "hq_city": "北京",
   "size_bucket": "10000+",
   "industry": "硬件"
@@ -127881,7 +128361,7 @@
   "industry": "互联网",
   "id": "82bfbc77d3929f7f",
   "first_seen": "2026-12-15",
-  "last_seen": "2026-12-15"
+  "last_seen": "2026-12-18"
  },
  {
   "title": "【2027届校招正式批】服务端后端研发工程师",
@@ -127989,7 +128469,7 @@
   "company_tag": "硬件大厂",
   "id": "a7484216b452e6fc",
   "first_seen": "2026-08-24",
-  "last_seen": "2026-12-17",
+  "last_seen": "2026-12-18",
   "hq_city": "北京",
   "size_bucket": "10000+",
   "industry": "硬件"
@@ -128273,7 +128753,7 @@
   "company_tag": "硬件大厂",
   "id": "ef27d6dec636fc61",
   "first_seen": "2026-08-24",
-  "last_seen": "2026-12-17",
+  "last_seen": "2026-12-18",
   "hq_city": "北京",
   "size_bucket": "10000+",
   "industry": "硬件"
@@ -129017,7 +129497,7 @@
   "company_tag": "硬件大厂",
   "id": "411115f901a6925c",
   "first_seen": "2026-08-24",
-  "last_seen": "2026-12-17",
+  "last_seen": "2026-12-18",
   "hq_city": "北京",
   "size_bucket": "10000+",
   "industry": "硬件"
@@ -129892,7 +130372,7 @@
   "company_tag": "硬件大厂",
   "id": "8bb7c115a4c9d7fd",
   "first_seen": "2026-08-24",
-  "last_seen": "2026-12-17",
+  "last_seen": "2026-12-18",
   "hq_city": "北京",
   "size_bucket": "10000+",
   "industry": "硬件"
@@ -129919,7 +130399,7 @@
   "company_tag": "硬件大厂",
   "id": "78a67e2c73f06302",
   "first_seen": "2026-08-24",
-  "last_seen": "2026-12-17",
+  "last_seen": "2026-12-18",
   "hq_city": "北京",
   "size_bucket": "10000+",
   "industry": "硬件"
@@ -130118,7 +130598,7 @@
   "company_tag": "硬件大厂",
   "id": "df396c1dbf0ed1f1",
   "first_seen": "2026-08-24",
-  "last_seen": "2026-12-17",
+  "last_seen": "2026-12-18",
   "hq_city": "北京",
   "size_bucket": "10000+",
   "industry": "硬件"
@@ -130145,7 +130625,7 @@
   "company_tag": "硬件大厂",
   "id": "7659ee04849e4442",
   "first_seen": "2026-08-24",
-  "last_seen": "2026-12-17",
+  "last_seen": "2026-12-18",
   "hq_city": "北京",
   "size_bucket": "10000+",
   "industry": "硬件"
@@ -130199,7 +130679,7 @@
   "company_tag": "硬件大厂",
   "id": "1860a43de6d9c874",
   "first_seen": "2026-08-24",
-  "last_seen": "2026-12-17",
+  "last_seen": "2026-12-18",
   "hq_city": "北京",
   "size_bucket": "10000+",
   "industry": "硬件"
@@ -130226,7 +130706,7 @@
   "company_tag": "硬件大厂",
   "id": "1697316d2415f5a0",
   "first_seen": "2026-08-24",
-  "last_seen": "2026-12-17",
+  "last_seen": "2026-12-18",
   "hq_city": "北京",
   "size_bucket": "10000+",
   "industry": "硬件"
@@ -130253,7 +130733,7 @@
   "company_tag": "硬件大厂",
   "id": "82e31f4a09654255",
   "first_seen": "2026-08-24",
-  "last_seen": "2026-12-17",
+  "last_seen": "2026-12-18",
   "hq_city": "北京",
   "size_bucket": "10000+",
   "industry": "硬件"
@@ -130280,7 +130760,7 @@
   "company_tag": "硬件大厂",
   "id": "eb1028293177f4d4",
   "first_seen": "2026-08-24",
-  "last_seen": "2026-12-17",
+  "last_seen": "2026-12-18",
   "hq_city": "北京",
   "size_bucket": "10000+",
   "industry": "硬件"
@@ -130307,7 +130787,7 @@
   "company_tag": "硬件大厂",
   "id": "76c06efdc53f0f97",
   "first_seen": "2026-08-24",
-  "last_seen": "2026-12-17",
+  "last_seen": "2026-12-18",
   "hq_city": "北京",
   "size_bucket": "10000+",
   "industry": "硬件"
@@ -130334,7 +130814,7 @@
   "company_tag": "硬件大厂",
   "id": "e7a2e1cdef2c61b8",
   "first_seen": "2026-08-24",
-  "last_seen": "2026-12-17",
+  "last_seen": "2026-12-18",
   "hq_city": "北京",
   "size_bucket": "10000+",
   "industry": "硬件"
@@ -130361,7 +130841,7 @@
   "company_tag": "硬件大厂",
   "id": "9e342138eb682b91",
   "first_seen": "2026-08-24",
-  "last_seen": "2026-12-17",
+  "last_seen": "2026-12-18",
   "hq_city": "北京",
   "size_bucket": "10000+",
   "industry": "硬件"
@@ -130388,7 +130868,7 @@
   "company_tag": "硬件大厂",
   "id": "caf70ab053ed6c1d",
   "first_seen": "2026-08-24",
-  "last_seen": "2026-12-17",
+  "last_seen": "2026-12-18",
   "hq_city": "北京",
   "size_bucket": "10000+",
   "industry": "硬件"
@@ -130415,7 +130895,7 @@
   "company_tag": "硬件大厂",
   "id": "4345d19347621f0e",
   "first_seen": "2026-08-24",
-  "last_seen": "2026-12-17",
+  "last_seen": "2026-12-18",
   "hq_city": "北京",
   "size_bucket": "10000+",
   "industry": "硬件"
@@ -130469,7 +130949,7 @@
   "company_tag": "硬件大厂",
   "id": "d4b67bfe9bdc2291",
   "first_seen": "2026-08-24",
-  "last_seen": "2026-12-17",
+  "last_seen": "2026-12-18",
   "hq_city": "北京",
   "size_bucket": "10000+",
   "industry": "硬件"
@@ -130496,7 +130976,7 @@
   "company_tag": "硬件大厂",
   "id": "cbf8f24264cf03c2",
   "first_seen": "2026-08-24",
-  "last_seen": "2026-12-17",
+  "last_seen": "2026-12-18",
   "hq_city": "北京",
   "size_bucket": "10000+",
   "industry": "硬件"
@@ -130631,7 +131111,7 @@
   "company_tag": "硬件大厂",
   "id": "56f5a4649b983096",
   "first_seen": "2026-08-24",
-  "last_seen": "2026-12-17",
+  "last_seen": "2026-12-18",
   "hq_city": "北京",
   "size_bucket": "10000+",
   "industry": "硬件"
@@ -130658,7 +131138,7 @@
   "company_tag": "硬件大厂",
   "id": "35c224143fb2034c",
   "first_seen": "2026-08-24",
-  "last_seen": "2026-12-17",
+  "last_seen": "2026-12-18",
   "hq_city": "北京",
   "size_bucket": "10000+",
   "industry": "硬件"
@@ -130685,7 +131165,7 @@
   "company_tag": "硬件大厂",
   "id": "ccc3556e501bf15c",
   "first_seen": "2026-08-24",
-  "last_seen": "2026-12-17",
+  "last_seen": "2026-12-18",
   "hq_city": "北京",
   "size_bucket": "10000+",
   "industry": "硬件"
@@ -130739,7 +131219,7 @@
   "company_tag": "硬件大厂",
   "id": "dedca64cc6785654",
   "first_seen": "2026-08-24",
-  "last_seen": "2026-12-17",
+  "last_seen": "2026-12-18",
   "hq_city": "北京",
   "size_bucket": "10000+",
   "industry": "硬件"
@@ -130766,7 +131246,7 @@
   "company_tag": "硬件大厂",
   "id": "9d4a18ebc7965ef6",
   "first_seen": "2026-08-24",
-  "last_seen": "2026-12-17",
+  "last_seen": "2026-12-18",
   "hq_city": "北京",
   "size_bucket": "10000+",
   "industry": "硬件"
@@ -130793,7 +131273,7 @@
   "company_tag": "硬件大厂",
   "id": "bdd6dcac93c6bc8a",
   "first_seen": "2026-08-24",
-  "last_seen": "2026-12-17",
+  "last_seen": "2026-12-18",
   "hq_city": "北京",
   "size_bucket": "10000+",
   "industry": "硬件"
@@ -130820,7 +131300,7 @@
   "company_tag": "硬件大厂",
   "id": "fa01697ebfdf40ab",
   "first_seen": "2026-08-24",
-  "last_seen": "2026-12-17",
+  "last_seen": "2026-12-18",
   "hq_city": "北京",
   "size_bucket": "10000+",
   "industry": "硬件"
@@ -131009,7 +131489,7 @@
   "company_tag": "硬件大厂",
   "id": "1852f480928b7430",
   "first_seen": "2026-08-24",
-  "last_seen": "2026-12-17",
+  "last_seen": "2026-12-18",
   "hq_city": "北京",
   "size_bucket": "10000+",
   "industry": "硬件"
@@ -131063,7 +131543,7 @@
   "company_tag": "硬件大厂",
   "id": "7b80076d4c5936d2",
   "first_seen": "2026-08-24",
-  "last_seen": "2026-12-17",
+  "last_seen": "2026-12-18",
   "hq_city": "北京",
   "size_bucket": "10000+",
   "industry": "硬件"
@@ -131171,7 +131651,7 @@
   "company_tag": "硬件大厂",
   "id": "bcb9e22f1199b01f",
   "first_seen": "2026-08-24",
-  "last_seen": "2026-12-17",
+  "last_seen": "2026-12-18",
   "hq_city": "北京",
   "size_bucket": "10000+",
   "industry": "硬件"
@@ -131225,7 +131705,7 @@
   "company_tag": "硬件大厂",
   "id": "37bb8f4fc59a0837",
   "first_seen": "2026-08-24",
-  "last_seen": "2026-12-17",
+  "last_seen": "2026-12-18",
   "hq_city": "北京",
   "size_bucket": "10000+",
   "industry": "硬件"
@@ -131252,7 +131732,7 @@
   "company_tag": "硬件大厂",
   "id": "aaf4a5dfefd1cd77",
   "first_seen": "2026-08-24",
-  "last_seen": "2026-12-17",
+  "last_seen": "2026-12-18",
   "hq_city": "北京",
   "size_bucket": "10000+",
   "industry": "硬件"
@@ -131279,7 +131759,7 @@
   "company_tag": "硬件大厂",
   "id": "a0759491d85a2ad5",
   "first_seen": "2026-08-24",
-  "last_seen": "2026-12-17",
+  "last_seen": "2026-12-18",
   "hq_city": "北京",
   "size_bucket": "10000+",
   "industry": "硬件"
@@ -131333,7 +131813,7 @@
   "company_tag": "硬件大厂",
   "id": "056160c1e059898f",
   "first_seen": "2026-08-24",
-  "last_seen": "2026-12-17",
+  "last_seen": "2026-12-18",
   "hq_city": "北京",
   "size_bucket": "10000+",
   "industry": "硬件"
@@ -131360,7 +131840,7 @@
   "company_tag": "硬件大厂",
   "id": "e67c536c29bf2fc1",
   "first_seen": "2026-08-24",
-  "last_seen": "2026-12-17",
+  "last_seen": "2026-12-18",
   "hq_city": "北京",
   "size_bucket": "10000+",
   "industry": "硬件"
@@ -131387,7 +131867,7 @@
   "company_tag": "硬件大厂",
   "id": "daacc8f4be615f01",
   "first_seen": "2026-08-24",
-  "last_seen": "2026-12-17",
+  "last_seen": "2026-12-18",
   "hq_city": "北京",
   "size_bucket": "10000+",
   "industry": "硬件"
@@ -131495,7 +131975,7 @@
   "company_tag": "硬件大厂",
   "id": "bdf896f900fa1a65",
   "first_seen": "2026-08-24",
-  "last_seen": "2026-12-17",
+  "last_seen": "2026-12-18",
   "hq_city": "北京",
   "size_bucket": "10000+",
   "industry": "硬件"
@@ -131549,7 +132029,7 @@
   "company_tag": "硬件大厂",
   "id": "47032bab2dc93726",
   "first_seen": "2026-08-24",
-  "last_seen": "2026-12-17",
+  "last_seen": "2026-12-18",
   "hq_city": "北京",
   "size_bucket": "10000+",
   "industry": "硬件"
@@ -131603,7 +132083,7 @@
   "company_tag": "硬件大厂",
   "id": "86270e8def3d338d",
   "first_seen": "2026-08-24",
-  "last_seen": "2026-12-17",
+  "last_seen": "2026-12-18",
   "hq_city": "北京",
   "size_bucket": "10000+",
   "industry": "硬件"
@@ -131630,7 +132110,7 @@
   "company_tag": "硬件大厂",
   "id": "23dea3ce9eb529e2",
   "first_seen": "2026-08-24",
-  "last_seen": "2026-12-17",
+  "last_seen": "2026-12-18",
   "hq_city": "北京",
   "size_bucket": "10000+",
   "industry": "硬件"
@@ -131657,7 +132137,7 @@
   "company_tag": "硬件大厂",
   "id": "2a406e07225d782f",
   "first_seen": "2026-08-24",
-  "last_seen": "2026-12-17",
+  "last_seen": "2026-12-18",
   "hq_city": "北京",
   "size_bucket": "10000+",
   "industry": "硬件"
@@ -131711,7 +132191,7 @@
   "company_tag": "硬件大厂",
   "id": "82610b2fed028afd",
   "first_seen": "2026-08-24",
-  "last_seen": "2026-12-17",
+  "last_seen": "2026-12-18",
   "hq_city": "北京",
   "size_bucket": "10000+",
   "industry": "硬件"
@@ -131738,7 +132218,7 @@
   "company_tag": "硬件大厂",
   "id": "5ac165d3ebfc5eeb",
   "first_seen": "2026-08-24",
-  "last_seen": "2026-12-17",
+  "last_seen": "2026-12-18",
   "hq_city": "北京",
   "size_bucket": "10000+",
   "industry": "硬件"
@@ -131765,7 +132245,7 @@
   "company_tag": "硬件大厂",
   "id": "d22f9e019488a297",
   "first_seen": "2026-08-24",
-  "last_seen": "2026-12-17",
+  "last_seen": "2026-12-18",
   "hq_city": "北京",
   "size_bucket": "10000+",
   "industry": "硬件"
@@ -131792,7 +132272,7 @@
   "company_tag": "硬件大厂",
   "id": "a355892ba5659e0d",
   "first_seen": "2026-08-24",
-  "last_seen": "2026-12-17",
+  "last_seen": "2026-12-18",
   "hq_city": "北京",
   "size_bucket": "10000+",
   "industry": "硬件"
@@ -131819,7 +132299,7 @@
   "company_tag": "硬件大厂",
   "id": "bcc788b02a90ac8e",
   "first_seen": "2026-08-24",
-  "last_seen": "2026-12-17",
+  "last_seen": "2026-12-18",
   "hq_city": "北京",
   "size_bucket": "10000+",
   "industry": "硬件"
@@ -131873,7 +132353,7 @@
   "company_tag": "硬件大厂",
   "id": "14dac90154543cbf",
   "first_seen": "2026-08-24",
-  "last_seen": "2026-12-17",
+  "last_seen": "2026-12-18",
   "hq_city": "北京",
   "size_bucket": "10000+",
   "industry": "硬件"
@@ -131900,7 +132380,7 @@
   "company_tag": "硬件大厂",
   "id": "49ccfe1936106cbf",
   "first_seen": "2026-08-24",
-  "last_seen": "2026-12-17",
+  "last_seen": "2026-12-18",
   "hq_city": "北京",
   "size_bucket": "10000+",
   "industry": "硬件"
@@ -132008,7 +132488,7 @@
   "company_tag": "硬件大厂",
   "id": "3d4e20438087d873",
   "first_seen": "2026-08-24",
-  "last_seen": "2026-12-17",
+  "last_seen": "2026-12-18",
   "hq_city": "北京",
   "size_bucket": "10000+",
   "industry": "硬件"
@@ -132143,7 +132623,7 @@
   "company_tag": "硬件大厂",
   "id": "c2825fff7ed252b7",
   "first_seen": "2026-08-24",
-  "last_seen": "2026-12-17",
+  "last_seen": "2026-12-18",
   "hq_city": "北京",
   "size_bucket": "10000+",
   "industry": "硬件"
@@ -132170,7 +132650,7 @@
   "company_tag": "硬件大厂",
   "id": "45cce42eea3b6442",
   "first_seen": "2026-08-24",
-  "last_seen": "2026-12-17",
+  "last_seen": "2026-12-18",
   "hq_city": "北京",
   "size_bucket": "10000+",
   "industry": "硬件"
@@ -132305,7 +132785,7 @@
   "company_tag": "硬件大厂",
   "id": "fc1707a87be91cd2",
   "first_seen": "2026-08-24",
-  "last_seen": "2026-12-17",
+  "last_seen": "2026-12-18",
   "hq_city": "北京",
   "size_bucket": "10000+",
   "industry": "硬件"
@@ -132332,7 +132812,7 @@
   "company_tag": "硬件大厂",
   "id": "ec366d1d3c504330",
   "first_seen": "2026-08-24",
-  "last_seen": "2026-12-17",
+  "last_seen": "2026-12-18",
   "hq_city": "北京",
   "size_bucket": "10000+",
   "industry": "硬件"
@@ -132359,7 +132839,7 @@
   "company_tag": "硬件大厂",
   "id": "eff8e7362c4e35ef",
   "first_seen": "2026-08-24",
-  "last_seen": "2026-12-17",
+  "last_seen": "2026-12-18",
   "hq_city": "北京",
   "size_bucket": "10000+",
   "industry": "硬件"
@@ -132469,7 +132949,7 @@
   "company_tag": "硬件大厂",
   "id": "c63798d43b35c271",
   "first_seen": "2026-08-24",
-  "last_seen": "2026-12-17",
+  "last_seen": "2026-12-18",
   "hq_city": "北京",
   "size_bucket": "10000+",
   "industry": "硬件"
@@ -132550,7 +133030,7 @@
   "company_tag": "硬件大厂",
   "id": "84b96da23df45b8e",
   "first_seen": "2026-08-24",
-  "last_seen": "2026-12-17",
+  "last_seen": "2026-12-18",
   "hq_city": "北京",
   "size_bucket": "10000+",
   "industry": "硬件"
@@ -231525,7 +232005,7 @@
   "industry": "互联网",
   "id": "c5c47fe62ad96018",
   "first_seen": "2026-12-16",
-  "last_seen": "2026-12-17"
+  "last_seen": "2026-12-18"
  },
  {
   "title": "大客户物流解决方案实习生 - TikTok Shop",
@@ -232551,6 +233031,92 @@
   "size_bucket": "10000+",
   "industry": "互联网",
   "id": "95238163175ecd71",
+  "first_seen": "2026-12-18",
+  "last_seen": "2026-12-18"
+ },
+ {
+  "title": "优图实验室-原生多模态后训练技术研究",
+  "company": "腾讯",
+  "locations": [
+   "深圳"
+  ],
+  "location_raw": "深圳总部 ",
+  "publish_time_raw": "",
+  "publish_time": "",
+  "source": "tencent",
+  "url": "https://join.qq.com/post.html?postId=1289694571357701120",
+  "extra": {
+   "project": "青云计划-应届生",
+   "recruit_label": "应届毕业生 青云计划",
+   "bgs": "CSIG "
+  },
+  "direction": null,
+  "direction_label": "",
+  "priority": "",
+  "region_level": "other",
+  "company_tag": "互联网大厂",
+  "hq_city": "深圳",
+  "size_bucket": "10000+",
+  "industry": "互联网",
+  "id": "2e98b67b7b15d02d",
+  "first_seen": "2026-12-18",
+  "last_seen": "2026-12-18"
+ },
+ {
+  "title": "混元基座模型-Code&Agent研究",
+  "company": "腾讯",
+  "locations": [
+   "深圳",
+   "北京"
+  ],
+  "location_raw": "深圳总部 北京 ",
+  "publish_time_raw": "",
+  "publish_time": "",
+  "source": "tencent",
+  "url": "https://join.qq.com/post.html?postId=1289994478656307200",
+  "extra": {
+   "project": "青云计划-应届生",
+   "recruit_label": "应届毕业生 青云计划",
+   "bgs": "TEG "
+  },
+  "direction": null,
+  "direction_label": "",
+  "priority": "",
+  "region_level": "primary",
+  "company_tag": "互联网大厂",
+  "hq_city": "深圳",
+  "size_bucket": "10000+",
+  "industry": "互联网",
+  "id": "ee147616135c3a4b",
+  "first_seen": "2026-12-18",
+  "last_seen": "2026-12-18"
+ },
+ {
+  "title": "拉美市场商品产品实习生 - TikTok Shop",
+  "company": "字节跳动",
+  "locations": [
+   "上海"
+  ],
+  "location_raw": "上海",
+  "publish_time_raw": "",
+  "publish_time": "",
+  "source": "bytedance",
+  "url": "https://jobs.bytedance.com/campus/position/7719736588541053189/detail",
+  "extra": {
+   "category": "产品",
+   "recruit_type": "日常实习",
+   "subject": "",
+   "code": ""
+  },
+  "direction": null,
+  "direction_label": "",
+  "priority": "",
+  "region_level": "secondary",
+  "company_tag": "互联网大厂",
+  "hq_city": "北京",
+  "size_bucket": "10000+",
+  "industry": "互联网",
+  "id": "8d90db6ad6a080cb",
   "first_seen": "2026-12-18",
   "last_seen": "2026-12-18"
  }
