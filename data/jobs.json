@@ -26,7 +26,7 @@
   "industry": "",
   "id": "484ed2a53eb98a60",
   "first_seen": "2026-12-18",
-  "last_seen": "2026-12-18"
+  "last_seen": "2026-12-19"
  },
  {
   "title": "实施工程师",
@@ -196,6 +196,64 @@
   "last_seen": "2026-12-17"
  },
  {
+  "title": "Agent开发（校招）",
+  "company": "艾思克瑞",
+  "locations": [
+   "北京"
+  ],
+  "location_raw": "北京",
+  "publish_time_raw": "2026-12-17 04:13",
+  "publish_time": "2026-12-17 04:13",
+  "source": "nowcoder",
+  "url": "",
+  "extra": {
+   "update_time": "2026-12-19 13:26",
+   "salary": "薪资面议",
+   "education": "",
+   "channel": "牛聘"
+  },
+  "direction": null,
+  "direction_label": "",
+  "priority": "",
+  "region_level": "primary",
+  "company_tag": "",
+  "hq_city": "",
+  "size_bucket": "",
+  "industry": "",
+  "id": "2c457921a4b30131",
+  "first_seen": "2026-12-19",
+  "last_seen": "2026-12-19"
+ },
+ {
+  "title": "数据分析师（校招）",
+  "company": "墨泊可士",
+  "locations": [
+   "上海"
+  ],
+  "location_raw": "上海",
+  "publish_time_raw": "2026-12-17 03:53",
+  "publish_time": "2026-12-17 03:53",
+  "source": "nowcoder",
+  "url": "",
+  "extra": {
+   "update_time": "2026-12-19 15:40",
+   "salary": "薪资面议",
+   "education": "",
+   "channel": "牛聘"
+  },
+  "direction": null,
+  "direction_label": "",
+  "priority": "",
+  "region_level": "secondary",
+  "company_tag": "",
+  "hq_city": "",
+  "size_bucket": "",
+  "industry": "",
+  "id": "3065e5098a89f316",
+  "first_seen": "2026-12-19",
+  "last_seen": "2026-12-19"
+ },
+ {
   "title": "产品经理（校招）",
   "company": "墨泊可士",
   "locations": [
@@ -223,6 +281,64 @@
   "id": "6e0d272a1a3109eb",
   "first_seen": "2026-12-18",
   "last_seen": "2026-12-18"
+ },
+ {
+  "title": "嵌入式软件开发（校招）",
+  "company": "蜀俊博凌",
+  "locations": [
+   "广州"
+  ],
+  "location_raw": "广州",
+  "publish_time_raw": "2026-12-17 03:29",
+  "publish_time": "2026-12-17 03:29",
+  "source": "nowcoder",
+  "url": "",
+  "extra": {
+   "update_time": "2026-12-19 13:26",
+   "salary": "薪资面议",
+   "education": "",
+   "channel": "牛聘"
+  },
+  "direction": null,
+  "direction_label": "",
+  "priority": "",
+  "region_level": "other",
+  "company_tag": "",
+  "hq_city": "",
+  "size_bucket": "",
+  "industry": "",
+  "id": "a09c968cb1f15d23",
+  "first_seen": "2026-12-19",
+  "last_seen": "2026-12-19"
+ },
+ {
+  "title": "测试工程师（校招）",
+  "company": "蜀俊博凌",
+  "locations": [
+   "广州"
+  ],
+  "location_raw": "广州",
+  "publish_time_raw": "2026-12-17 03:16",
+  "publish_time": "2026-12-17 03:16",
+  "source": "nowcoder",
+  "url": "",
+  "extra": {
+   "update_time": "2026-12-19 13:27",
+   "salary": "薪资面议",
+   "education": "",
+   "channel": "牛聘"
+  },
+  "direction": null,
+  "direction_label": "",
+  "priority": "",
+  "region_level": "other",
+  "company_tag": "",
+  "hq_city": "",
+  "size_bucket": "",
+  "industry": "",
+  "id": "1586c4c7478e5139",
+  "first_seen": "2026-12-19",
+  "last_seen": "2026-12-19"
  },
  {
   "title": "财务分析专员",
@@ -5614,7 +5730,7 @@
   "industry": "",
   "id": "f83f8c3e2bb79c17",
   "first_seen": "2026-12-10",
-  "last_seen": "2026-12-10"
+  "last_seen": "2026-12-19"
  },
  {
   "title": "【27校招 - 职能】IT开发工程师",
@@ -7247,7 +7363,7 @@
   "industry": "",
   "id": "8b25d50776ff8f28",
   "first_seen": "2026-12-12",
-  "last_seen": "2026-12-17"
+  "last_seen": "2026-12-19"
  },
  {
   "title": "成都新东方 校招网申（27秋招补录）",
@@ -24382,7 +24498,7 @@
   "industry": "",
   "id": "c6201afb0250276d",
   "first_seen": "2026-10-16",
-  "last_seen": "2026-12-18"
+  "last_seen": "2026-12-19"
  },
  {
   "title": "（27届秋招）算法工程师 -供应链智能决策-上海",
@@ -32309,7 +32425,7 @@
   "industry": "",
   "id": "e78414ef2ad29229",
   "first_seen": "2026-10-12",
-  "last_seen": "2026-12-18"
+  "last_seen": "2026-12-19"
  },
  {
   "title": "生产职能类",
@@ -64000,7 +64116,7 @@
   "industry": "",
   "id": "23070405c6fef78c",
   "first_seen": "2026-09-12",
-  "last_seen": "2026-12-18"
+  "last_seen": "2026-12-19"
  },
  {
   "title": "27届校招—AI应用工程师",
@@ -116913,7 +117029,7 @@
   "industry": "互联网",
   "id": "bf1aee6842193d02",
   "first_seen": "2026-12-05",
-  "last_seen": "2026-12-18"
+  "last_seen": "2026-12-19"
  },
  {
   "title": "AI算法工程师（Agent开发方向）（27届校招）",
@@ -126305,7 +126421,7 @@
   "industry": "互联网",
   "id": "4e9b8af8501db2ca",
   "first_seen": "2026-09-09",
-  "last_seen": "2026-12-18"
+  "last_seen": "2026-12-19"
  },
  {
   "title": "大模型算法-27届校招",
@@ -138207,7 +138323,7 @@
   "industry": "",
   "id": "7a6e066e74d4d4d8",
   "first_seen": "2026-08-26",
-  "last_seen": "2026-12-17"
+  "last_seen": "2026-12-19"
  },
  {
   "title": "设备安装调试",
@@ -138236,7 +138352,7 @@
   "industry": "",
   "id": "5df497bf76ecf137",
   "first_seen": "2026-08-26",
-  "last_seen": "2026-11-10"
+  "last_seen": "2026-12-19"
  },
  {
   "title": "软件开发工程师（2027届 上海/西安/武汉）",
@@ -139191,7 +139307,7 @@
   "industry": "",
   "id": "b11c094a7ca68451",
   "first_seen": "2026-11-23",
-  "last_seen": "2026-11-25"
+  "last_seen": "2026-12-19"
  },
  {
   "title": "系统测试",
@@ -139394,7 +139510,7 @@
   "industry": "",
   "id": "1fed004a11bf1d8a",
   "first_seen": "2026-10-08",
-  "last_seen": "2026-12-17"
+  "last_seen": "2026-12-19"
  },
  {
   "title": "Java开发工程师",
@@ -139627,6 +139743,35 @@
   "id": "3aa0121c4205052e",
   "first_seen": "2026-09-01",
   "last_seen": "2026-11-17"
+ },
+ {
+  "title": "文员(接单，跟单交付，售后)",
+  "company": "企钧",
+  "locations": [
+   "成都"
+  ],
+  "location_raw": "成都",
+  "publish_time_raw": "2024-07-03 04:12",
+  "publish_time": "2024-07-03 04:12",
+  "source": "nowcoder",
+  "url": "",
+  "extra": {
+   "update_time": "2026-12-19 16:21",
+   "salary": "3-6K·12薪",
+   "education": "",
+   "channel": "牛聘"
+  },
+  "direction": null,
+  "direction_label": "",
+  "priority": "",
+  "region_level": "other",
+  "company_tag": "",
+  "hq_city": "",
+  "size_bucket": "",
+  "industry": "",
+  "id": "9b9a2402a1b392ef",
+  "first_seen": "2026-12-19",
+  "last_seen": "2026-12-19"
  },
  {
   "title": "特效开发实习生-抖音直播",
@@ -139974,7 +140119,7 @@
   "industry": "",
   "id": "8b36f19b834be351",
   "first_seen": "2026-09-01",
-  "last_seen": "2026-12-14"
+  "last_seen": "2026-12-19"
  },
  {
   "title": "急聘高铁岗位 五险一金8k",
@@ -173614,7 +173759,7 @@
   "industry": "",
   "id": "43af41157cf4d4a4",
   "first_seen": "2026-09-15",
-  "last_seen": "2026-12-18"
+  "last_seen": "2026-12-19"
  },
  {
   "title": "AI英语学习产品实习生 - 语言中心",
@@ -174405,7 +174550,7 @@
   "industry": "",
   "id": "78f5ae8de5072c10",
   "first_seen": "2026-09-16",
-  "last_seen": "2026-12-18"
+  "last_seen": "2026-12-19"
  },
  {
   "title": "游戏角色原画实习生 - ZERO36工作室",
