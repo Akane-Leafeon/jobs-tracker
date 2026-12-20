@@ -280,7 +280,7 @@
   "industry": "",
   "id": "3065e5098a89f316",
   "first_seen": "2026-12-19",
-  "last_seen": "2026-12-19"
+  "last_seen": "2026-12-20"
  },
  {
   "title": "AI应用开发（校招）",
@@ -396,7 +396,7 @@
   "industry": "",
   "id": "1586c4c7478e5139",
   "first_seen": "2026-12-19",
-  "last_seen": "2026-12-19"
+  "last_seen": "2026-12-20"
  },
  {
   "title": "财务分析专员",
@@ -2244,7 +2244,7 @@
   "industry": "硬件",
   "id": "6e01ae297b5ad148",
   "first_seen": "2026-12-16",
-  "last_seen": "2026-12-16"
+  "last_seen": "2026-12-20"
  },
  {
   "title": "信息流&直播投放-在线教育",
@@ -4626,7 +4626,7 @@
   "industry": "硬件",
   "id": "9795e878924cc306",
   "first_seen": "2026-12-03",
-  "last_seen": "2026-12-16"
+  "last_seen": "2026-12-20"
  },
  {
   "title": "嵌入式软件开发",
@@ -5788,7 +5788,7 @@
   "industry": "",
   "id": "f83f8c3e2bb79c17",
   "first_seen": "2026-12-10",
-  "last_seen": "2026-12-19"
+  "last_seen": "2026-12-20"
  },
  {
   "title": "【27校招 - 职能】IT开发工程师",
@@ -234026,6 +234026,330 @@
   "size_bucket": "10000+",
   "industry": "互联网",
   "id": "cf7bbd34f0b468a3",
+  "first_seen": "2026-12-20",
+  "last_seen": "2026-12-20"
+ },
+ {
+  "title": "【辽宁】辽宁开放大学（辽宁装备制造职业技术学院）2026校园招聘",
+  "company": "辽宁开放大学（辽宁装备制造职业技术学院）2026校园招聘",
+  "locations": [
+   "辽宁"
+  ],
+  "location_raw": "辽宁",
+  "publish_time_raw": "",
+  "publish_time": "",
+  "deadline": "2026-12-21",
+  "source": "yingjiesheng",
+  "url": "https://www.yingjiesheng.com/job-008-167-381.html",
+  "extra": {
+   "section": "deadline"
+  },
+  "direction": null,
+  "direction_label": "",
+  "priority": "",
+  "region_level": "other",
+  "company_tag": "",
+  "hq_city": "",
+  "size_bucket": "",
+  "industry": "",
+  "id": "cba58517db1dceef",
+  "first_seen": "2026-12-20",
+  "last_seen": "2026-12-20"
+ },
+ {
+  "title": "【河南】中共河南省委组织部2027校园招聘",
+  "company": "中共河南省委组织部2027校园招聘",
+  "locations": [
+   "河南"
+  ],
+  "location_raw": "河南",
+  "publish_time_raw": "",
+  "publish_time": "",
+  "deadline": "2026-12-23",
+  "source": "yingjiesheng",
+  "url": "https://www.yingjiesheng.com/job-008-169-120.html",
+  "extra": {
+   "section": "deadline"
+  },
+  "direction": null,
+  "direction_label": "",
+  "priority": "",
+  "region_level": "other",
+  "company_tag": "",
+  "hq_city": "",
+  "size_bucket": "",
+  "industry": "",
+  "id": "46dd7a47b7be39b3",
+  "first_seen": "2026-12-20",
+  "last_seen": "2026-12-20"
+ },
+ {
+  "title": "【深圳】深圳市南山区公办中小学2027校园招聘",
+  "company": "深圳市南山区公办中小学2027校园招聘",
+  "locations": [
+   "深圳"
+  ],
+  "location_raw": "深圳",
+  "publish_time_raw": "",
+  "publish_time": "",
+  "deadline": "2026-12-23",
+  "source": "yingjiesheng",
+  "url": "https://www.yingjiesheng.com/job-008-168-002.html",
+  "extra": {
+   "section": "deadline"
+  },
+  "direction": null,
+  "direction_label": "",
+  "priority": "",
+  "region_level": "other",
+  "company_tag": "",
+  "hq_city": "",
+  "size_bucket": "",
+  "industry": "",
+  "id": "8571838a1fdac53c",
+  "first_seen": "2026-12-20",
+  "last_seen": "2026-12-20"
+ },
+ {
+  "title": "【广州】广州市荔湾区教育局2027校园招聘",
+  "company": "广州市荔湾区教育局2027校园招聘",
+  "locations": [
+   "广州"
+  ],
+  "location_raw": "广州",
+  "publish_time_raw": "",
+  "publish_time": "",
+  "deadline": "2026-12-23",
+  "source": "yingjiesheng",
+  "url": "https://www.yingjiesheng.com/job-008-166-141.html",
+  "extra": {
+   "section": "deadline"
+  },
+  "direction": null,
+  "direction_label": "",
+  "priority": "",
+  "region_level": "other",
+  "company_tag": "",
+  "hq_city": "",
+  "size_bucket": "",
+  "industry": "",
+  "id": "e109199146fd99c2",
+  "first_seen": "2026-12-20",
+  "last_seen": "2026-12-20"
+ },
+ {
+  "title": "【浙江】浦江县教育系统2027校园招聘",
+  "company": "浦江县教育系统2027校园招聘",
+  "locations": [
+   "浙江"
+  ],
+  "location_raw": "浙江",
+  "publish_time_raw": "",
+  "publish_time": "",
+  "deadline": "2026-12-24",
+  "source": "yingjiesheng",
+  "url": "https://www.yingjiesheng.com/job-008-168-465.html",
+  "extra": {
+   "section": "deadline"
+  },
+  "direction": null,
+  "direction_label": "",
+  "priority": "",
+  "region_level": "other",
+  "company_tag": "",
+  "hq_city": "",
+  "size_bucket": "",
+  "industry": "",
+  "id": "7c712b09d0f46a7b",
+  "first_seen": "2026-12-20",
+  "last_seen": "2026-12-20"
+ },
+ {
+  "title": "【浙江】台州市教育局直属学校2027校园招聘",
+  "company": "台州市教育局直属学校2027校园招聘",
+  "locations": [
+   "浙江"
+  ],
+  "location_raw": "浙江",
+  "publish_time_raw": "",
+  "publish_time": "",
+  "deadline": "2026-12-24",
+  "source": "yingjiesheng",
+  "url": "https://www.yingjiesheng.com/job-008-168-464.html",
+  "extra": {
+   "section": "deadline"
+  },
+  "direction": null,
+  "direction_label": "",
+  "priority": "",
+  "region_level": "other",
+  "company_tag": "",
+  "hq_city": "",
+  "size_bucket": "",
+  "industry": "",
+  "id": "3520d45cf049453b",
+  "first_seen": "2026-12-20",
+  "last_seen": "2026-12-20"
+ },
+ {
+  "title": "【浙江】金华市婺城区教育系统2027校园招聘",
+  "company": "金华市婺城区教育系统2027校园招聘",
+  "locations": [
+   "浙江"
+  ],
+  "location_raw": "浙江",
+  "publish_time_raw": "",
+  "publish_time": "",
+  "deadline": "2026-12-24",
+  "source": "yingjiesheng",
+  "url": "https://www.yingjiesheng.com/job-008-168-463.html",
+  "extra": {
+   "section": "deadline"
+  },
+  "direction": null,
+  "direction_label": "",
+  "priority": "",
+  "region_level": "other",
+  "company_tag": "",
+  "hq_city": "",
+  "size_bucket": "",
+  "industry": "",
+  "id": "774baebd647f3c76",
+  "first_seen": "2026-12-20",
+  "last_seen": "2026-12-20"
+ },
+ {
+  "title": "【天津】天津市事业单位2027招聘",
+  "company": "天津市事业单位2027招聘",
+  "locations": [
+   "天津"
+  ],
+  "location_raw": "天津",
+  "publish_time_raw": "",
+  "publish_time": "",
+  "deadline": "2026-12-24",
+  "source": "yingjiesheng",
+  "url": "https://www.yingjiesheng.com/job-008-166-086.html",
+  "extra": {
+   "section": "deadline"
+  },
+  "direction": null,
+  "direction_label": "",
+  "priority": "",
+  "region_level": "other",
+  "company_tag": "",
+  "hq_city": "",
+  "size_bucket": "",
+  "industry": "",
+  "id": "d41fd049d2a5dcac",
+  "first_seen": "2026-12-20",
+  "last_seen": "2026-12-20"
+ },
+ {
+  "title": "【湖北】恩施州教育局2027校园招聘",
+  "company": "恩施州教育局2027校园招聘",
+  "locations": [
+   "湖北"
+  ],
+  "location_raw": "湖北",
+  "publish_time_raw": "",
+  "publish_time": "",
+  "deadline": "2026-12-25",
+  "source": "yingjiesheng",
+  "url": "https://www.yingjiesheng.com/job-008-168-532.html",
+  "extra": {
+   "section": "deadline"
+  },
+  "direction": null,
+  "direction_label": "",
+  "priority": "",
+  "region_level": "other",
+  "company_tag": "",
+  "hq_city": "",
+  "size_bucket": "",
+  "industry": "",
+  "id": "4ba67ae25c6d189f",
+  "first_seen": "2026-12-20",
+  "last_seen": "2026-12-20"
+ },
+ {
+  "title": "【浙江】嘉兴市秀洲区教育体育局2027校园招聘",
+  "company": "嘉兴市秀洲区教育体育局2027校园招聘",
+  "locations": [
+   "浙江"
+  ],
+  "location_raw": "浙江",
+  "publish_time_raw": "",
+  "publish_time": "",
+  "deadline": "2026-12-25",
+  "source": "yingjiesheng",
+  "url": "https://www.yingjiesheng.com/job-008-168-466.html",
+  "extra": {
+   "section": "deadline"
+  },
+  "direction": null,
+  "direction_label": "",
+  "priority": "",
+  "region_level": "other",
+  "company_tag": "",
+  "hq_city": "",
+  "size_bucket": "",
+  "industry": "",
+  "id": "2109459f27930bcb",
+  "first_seen": "2026-12-20",
+  "last_seen": "2026-12-20"
+ },
+ {
+  "title": "【江苏】南通市教育局直属学校2027校园招聘",
+  "company": "南通市教育局直属学校2027校园招聘",
+  "locations": [
+   "江苏"
+  ],
+  "location_raw": "江苏",
+  "publish_time_raw": "",
+  "publish_time": "",
+  "deadline": "2026-12-26",
+  "source": "yingjiesheng",
+  "url": "https://www.yingjiesheng.com/job-008-168-665.html",
+  "extra": {
+   "section": "deadline"
+  },
+  "direction": null,
+  "direction_label": "",
+  "priority": "",
+  "region_level": "other",
+  "company_tag": "",
+  "hq_city": "",
+  "size_bucket": "",
+  "industry": "",
+  "id": "2895ed68b08d43b4",
+  "first_seen": "2026-12-20",
+  "last_seen": "2026-12-20"
+ },
+ {
+  "title": "【北京】首都医科大学附属北京回龙观医院2027校园招聘",
+  "company": "首都医科大学附属北京回龙观医院2027校园招聘",
+  "locations": [
+   "北京"
+  ],
+  "location_raw": "北京",
+  "publish_time_raw": "",
+  "publish_time": "",
+  "deadline": "2027-01-03",
+  "source": "yingjiesheng",
+  "url": "https://www.yingjiesheng.com/job-008-169-381.html",
+  "extra": {
+   "section": "deadline"
+  },
+  "direction": null,
+  "direction_label": "",
+  "priority": "",
+  "region_level": "primary",
+  "company_tag": "",
+  "hq_city": "",
+  "size_bucket": "",
+  "industry": "",
+  "id": "3ae4909a18ba0029",
   "first_seen": "2026-12-20",
   "last_seen": "2026-12-20"
  }
