@@ -1,5 +1,60 @@
 [
  {
+  "title": "产学研合作经理 -博士",
+  "company": "vivo",
+  "locations": [],
+  "location_raw": "",
+  "publish_time_raw": "2026-12-22T14:41:54",
+  "publish_time": "2026-12-22 14:41",
+  "source": "vivo",
+  "url": "",
+  "extra": {
+   "category": "校园招聘",
+   "job_ad_id": 561334923,
+   "org": "对外合作中心"
+  },
+  "direction": null,
+  "direction_label": "",
+  "priority": "",
+  "region_level": "unknown",
+  "company_tag": "硬件大厂",
+  "hq_city": "东莞",
+  "size_bucket": "10000+",
+  "industry": "硬件",
+  "id": "0b7618313b2de4b9",
+  "first_seen": "2026-12-22",
+  "last_seen": "2026-12-22"
+ },
+ {
+  "title": "月休八天铁路现在服务运营专员",
+  "company": "河北驰达轨道交通有限公司",
+  "locations": [
+   "武汉"
+  ],
+  "location_raw": "武汉",
+  "publish_time_raw": "2026-12-22 12:22",
+  "publish_time": "2026-12-22 12:22",
+  "source": "nowcoder",
+  "url": "",
+  "extra": {
+   "update_time": "2026-12-22 18:28",
+   "salary": "5-8K·12薪",
+   "education": "",
+   "channel": "牛聘"
+  },
+  "direction": null,
+  "direction_label": "",
+  "priority": "",
+  "region_level": "other",
+  "company_tag": "",
+  "hq_city": "",
+  "size_bucket": "",
+  "industry": "",
+  "id": "c120735336e52be8",
+  "first_seen": "2026-12-22",
+  "last_seen": "2026-12-22"
+ },
+ {
   "title": "【27校招 - 通用研发】HRBP专员",
   "company": "汇川技术",
   "locations": [
@@ -534,7 +589,7 @@
   "industry": "",
   "id": "a09c968cb1f15d23",
   "first_seen": "2026-12-19",
-  "last_seen": "2026-12-19"
+  "last_seen": "2026-12-22"
  },
  {
   "title": "AI全栈工程师（校招）",
@@ -2440,7 +2495,7 @@
   "industry": "硬件",
   "id": "6e01ae297b5ad148",
   "first_seen": "2026-12-16",
-  "last_seen": "2026-12-21"
+  "last_seen": "2026-12-22"
  },
  {
   "title": "信息流&直播投放-在线教育",
@@ -4878,7 +4933,7 @@
   "industry": "硬件",
   "id": "9795e878924cc306",
   "first_seen": "2026-12-03",
-  "last_seen": "2026-12-21"
+  "last_seen": "2026-12-22"
  },
  {
   "title": "嵌入式软件开发",
@@ -7704,7 +7759,7 @@
   "industry": "",
   "id": "064848bdfe40b3d0",
   "first_seen": "2026-12-12",
-  "last_seen": "2026-12-17"
+  "last_seen": "2026-12-22"
  },
  {
   "title": "海南核电 校招网申（27届秋招）",
@@ -13734,7 +13789,7 @@
   "industry": "互联网",
   "id": "4fe3668744819619",
   "first_seen": "2026-12-05",
-  "last_seen": "2026-12-11"
+  "last_seen": "2026-12-22"
  },
  {
   "title": "测试工程师",
@@ -37368,7 +37423,7 @@
   "industry": "硬件",
   "id": "cc82230880fc7c2d",
   "first_seen": "2026-11-14",
-  "last_seen": "2026-12-04"
+  "last_seen": "2026-12-22"
  },
  {
   "title": "顶尖实习-大模型高性能算子研发工程师-AI基建",
@@ -37395,7 +37450,7 @@
   "industry": "硬件",
   "id": "85720b4cd82a0a67",
   "first_seen": "2026-11-14",
-  "last_seen": "2026-12-04"
+  "last_seen": "2026-12-22"
  },
  {
   "title": "顶尖实习-大模型训练框架研发工程师-AI基建",
@@ -37422,7 +37477,7 @@
   "industry": "硬件",
   "id": "05b681f0336cac88",
   "first_seen": "2026-11-14",
-  "last_seen": "2026-12-04"
+  "last_seen": "2026-12-22"
  },
  {
   "title": "东风科技 校招网申（27届秋招）",
@@ -78667,7 +78722,7 @@
   "industry": "",
   "id": "67d5ea94915fa55f",
   "first_seen": "2026-09-14",
-  "last_seen": "2026-12-17"
+  "last_seen": "2026-12-22"
  },
  {
   "title": "主播/主持（无责保底/免费培训）",
@@ -82582,7 +82637,7 @@
   "industry": "",
   "id": "0ed5b73273e51d60",
   "first_seen": "2026-09-11",
-  "last_seen": "2026-10-23"
+  "last_seen": "2026-12-22"
  },
  {
   "title": "【27校招-通用研发】通信算法工程师",
@@ -158896,7 +158951,7 @@
   "industry": "互联网",
   "id": "ea825777dd160596",
   "first_seen": "2026-08-28",
-  "last_seen": "2026-12-21"
+  "last_seen": "2026-12-22"
  },
  {
   "title": "模型运营（IP与版权方向） - 内容质量与数据服务平台",
@@ -163922,7 +163977,7 @@
   "industry": "互联网",
   "id": "34fcc3bca4fc80ce",
   "first_seen": "2026-09-04",
-  "last_seen": "2026-12-21"
+  "last_seen": "2026-12-22"
  },
  {
   "title": "多模态大模型算法工程师 - TikTok内容安全算法",
@@ -166354,7 +166409,7 @@
   "industry": "互联网",
   "id": "11d827df2de6d5ee",
   "first_seen": "2026-09-07",
-  "last_seen": "2026-12-21"
+  "last_seen": "2026-12-22"
  },
  {
   "title": "创意设计师【2027届】",
@@ -172754,7 +172809,7 @@
   "industry": "互联网",
   "id": "93afecaefdca8850",
   "first_seen": "2026-09-14",
-  "last_seen": "2026-12-21"
+  "last_seen": "2026-12-22"
  },
  {
   "title": "达人运营实习生 - 抖音电商运营",
@@ -174804,7 +174859,7 @@
   "industry": "",
   "id": "78f5ae8de5072c10",
   "first_seen": "2026-09-16",
-  "last_seen": "2026-12-20"
+  "last_seen": "2026-12-22"
  },
  {
   "title": "游戏角色原画实习生 - ZERO36工作室",
@@ -184714,7 +184769,7 @@
   "industry": "互联网",
   "id": "616c93329f26802d",
   "first_seen": "2026-09-30",
-  "last_seen": "2026-12-21"
+  "last_seen": "2026-12-22"
  },
  {
   "title": "数据（音乐方向）实习生 - AI数据与安全",
@@ -191861,7 +191916,7 @@
   "industry": "互联网",
   "id": "4e70e217321e1d4b",
   "first_seen": "2026-10-15",
-  "last_seen": "2026-12-21"
+  "last_seen": "2026-12-22"
  },
  {
   "title": "AI大前端开发实习生 - 番茄小说/红果短剧/番茄畅听",
@@ -201251,7 +201306,7 @@
   "industry": "互联网",
   "id": "ee73b66d6fedb772",
   "first_seen": "2026-10-28",
-  "last_seen": "2026-12-21"
+  "last_seen": "2026-12-22"
  },
  {
   "title": "豆包大模型端侧工程实习生（嵌入式AI/端到端语音方向） - Data语音",
@@ -208289,7 +208344,7 @@
   "industry": "互联网",
   "id": "f40b2dd2aec84f2f",
   "first_seen": "2026-11-09",
-  "last_seen": "2026-12-21"
+  "last_seen": "2026-12-22"
  },
  {
   "title": "拉美电商用户增长运营实习生 - TikTok Shop",
@@ -219003,7 +219058,7 @@
   "industry": "互联网",
   "id": "8eedf8e3bf28904d",
   "first_seen": "2026-11-26",
-  "last_seen": "2026-11-26"
+  "last_seen": "2026-12-22"
  },
  {
   "title": "内控实习生 - 内控",
@@ -222597,7 +222652,7 @@
   "industry": "互联网",
   "id": "45ad861eafcc2825",
   "first_seen": "2026-12-03",
-  "last_seen": "2026-12-21"
+  "last_seen": "2026-12-22"
  },
  {
   "title": "菲律宾商品策略运营实习生 - TikTok Shop",
@@ -235684,6 +235739,122 @@
   "industry": "互联网",
   "id": "1201be025315ba29",
   "first_seen": "2026-12-21",
+  "last_seen": "2026-12-22"
+ },
+ {
+  "title": "腾讯健康-医疗大模型的相关研究",
+  "company": "腾讯",
+  "locations": [
+   "深圳",
+   "北京"
+  ],
+  "location_raw": "深圳总部 北京 ",
+  "publish_time_raw": "",
+  "publish_time": "",
+  "source": "tencent",
+  "url": "https://join.qq.com/post.html?postId=1290661164971572224",
+  "extra": {
+   "project": "青云计划-应届生",
+   "recruit_label": "应届毕业生 青云计划",
+   "bgs": "CSIG "
+  },
+  "direction": null,
+  "direction_label": "",
+  "priority": "",
+  "region_level": "primary",
+  "company_tag": "互联网大厂",
+  "hq_city": "深圳",
+  "size_bucket": "10000+",
+  "industry": "互联网",
+  "id": "579abcc9977b12ae",
+  "first_seen": "2026-12-22",
+  "last_seen": "2026-12-22"
+ },
+ {
+  "title": "基于大模型异构分布式推理性能优化研究",
+  "company": "腾讯",
+  "locations": [
+   "深圳",
+   "北京",
+   "上海",
+   "杭州"
+  ],
+  "location_raw": "深圳总部 北京 上海 杭州 ",
+  "publish_time_raw": "",
+  "publish_time": "",
+  "source": "tencent",
+  "url": "https://join.qq.com/post.html?postId=1291815816329018368",
+  "extra": {
+   "project": "青云计划-应届生",
+   "recruit_label": "应届毕业生 青云计划",
+   "bgs": "CSIG "
+  },
+  "direction": null,
+  "direction_label": "",
+  "priority": "",
+  "region_level": "primary",
+  "company_tag": "互联网大厂",
+  "hq_city": "深圳",
+  "size_bucket": "10000+",
+  "industry": "互联网",
+  "id": "193a176829b8eba5",
+  "first_seen": "2026-12-22",
+  "last_seen": "2026-12-22"
+ },
+ {
+  "title": "GPU算子高性能优化、仿真建模与AI驱动算子生成关键技术研究",
+  "company": "腾讯",
+  "locations": [
+   "深圳",
+   "北京",
+   "上海",
+   "杭州"
+  ],
+  "location_raw": "深圳总部 北京 上海 杭州 ",
+  "publish_time_raw": "",
+  "publish_time": "",
+  "source": "tencent",
+  "url": "https://join.qq.com/post.html?postId=1291815816329018369",
+  "extra": {
+   "project": "青云计划-应届生",
+   "recruit_label": "应届毕业生 青云计划",
+   "bgs": "CSIG "
+  },
+  "direction": null,
+  "direction_label": "",
+  "priority": "",
+  "region_level": "primary",
+  "company_tag": "互联网大厂",
+  "hq_city": "深圳",
+  "size_bucket": "10000+",
+  "industry": "互联网",
+  "id": "99a40518cbaf37fe",
+  "first_seen": "2026-12-22",
+  "last_seen": "2026-12-22"
+ },
+ {
+  "title": "音视频生成数据算法工程师【2027届】",
+  "company": "哔哩哔哩",
+  "locations": [],
+  "location_raw": "",
+  "publish_time_raw": "",
+  "publish_time": "",
+  "source": "bilibili",
+  "url": "https://jobs.bilibili.com/campus/positions?id=31828",
+  "extra": {
+   "dept": "",
+   "post_code": ""
+  },
+  "direction": null,
+  "direction_label": "",
+  "priority": "",
+  "region_level": "unknown",
+  "company_tag": "互联网大厂",
+  "hq_city": "上海",
+  "size_bucket": "1000+",
+  "industry": "互联网",
+  "id": "88e51b5bdae2463a",
+  "first_seen": "2026-12-22",
   "last_seen": "2026-12-22"
  }
 ]
