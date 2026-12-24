@@ -28,6 +28,60 @@
   "industry": "硬件"
  },
  {
+  "title": "财务专员",
+  "company": "小米",
+  "locations": [
+   "武汉"
+  ],
+  "location_raw": "武汉",
+  "publish_time_raw": "2026-08-11",
+  "publish_time": "2026-12-24 12:00",
+  "source": "xiaomi",
+  "url": "https://xiaomi.jobs.f.mioffice.cn/campus/position/7670923755845798180/detail",
+  "extra": {
+   "department": "生态链",
+   "lark_job_code": "A209555"
+  },
+  "direction": null,
+  "direction_label": "",
+  "priority": "",
+  "region_level": "other",
+  "company_tag": "硬件大厂",
+  "id": "cfc0a6419b613a1f",
+  "first_seen": "2026-08-24",
+  "last_seen": "2026-12-24",
+  "hq_city": "北京",
+  "size_bucket": "10000+",
+  "industry": "硬件"
+ },
+ {
+  "title": "国际HRBP（全球外派）",
+  "company": "小米",
+  "locations": [
+   "北京"
+  ],
+  "location_raw": "北京",
+  "publish_time_raw": "2026-11-04",
+  "publish_time": "2026-12-24 12:00",
+  "source": "xiaomi",
+  "url": "https://xiaomi.jobs.f.mioffice.cn/campus/position/7704149830222563593/detail",
+  "extra": {
+   "department": "生态链",
+   "lark_job_code": "A169124"
+  },
+  "direction": null,
+  "direction_label": "",
+  "priority": "",
+  "region_level": "primary",
+  "company_tag": "硬件大厂",
+  "hq_city": "北京",
+  "size_bucket": "10000+",
+  "industry": "硬件",
+  "id": "d9d3b8395e4cdea5",
+  "first_seen": "2026-11-04",
+  "last_seen": "2026-12-24"
+ },
+ {
   "title": "地产中介",
   "company": "深圳市乐有家房产交易有限公司嘉湖新都二分公司",
   "locations": [
@@ -195,7 +249,7 @@
   "industry": "",
   "id": "c120735336e52be8",
   "first_seen": "2026-12-22",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "title": "研发工程师",
@@ -3442,6 +3496,35 @@
   "last_seen": "2026-12-12"
  },
  {
+  "title": "投资者关系专员",
+  "company": "快手",
+  "locations": [
+   "北京"
+  ],
+  "location_raw": "北京",
+  "publish_time_raw": "2026-12-01 09:34",
+  "publish_time": "2026-12-01 09:34",
+  "source": "nowcoder",
+  "url": "",
+  "extra": {
+   "update_time": "2026-12-24 17:52",
+   "salary": "18-28K·12薪",
+   "education": "",
+   "channel": "牛聘"
+  },
+  "direction": null,
+  "direction_label": "",
+  "priority": "",
+  "region_level": "primary",
+  "company_tag": "互联网大厂",
+  "hq_city": "北京",
+  "size_bucket": "10000+",
+  "industry": "互联网",
+  "id": "274d67687e5477d2",
+  "first_seen": "2026-12-24",
+  "last_seen": "2026-12-24"
+ },
+ {
   "title": "后端开发工程师(J10522)",
   "company": "成方金融科技有限公司",
   "locations": [
@@ -4775,33 +4858,6 @@
   "region_level": "other",
   "company_tag": "硬件大厂",
   "id": "a4d0e8626aeee522",
-  "first_seen": "2026-08-24",
-  "last_seen": "2026-12-24",
-  "hq_city": "北京",
-  "size_bucket": "10000+",
-  "industry": "硬件"
- },
- {
-  "title": "财务专员",
-  "company": "小米",
-  "locations": [
-   "武汉"
-  ],
-  "location_raw": "武汉",
-  "publish_time_raw": "2026-08-11",
-  "publish_time": "2026-11-25 12:00",
-  "source": "xiaomi",
-  "url": "https://xiaomi.jobs.f.mioffice.cn/campus/position/7670923755845798180/detail",
-  "extra": {
-   "department": "生态链",
-   "lark_job_code": "A209555"
-  },
-  "direction": null,
-  "direction_label": "",
-  "priority": "",
-  "region_level": "other",
-  "company_tag": "硬件大厂",
-  "id": "cfc0a6419b613a1f",
   "first_seen": "2026-08-24",
   "last_seen": "2026-12-24",
   "hq_city": "北京",
@@ -7960,7 +8016,7 @@
   "industry": "",
   "id": "8b25d50776ff8f28",
   "first_seen": "2026-12-12",
-  "last_seen": "2026-12-22"
+  "last_seen": "2026-12-24"
  },
  {
   "title": "成都新东方 校招网申（27秋招补录）",
@@ -7991,7 +8047,7 @@
   "industry": "",
   "id": "064848bdfe40b3d0",
   "first_seen": "2026-12-12",
-  "last_seen": "2026-12-22"
+  "last_seen": "2026-12-24"
  },
  {
   "title": "海南核电 校招网申（27届秋招）",
@@ -8022,7 +8078,7 @@
   "industry": "",
   "id": "0cafc286304d6f1e",
   "first_seen": "2026-12-12",
-  "last_seen": "2026-12-17"
+  "last_seen": "2026-12-24"
  },
  {
   "title": "北京北辰实业集团有限责任公司 校招网申（27届秋招）",
@@ -11006,33 +11062,6 @@
   "id": "07779d24829837b3",
   "first_seen": "2026-11-05",
   "last_seen": "2026-11-05"
- },
- {
-  "title": "国际HRBP（全球外派）",
-  "company": "小米",
-  "locations": [
-   "北京"
-  ],
-  "location_raw": "北京",
-  "publish_time_raw": "2026-11-04",
-  "publish_time": "2026-11-04 12:00",
-  "source": "xiaomi",
-  "url": "https://xiaomi.jobs.f.mioffice.cn/campus/position/7704149830222563593/detail",
-  "extra": {
-   "department": "生态链",
-   "lark_job_code": "A169124"
-  },
-  "direction": null,
-  "direction_label": "",
-  "priority": "",
-  "region_level": "primary",
-  "company_tag": "硬件大厂",
-  "hq_city": "北京",
-  "size_bucket": "10000+",
-  "industry": "硬件",
-  "id": "d9d3b8395e4cdea5",
-  "first_seen": "2026-11-04",
-  "last_seen": "2026-12-24"
  },
  {
   "title": "麦格米特 校招网申（27届秋招）",
@@ -21887,7 +21916,7 @@
   "industry": "互联网",
   "id": "f9b2f4b8a93d9562",
   "first_seen": "2026-12-13",
-  "last_seen": "2026-12-13"
+  "last_seen": "2026-12-24"
  },
  {
   "title": "视觉算法实习生 - PICO",
@@ -117628,7 +117657,7 @@
   "industry": "互联网",
   "id": "bf1aee6842193d02",
   "first_seen": "2026-12-05",
-  "last_seen": "2026-12-20"
+  "last_seen": "2026-12-24"
  },
  {
   "title": "AI算法工程师（Agent开发方向）（27届校招）",
@@ -130109,7 +130138,7 @@
   "industry": "",
   "id": "03d0b49c98e595f8",
   "first_seen": "2026-09-07",
-  "last_seen": "2026-12-12"
+  "last_seen": "2026-12-24"
  },
  {
   "title": "风控专员",
@@ -140226,6 +140255,35 @@
   "id": "f3cc05aeae0c78f3",
   "first_seen": "2026-10-08",
   "last_seen": "2026-12-20"
+ },
+ {
+  "title": "【校招】休闲游戏策划（策划管培生）",
+  "company": "柠檬微趣",
+  "locations": [
+   "北京"
+  ],
+  "location_raw": "北京",
+  "publish_time_raw": "2024-08-26 11:24",
+  "publish_time": "2024-08-26 11:24",
+  "source": "nowcoder",
+  "url": "",
+  "extra": {
+   "update_time": "2026-12-24 18:10",
+   "salary": "15-25K·16薪",
+   "education": "",
+   "channel": "牛聘"
+  },
+  "direction": null,
+  "direction_label": "",
+  "priority": "",
+  "region_level": "primary",
+  "company_tag": "",
+  "hq_city": "",
+  "size_bucket": "",
+  "industry": "",
+  "id": "fb2be204a96160fc",
+  "first_seen": "2026-12-24",
+  "last_seen": "2026-12-24"
  },
  {
   "title": "【秋招正式批】Web前端研发工程师",
@@ -175236,7 +175294,7 @@
   "industry": "",
   "id": "78f5ae8de5072c10",
   "first_seen": "2026-09-16",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "title": "游戏角色原画实习生 - ZERO36工作室",
@@ -237314,6 +237372,35 @@
   "size_bucket": "10000+",
   "industry": "互联网",
   "id": "19f721e2cb0473ad",
+  "first_seen": "2026-12-24",
+  "last_seen": "2026-12-24"
+ },
+ {
+  "title": "创意运营实习生 - 规模化增长",
+  "company": "字节跳动",
+  "locations": [
+   "北京"
+  ],
+  "location_raw": "北京",
+  "publish_time_raw": "",
+  "publish_time": "",
+  "source": "bytedance",
+  "url": "https://jobs.bytedance.com/campus/position/7673111352802527541/detail",
+  "extra": {
+   "category": "运营",
+   "recruit_type": "日常实习",
+   "subject": "",
+   "code": ""
+  },
+  "direction": null,
+  "direction_label": "",
+  "priority": "",
+  "region_level": "primary",
+  "company_tag": "互联网大厂",
+  "hq_city": "北京",
+  "size_bucket": "10000+",
+  "industry": "互联网",
+  "id": "4e8164e7e224692b",
   "first_seen": "2026-12-24",
   "last_seen": "2026-12-24"
  }
