@@ -1,5 +1,32 @@
 [
  {
+  "title": "AI产品经理",
+  "company": "小米",
+  "locations": [
+   "北京"
+  ],
+  "location_raw": "北京",
+  "publish_time_raw": "2026-08-11",
+  "publish_time": "2026-12-25 12:00",
+  "source": "xiaomi",
+  "url": "https://xiaomi.jobs.f.mioffice.cn/campus/position/7670885162934716714/detail",
+  "extra": {
+   "department": "生态链",
+   "lark_job_code": "A118499"
+  },
+  "direction": null,
+  "direction_label": "",
+  "priority": "",
+  "region_level": "primary",
+  "company_tag": "硬件大厂",
+  "id": "203b406947999072",
+  "first_seen": "2026-08-24",
+  "last_seen": "2026-12-25",
+  "hq_city": "北京",
+  "size_bucket": "10000+",
+  "industry": "硬件"
+ },
+ {
   "title": "商务经理",
   "company": "小米",
   "locations": [
@@ -64684,7 +64711,7 @@
   "industry": "",
   "id": "23070405c6fef78c",
   "first_seen": "2026-09-12",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-25"
  },
  {
   "title": "27届校招—AI应用工程师",
@@ -100705,6 +100732,64 @@
   "last_seen": "2026-10-07"
  },
  {
+  "title": "AI应用研发工程师",
+  "company": "淘宝闪购",
+  "locations": [
+   "杭州,北京,上海"
+  ],
+  "location_raw": "杭州,北京,上海",
+  "publish_time_raw": "2026-08-18 06:36",
+  "publish_time": "2026-08-18 06:36",
+  "source": "nowcoder",
+  "url": "",
+  "extra": {
+   "update_time": "2026-12-25 17:51",
+   "salary": "薪资面议",
+   "education": "",
+   "channel": "牛聘"
+  },
+  "direction": null,
+  "direction_label": "",
+  "priority": "",
+  "region_level": "primary",
+  "company_tag": "",
+  "hq_city": "杭州",
+  "size_bucket": "10000+",
+  "industry": "互联网",
+  "id": "b60aaf0db98b5a53",
+  "first_seen": "2026-12-25",
+  "last_seen": "2026-12-25"
+ },
+ {
+  "title": "AI视觉设计师",
+  "company": "淘宝闪购",
+  "locations": [
+   "北京,上海,杭州"
+  ],
+  "location_raw": "北京,上海,杭州",
+  "publish_time_raw": "2026-08-18 06:26",
+  "publish_time": "2026-08-18 06:26",
+  "source": "nowcoder",
+  "url": "",
+  "extra": {
+   "update_time": "2026-12-25 17:51",
+   "salary": "薪资面议",
+   "education": "",
+   "channel": "牛聘"
+  },
+  "direction": null,
+  "direction_label": "",
+  "priority": "",
+  "region_level": "primary",
+  "company_tag": "",
+  "hq_city": "杭州",
+  "size_bucket": "10000+",
+  "industry": "互联网",
+  "id": "f7f0cb4a3da0a459",
+  "first_seen": "2026-12-25",
+  "last_seen": "2026-12-25"
+ },
+ {
   "title": "接受应届毕业生 大专8K/本科9K/就近分 配/有宿舍/快速晋升",
   "company": "深圳市乐有家控股集团有限公司",
   "locations": [
@@ -114328,33 +114413,6 @@
   "industry": "硬件"
  },
  {
-  "title": "AI产品经理",
-  "company": "小米",
-  "locations": [
-   "北京"
-  ],
-  "location_raw": "北京",
-  "publish_time_raw": "2026-08-11",
-  "publish_time": "2026-08-11 12:00",
-  "source": "xiaomi",
-  "url": "https://xiaomi.jobs.f.mioffice.cn/campus/position/7670885162934716714/detail",
-  "extra": {
-   "department": "生态链",
-   "lark_job_code": "A118499"
-  },
-  "direction": null,
-  "direction_label": "",
-  "priority": "",
-  "region_level": "primary",
-  "company_tag": "硬件大厂",
-  "id": "203b406947999072",
-  "first_seen": "2026-08-24",
-  "last_seen": "2026-12-25",
-  "hq_city": "北京",
-  "size_bucket": "10000+",
-  "industry": "硬件"
- },
- {
   "title": "测试装备工程师-手机",
   "company": "小米",
   "locations": [
@@ -117657,7 +117715,7 @@
   "industry": "互联网",
   "id": "bf1aee6842193d02",
   "first_seen": "2026-12-05",
-  "last_seen": "2026-12-24"
+  "last_seen": "2026-12-25"
  },
  {
   "title": "AI算法工程师（Agent开发方向）（27届校招）",
@@ -139616,7 +139674,7 @@
   "industry": "",
   "id": "116da293f3e96e83",
   "first_seen": "2026-10-11",
-  "last_seen": "2026-12-20"
+  "last_seen": "2026-12-25"
  },
  {
   "title": "Java校招(全国可内推)",
@@ -140863,7 +140921,7 @@
   "industry": "",
   "id": "8b36f19b834be351",
   "first_seen": "2026-09-01",
-  "last_seen": "2026-12-24"
+  "last_seen": "2026-12-25"
  },
  {
   "title": "急聘高铁岗位 五险一金8k",
@@ -174503,7 +174561,7 @@
   "industry": "",
   "id": "43af41157cf4d4a4",
   "first_seen": "2026-09-15",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-25"
  },
  {
   "title": "AI英语学习产品实习生 - 语言中心",
@@ -175294,7 +175352,7 @@
   "industry": "",
   "id": "78f5ae8de5072c10",
   "first_seen": "2026-09-16",
-  "last_seen": "2026-12-24"
+  "last_seen": "2026-12-25"
  },
  {
   "title": "游戏角色原画实习生 - ZERO36工作室",
@@ -238130,6 +238188,389 @@
   "size_bucket": "10000+",
   "industry": "互联网",
   "id": "5ac0dbbfe8b6b35f",
+  "first_seen": "2026-12-25",
+  "last_seen": "2026-12-25"
+ },
+ {
+  "title": "元宝—基于大模型的AI搜索技术研究",
+  "company": "腾讯",
+  "locations": [
+   "深圳",
+   "北京",
+   "上海"
+  ],
+  "location_raw": "深圳总部 北京 上海 ",
+  "publish_time_raw": "",
+  "publish_time": "",
+  "source": "tencent",
+  "url": "https://join.qq.com/post.html?postId=1291815825879448577",
+  "extra": {
+   "project": "青云计划-应届生",
+   "recruit_label": "应届毕业生 青云计划",
+   "bgs": "CSIG "
+  },
+  "direction": null,
+  "direction_label": "",
+  "priority": "",
+  "region_level": "primary",
+  "company_tag": "互联网大厂",
+  "hq_city": "深圳",
+  "size_bucket": "10000+",
+  "industry": "互联网",
+  "id": "a11e3eefcb9bd4d5",
+  "first_seen": "2026-12-25",
+  "last_seen": "2026-12-25"
+ },
+ {
+  "title": "元宝-面向低时延场景的小模型 Agentic 能力学习与优化研究",
+  "company": "腾讯",
+  "locations": [
+   "深圳",
+   "北京",
+   "上海"
+  ],
+  "location_raw": "深圳总部 北京 上海 ",
+  "publish_time_raw": "",
+  "publish_time": "",
+  "source": "tencent",
+  "url": "https://join.qq.com/post.html?postId=1291815825879448578",
+  "extra": {
+   "project": "青云计划-应届生",
+   "recruit_label": "应届毕业生 青云计划",
+   "bgs": "CSIG "
+  },
+  "direction": null,
+  "direction_label": "",
+  "priority": "",
+  "region_level": "primary",
+  "company_tag": "互联网大厂",
+  "hq_city": "深圳",
+  "size_bucket": "10000+",
+  "industry": "互联网",
+  "id": "0974554cef5f51c4",
+  "first_seen": "2026-12-25",
+  "last_seen": "2026-12-25"
+ },
+ {
+  "title": "元宝-面向复杂推理的多模态教育智能体研究",
+  "company": "腾讯",
+  "locations": [
+   "深圳",
+   "北京",
+   "上海"
+  ],
+  "location_raw": "深圳总部 北京 上海 ",
+  "publish_time_raw": "",
+  "publish_time": "",
+  "source": "tencent",
+  "url": "https://join.qq.com/post.html?postId=1291815825879448579",
+  "extra": {
+   "project": "青云计划-应届生",
+   "recruit_label": "应届毕业生 青云计划",
+   "bgs": "CSIG "
+  },
+  "direction": null,
+  "direction_label": "",
+  "priority": "",
+  "region_level": "primary",
+  "company_tag": "互联网大厂",
+  "hq_city": "深圳",
+  "size_bucket": "10000+",
+  "industry": "互联网",
+  "id": "12ec8b96910bf183",
+  "first_seen": "2026-12-25",
+  "last_seen": "2026-12-25"
+ },
+ {
+  "title": "元宝-复杂场景下的知识消歧与推理能力优化研究",
+  "company": "腾讯",
+  "locations": [
+   "深圳",
+   "北京",
+   "上海"
+  ],
+  "location_raw": "深圳总部 北京 上海 ",
+  "publish_time_raw": "",
+  "publish_time": "",
+  "source": "tencent",
+  "url": "https://join.qq.com/post.html?postId=1291815825879448581",
+  "extra": {
+   "project": "青云计划-应届生",
+   "recruit_label": "应届毕业生 青云计划",
+   "bgs": "CSIG "
+  },
+  "direction": null,
+  "direction_label": "",
+  "priority": "",
+  "region_level": "primary",
+  "company_tag": "互联网大厂",
+  "hq_city": "深圳",
+  "size_bucket": "10000+",
+  "industry": "互联网",
+  "id": "42796e5e5971259f",
+  "first_seen": "2026-12-25",
+  "last_seen": "2026-12-25"
+ },
+ {
+  "title": "元宝-搜索智能体的动态工具选择与多工具编排学习研究",
+  "company": "腾讯",
+  "locations": [
+   "深圳",
+   "北京",
+   "上海"
+  ],
+  "location_raw": "深圳总部 北京 上海 ",
+  "publish_time_raw": "",
+  "publish_time": "",
+  "source": "tencent",
+  "url": "https://join.qq.com/post.html?postId=1291815825879448582",
+  "extra": {
+   "project": "青云计划-应届生",
+   "recruit_label": "应届毕业生 青云计划",
+   "bgs": "CSIG "
+  },
+  "direction": null,
+  "direction_label": "",
+  "priority": "",
+  "region_level": "primary",
+  "company_tag": "互联网大厂",
+  "hq_city": "深圳",
+  "size_bucket": "10000+",
+  "industry": "互联网",
+  "id": "449e63880c035ec5",
+  "first_seen": "2026-12-25",
+  "last_seen": "2026-12-25"
+ },
+ {
+  "title": "腾讯云-适合AI Agent的Infra体系研究",
+  "company": "腾讯",
+  "locations": [
+   "深圳"
+  ],
+  "location_raw": "深圳总部 ",
+  "publish_time_raw": "",
+  "publish_time": "",
+  "source": "tencent",
+  "url": "https://join.qq.com/post.html?postId=1291815825879448583",
+  "extra": {
+   "project": "青云计划-应届生",
+   "recruit_label": "应届毕业生 青云计划",
+   "bgs": "CSIG "
+  },
+  "direction": null,
+  "direction_label": "",
+  "priority": "",
+  "region_level": "other",
+  "company_tag": "互联网大厂",
+  "hq_city": "深圳",
+  "size_bucket": "10000+",
+  "industry": "互联网",
+  "id": "d4b3fff5a115a670",
+  "first_seen": "2026-12-25",
+  "last_seen": "2026-12-25"
+ },
+ {
+  "title": "腾讯云-高性能大模型训练/推理网络",
+  "company": "腾讯",
+  "locations": [
+   "深圳"
+  ],
+  "location_raw": "深圳总部 ",
+  "publish_time_raw": "",
+  "publish_time": "",
+  "source": "tencent",
+  "url": "https://join.qq.com/post.html?postId=1291815825879448584",
+  "extra": {
+   "project": "青云计划-应届生",
+   "recruit_label": "应届毕业生 青云计划",
+   "bgs": "CSIG "
+  },
+  "direction": null,
+  "direction_label": "",
+  "priority": "",
+  "region_level": "other",
+  "company_tag": "互联网大厂",
+  "hq_city": "深圳",
+  "size_bucket": "10000+",
+  "industry": "互联网",
+  "id": "939bf313269366e6",
+  "first_seen": "2026-12-25",
+  "last_seen": "2026-12-25"
+ },
+ {
+  "title": "元宝—基于大模型的多模态搜索技术研究",
+  "company": "腾讯",
+  "locations": [
+   "深圳",
+   "北京"
+  ],
+  "location_raw": "深圳总部 北京 ",
+  "publish_time_raw": "",
+  "publish_time": "",
+  "source": "tencent",
+  "url": "https://join.qq.com/post.html?postId=1291815835345992704",
+  "extra": {
+   "project": "青云计划-应届生",
+   "recruit_label": "应届毕业生 青云计划",
+   "bgs": "CSIG "
+  },
+  "direction": null,
+  "direction_label": "",
+  "priority": "",
+  "region_level": "primary",
+  "company_tag": "互联网大厂",
+  "hq_city": "深圳",
+  "size_bucket": "10000+",
+  "industry": "互联网",
+  "id": "33b4b1c2d6ac1453",
+  "first_seen": "2026-12-25",
+  "last_seen": "2026-12-25"
+ },
+ {
+  "title": "元宝—VLM think with image研究",
+  "company": "腾讯",
+  "locations": [
+   "深圳",
+   "北京",
+   "上海"
+  ],
+  "location_raw": "深圳总部 北京 上海 ",
+  "publish_time_raw": "",
+  "publish_time": "",
+  "source": "tencent",
+  "url": "https://join.qq.com/post.html?postId=1291815835345992706",
+  "extra": {
+   "project": "青云计划-应届生",
+   "recruit_label": "应届毕业生 青云计划",
+   "bgs": "CSIG "
+  },
+  "direction": null,
+  "direction_label": "",
+  "priority": "",
+  "region_level": "primary",
+  "company_tag": "互联网大厂",
+  "hq_city": "深圳",
+  "size_bucket": "10000+",
+  "industry": "互联网",
+  "id": "757cd30cdb86ee63",
+  "first_seen": "2026-12-25",
+  "last_seen": "2026-12-25"
+ },
+ {
+  "title": "腾讯云—面向智能体的数据语义层自动化构建和推理研究",
+  "company": "腾讯",
+  "locations": [
+   "深圳",
+   "北京",
+   "上海",
+   "成都"
+  ],
+  "location_raw": "深圳总部 北京 上海 成都 ",
+  "publish_time_raw": "",
+  "publish_time": "",
+  "source": "tencent",
+  "url": "https://join.qq.com/post.html?postId=1292597521964973056",
+  "extra": {
+   "project": "青云计划-应届生",
+   "recruit_label": "应届毕业生 青云计划",
+   "bgs": "CSIG "
+  },
+  "direction": null,
+  "direction_label": "",
+  "priority": "",
+  "region_level": "primary",
+  "company_tag": "互联网大厂",
+  "hq_city": "深圳",
+  "size_bucket": "10000+",
+  "industry": "互联网",
+  "id": "3884106cd43c6469",
+  "first_seen": "2026-12-25",
+  "last_seen": "2026-12-25"
+ },
+ {
+  "title": "共享内存驱动下的云原生数据库“多主对等”内核研究",
+  "company": "腾讯",
+  "locations": [
+   "深圳",
+   "北京",
+   "上海",
+   "成都"
+  ],
+  "location_raw": "深圳总部 北京 上海 成都 ",
+  "publish_time_raw": "",
+  "publish_time": "",
+  "source": "tencent",
+  "url": "https://join.qq.com/post.html?postId=1292597521964973057",
+  "extra": {
+   "project": "青云计划-应届生",
+   "recruit_label": "应届毕业生 青云计划",
+   "bgs": "CSIG "
+  },
+  "direction": null,
+  "direction_label": "",
+  "priority": "",
+  "region_level": "primary",
+  "company_tag": "互联网大厂",
+  "hq_city": "深圳",
+  "size_bucket": "10000+",
+  "industry": "互联网",
+  "id": "544196035e7d5681",
+  "first_seen": "2026-12-25",
+  "last_seen": "2026-12-25"
+ },
+ {
+  "title": "封装工程师（存算与AI） - 芯片研发",
+  "company": "字节跳动",
+  "locations": [
+   "杭州",
+   "北京",
+   "上海"
+  ],
+  "location_raw": "杭州、北京、上海",
+  "publish_time_raw": "",
+  "publish_time": "",
+  "source": "bytedance",
+  "url": "https://jobs.bytedance.com/campus/position/7723101727662328117/detail",
+  "extra": {
+   "category": "研发 - 硬件",
+   "recruit_type": "正式",
+   "subject": "2027届校园招聘",
+   "code": ""
+  },
+  "direction": null,
+  "direction_label": "",
+  "priority": "",
+  "region_level": "primary",
+  "company_tag": "互联网大厂",
+  "hq_city": "北京",
+  "size_bucket": "10000+",
+  "industry": "互联网",
+  "id": "aa12d033790f727f",
+  "first_seen": "2026-12-25",
+  "last_seen": "2026-12-25"
+ },
+ {
+  "title": "【B-UP】强化学习RL Infra工程师（校招）",
+  "company": "哔哩哔哩",
+  "locations": [],
+  "location_raw": "",
+  "publish_time_raw": "",
+  "publish_time": "",
+  "source": "bilibili",
+  "url": "https://jobs.bilibili.com/campus/positions?id=29554",
+  "extra": {
+   "dept": "",
+   "post_code": ""
+  },
+  "direction": null,
+  "direction_label": "",
+  "priority": "",
+  "region_level": "unknown",
+  "company_tag": "互联网大厂",
+  "hq_city": "上海",
+  "size_bucket": "1000+",
+  "industry": "互联网",
+  "id": "7bb0a7d9a5b2cf2c",
   "first_seen": "2026-12-25",
   "last_seen": "2026-12-25"
  }
