@@ -1,13 +1,13 @@
 {
- "updated_at": "2026-12-25 18:19",
- "updated_date": "2026-12-25",
+ "updated_at": "2026-12-26 04:31",
+ "updated_date": "2026-12-26",
  "totals": {
-  "total": 8341,
-  "added_today": 40,
+  "total": 8362,
+  "added_today": 21,
   "primary": 118,
   "secondary": 45,
-  "beijing": 2919,
-  "shanghai": 1445
+  "beijing": 2924,
+  "shanghai": 1460
  },
  "source_freshness": {
   "xiaomi": {
@@ -31,7 +31,7 @@
    "latest": "2026-12-22 09:31"
   },
   "bytedance": {
-   "count": 3003,
+   "count": 3024,
    "latest": "2026-12-16 11:05"
   },
   "nowcoder_schedule": {
