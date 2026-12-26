@@ -64711,7 +64711,7 @@
   "industry": "",
   "id": "23070405c6fef78c",
   "first_seen": "2026-09-12",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "title": "27届校招—AI应用工程师",
@@ -100790,6 +100790,35 @@
   "last_seen": "2026-12-26"
  },
  {
+  "title": "AI体验设计师",
+  "company": "淘宝闪购",
+  "locations": [
+   "北京,上海,杭州"
+  ],
+  "location_raw": "北京,上海,杭州",
+  "publish_time_raw": "2026-08-18 06:24",
+  "publish_time": "2026-08-18 06:24",
+  "source": "nowcoder",
+  "url": "",
+  "extra": {
+   "update_time": "2026-12-26 16:56",
+   "salary": "薪资面议",
+   "education": "",
+   "channel": "牛聘"
+  },
+  "direction": null,
+  "direction_label": "",
+  "priority": "",
+  "region_level": "primary",
+  "company_tag": "",
+  "hq_city": "杭州",
+  "size_bucket": "10000+",
+  "industry": "互联网",
+  "id": "0565f875587e6594",
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-26"
+ },
+ {
   "title": "接受应届毕业生 大专8K/本科9K/就近分 配/有宿舍/快速晋升",
   "company": "深圳市乐有家控股集团有限公司",
   "locations": [
@@ -103148,7 +103177,7 @@
   "industry": "互联网",
   "id": "50ff04694105647c",
   "first_seen": "2026-08-26",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "title": "恒生电子 校招网申（27届秋招）",
@@ -174561,7 +174590,7 @@
   "industry": "",
   "id": "43af41157cf4d4a4",
   "first_seen": "2026-09-15",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "title": "AI英语学习产品实习生 - 语言中心",
