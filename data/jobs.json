@@ -1,5 +1,33 @@
 [
  {
+  "title": "审核标注专员",
+  "company": "拼多多",
+  "locations": [
+   "河北雄安"
+  ],
+  "location_raw": "河北雄安",
+  "publish_time_raw": "1798373265000",
+  "publish_time": "2026-12-27 12:07",
+  "source": "pdd",
+  "url": "",
+  "extra": {
+   "recruit_type": "其他项目",
+   "graduation_year": "2027",
+   "code": "XZ0000661"
+  },
+  "direction": null,
+  "direction_label": "",
+  "priority": "",
+  "region_level": "other",
+  "company_tag": "互联网大厂",
+  "hq_city": "上海",
+  "size_bucket": "10000+",
+  "industry": "互联网",
+  "id": "b294bb51a53f6e61",
+  "first_seen": "2026-12-27",
+  "last_seen": "2026-12-27"
+ },
+ {
   "title": "AI产品经理",
   "company": "小米",
   "locations": [
@@ -784,7 +812,7 @@
   "industry": "",
   "id": "3065e5098a89f316",
   "first_seen": "2026-12-19",
-  "last_seen": "2026-12-26"
+  "last_seen": "2026-12-27"
  },
  {
   "title": "AI应用开发（校招）",
@@ -871,7 +899,7 @@
   "industry": "",
   "id": "75aad6522057df7f",
   "first_seen": "2026-12-24",
-  "last_seen": "2026-12-24"
+  "last_seen": "2026-12-27"
  },
  {
   "title": "嵌入式软件开发（校招）",
@@ -25180,7 +25208,7 @@
   "industry": "",
   "id": "c6201afb0250276d",
   "first_seen": "2026-10-16",
-  "last_seen": "2026-12-26"
+  "last_seen": "2026-12-27"
  },
  {
   "title": "（27届秋招）算法工程师 -供应链智能决策-上海",
@@ -64740,7 +64768,7 @@
   "industry": "",
   "id": "23070405c6fef78c",
   "first_seen": "2026-09-12",
-  "last_seen": "2026-12-26"
+  "last_seen": "2026-12-27"
  },
  {
   "title": "27届校招—AI应用工程师",
@@ -175439,7 +175467,7 @@
   "industry": "",
   "id": "78f5ae8de5072c10",
   "first_seen": "2026-09-16",
-  "last_seen": "2026-12-26"
+  "last_seen": "2026-12-27"
  },
  {
   "title": "游戏角色原画实习生 - ZERO36工作室",
@@ -239590,6 +239618,141 @@
   "size_bucket": "10000+",
   "industry": "互联网",
   "id": "437b37a10f365349",
+  "first_seen": "2026-12-27",
+  "last_seen": "2026-12-27"
+ },
+ {
+  "title": "【广州】华南理工大学专职辅导员1|专职辅导员2|专职辅导员3|专职辅导员4",
+  "company": "华南理工大学专职辅导员1|专职辅导员2|专职辅导员3|专职辅导员4",
+  "locations": [
+   "广州"
+  ],
+  "location_raw": "广州",
+  "publish_time_raw": "",
+  "publish_time": "",
+  "deadline": "2026-12-29",
+  "source": "yingjiesheng",
+  "url": "https://www.yingjiesheng.com/job-008-169-528.html",
+  "extra": {
+   "section": "deadline"
+  },
+  "direction": null,
+  "direction_label": "",
+  "priority": "",
+  "region_level": "other",
+  "company_tag": "",
+  "hq_city": "",
+  "size_bucket": "",
+  "industry": "",
+  "id": "0eebbd2308690fb3",
+  "first_seen": "2026-12-27",
+  "last_seen": "2026-12-27"
+ },
+ {
+  "title": "【甘肃】兰州新区教育系统2027校园招聘",
+  "company": "兰州新区教育系统2027校园招聘",
+  "locations": [
+   "甘肃"
+  ],
+  "location_raw": "甘肃",
+  "publish_time_raw": "",
+  "publish_time": "",
+  "deadline": "2026-12-31",
+  "source": "yingjiesheng",
+  "url": "https://www.yingjiesheng.com/job-008-170-780.html",
+  "extra": {
+   "section": "deadline"
+  },
+  "direction": null,
+  "direction_label": "",
+  "priority": "",
+  "region_level": "other",
+  "company_tag": "",
+  "hq_city": "",
+  "size_bucket": "",
+  "industry": "",
+  "id": "d9b765312a0db7bb",
+  "first_seen": "2026-12-27",
+  "last_seen": "2026-12-27"
+ },
+ {
+  "title": "【江苏】江苏悦达集团有限公司2027校园招聘",
+  "company": "江苏悦达集团有限公司2027校园招聘",
+  "locations": [
+   "江苏"
+  ],
+  "location_raw": "江苏",
+  "publish_time_raw": "",
+  "publish_time": "",
+  "deadline": "2026-12-31",
+  "source": "yingjiesheng",
+  "url": "https://www.yingjiesheng.com/job-008-170-681.html",
+  "extra": {
+   "section": "deadline"
+  },
+  "direction": null,
+  "direction_label": "",
+  "priority": "",
+  "region_level": "other",
+  "company_tag": "",
+  "hq_city": "",
+  "size_bucket": "",
+  "industry": "",
+  "id": "cfe9d1feae9f5531",
+  "first_seen": "2026-12-27",
+  "last_seen": "2026-12-27"
+ },
+ {
+  "title": "【北京】首都儿科研究所|首都医科大学附属首都儿童医学中心2027校园招聘",
+  "company": "首都儿科研究所|首都医科大学附属首都儿童医学中心2027校园招聘",
+  "locations": [
+   "北京"
+  ],
+  "location_raw": "北京",
+  "publish_time_raw": "",
+  "publish_time": "",
+  "deadline": "2027-01-04",
+  "source": "yingjiesheng",
+  "url": "https://www.yingjiesheng.com/job-008-170-177.html",
+  "extra": {
+   "section": "deadline"
+  },
+  "direction": null,
+  "direction_label": "",
+  "priority": "",
+  "region_level": "primary",
+  "company_tag": "",
+  "hq_city": "",
+  "size_bucket": "",
+  "industry": "",
+  "id": "f9be376321b846e1",
+  "first_seen": "2026-12-27",
+  "last_seen": "2026-12-27"
+ },
+ {
+  "title": "【北京】宁波银行北京分行2027校园招聘",
+  "company": "宁波银行北京分行2027校园招聘",
+  "locations": [
+   "北京"
+  ],
+  "location_raw": "北京",
+  "publish_time_raw": "",
+  "publish_time": "",
+  "deadline": "2027-01-10",
+  "source": "yingjiesheng",
+  "url": "https://www.yingjiesheng.com/job-008-170-789.html",
+  "extra": {
+   "section": "deadline"
+  },
+  "direction": null,
+  "direction_label": "",
+  "priority": "",
+  "region_level": "primary",
+  "company_tag": "",
+  "hq_city": "",
+  "size_bucket": "",
+  "industry": "",
+  "id": "82861fade0f9463d",
   "first_seen": "2026-12-27",
   "last_seen": "2026-12-27"
  }

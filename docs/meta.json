@@ -1,15 +1,19 @@
 {
- "updated_at": "2026-12-27 04:11",
+ "updated_at": "2026-12-27 17:48",
  "updated_date": "2026-12-27",
  "totals": {
-  "total": 8376,
-  "added_today": 13,
+  "total": 8382,
+  "added_today": 19,
   "primary": 118,
   "secondary": 45,
-  "beijing": 2934,
+  "beijing": 2936,
   "shanghai": 1463
  },
  "source_freshness": {
+  "pdd": {
+   "count": 33,
+   "latest": "2026-12-27 12:07"
+  },
   "xiaomi": {
    "count": 1225,
    "latest": "2026-12-25 12:00"
@@ -38,12 +42,8 @@
    "count": 474,
    "latest": "2026-12-06 12:00"
   },
-  "pdd": {
-   "count": 32,
-   "latest": "2026-11-09 08:22"
-  },
   "yingjiesheng": {
-   "count": 1605,
+   "count": 1610,
    "latest": "2026-10-26 12:00"
   },
   "alibaba": {
